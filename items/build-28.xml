@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item xmlns:deck="https://updates.deckosaurus.com/ns" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <title>Deckosaurus 0.3.10</title>
+  <sparkle:version>28</sparkle:version>
+  <sparkle:shortVersionString>0.3.10</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+  <sparkle:channel>canary</sparkle:channel>
+  <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/0.3.10-28.html</sparkle:releaseNotesLink>
+  <deck:entered channel="canary" date="2026-12-07" />
+  <description>&lt;h2&gt;Deckosaurus 0.3.10&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Scrolling a terminal is the right speed.&lt;/strong&gt; A mouse with a smooth wheel, or a trackpad, scrolled a terminal three times too far; it now moves as far as you scroll.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Terminals keep running wherever you put them.&lt;/strong&gt; A terminal dragged into the agent or docs pane no longer restarts. In every pane it keeps its splits, title, zoom and scrollback when Deckosaurus restarts, and closing a deck asks first when one of them is busy.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Terminals resize properly after switching from Decks to Focus mode&lt;/strong&gt;, split terminals included.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;New Terminal in the agent pane.&lt;/strong&gt; The agent pane's &lt;strong&gt;+&lt;/strong&gt; can now open a terminal. The Terminals pane hides itself when its last tab is closed or moved away, and comes back with a fresh terminal.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Calmer defaults.&lt;/strong&gt; Decks mode shows terminals at 100%, terminals use the bundled JetBrains Mono Nerd Font, the screensaver is off, and terminals have a little padding (8 pt at the sides, 4 pt top and bottom). Your settings are updated once to the new defaults.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The focus ring is off by default.&lt;/strong&gt; Preferences ▸ Appearance ▸ Focus Ring turns it back on, with new mid grey, dark grey and workspace colours, a brightness slider, width and glow.&lt;/li&gt;
+&lt;/ul&gt;</description>
+  <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-0.3.10-28.zip" length="19516171" type="application/octet-stream" sparkle:edSignature="VI+IscpAQvdnt2CCzCFlDGLwdZIM9DYbod0kRytL1HtfW0q+SgBNC6SGIrMboIw/EhfySiOn16LCJSLN5JmGBg==" />
+</item>
