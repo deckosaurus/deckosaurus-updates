@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item xmlns:deck="https://updates.deckosaurus.com/ns" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <title>Deckosaurus 0.3.12</title>
+  <sparkle:version>30</sparkle:version>
+  <sparkle:shortVersionString>0.3.12</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+  <sparkle:channel>canary</sparkle:channel>
+  <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/0.3.12-30.html</sparkle:releaseNotesLink>
+  <deck:entered channel="canary" date="2026-12-08" />
+  <description>&lt;h2&gt;Deckosaurus 0.3.12 (canary)&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Your git branch on every deck.&lt;/strong&gt; Each deck's title bar shows its branch in a small chip (on the right, by default) with a git-branch icon. A deck whose folder holds several repos picks one as its primary; you can make another one primary from the popup.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A branch popup like JetBrains'.&lt;/strong&gt; Click the chip to search branches and repos, switch branch (a switch that would lose uncommitted changes is refused with git's message), create a branch, check out a tag or revision, copy the branch name, star favourites (&lt;code&gt;main&lt;/code&gt; is starred) and open Source Control. Recent, local and remote branches are grouped in folders, with ahead/behind counts.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Git support is on by default.&lt;/strong&gt; Settings ▸ General ▸ Git support still turns it off completely, and if you had turned it off it stays off. The same section chooses whether the chip sits on the left or the right.&lt;/li&gt;
+&lt;li&gt;Update Project, Commit… and Push… appear in the popup but are not active yet; they arrive in the next build.&lt;/li&gt;
+&lt;/ul&gt;</description>
+  <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-0.3.12-30.zip" length="19629613" type="application/octet-stream" sparkle:edSignature="ArZ7tnFs9bSur5gvwMlmGqRIlxyygUwxZ66gIHa99Jq5Q4HhEo7kne5MvYR6qXNkTfYd5aUJXfOuqeQ6IaObDw==" />
+</item>
