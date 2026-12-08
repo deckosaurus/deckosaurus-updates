@@ -6,6 +6,28 @@
     <description>Updates for Deckosaurus.</description>
     <language>en</language>
     <item>
+      <title>Deckosaurus 0.3.13</title>
+      <sparkle:version>31</sparkle:version>
+      <sparkle:shortVersionString>0.3.13</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>canary</sparkle:channel>
+      <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/0.3.13-31.html</sparkle:releaseNotesLink>
+      <deck:entered channel="canary" date="2026-12-08" />
+      <description>&lt;h2&gt;Deckosaurus 0.3.13 (canary)&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;New decks start terminal-first.&lt;/strong&gt; Main is a Terminal by default (or Agent or Empty, in Preferences ▸ Decks and per workspace), the bottom terminal is hidden, the Dashboard is thin, and decks open wider. A terminal that is hidden doesn't start until you show it.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A new pane strip.&lt;/strong&gt; Controls sit in fixed places and appear on hover, with a hover highlight on every icon. The split button splits the pane; hold ⌥ for Split Right and Widen Deck, and closing that split gives the width back. All pane strips are now the same height.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Maximise pops the pane up&lt;/strong&gt; over the window at 90%, with a plain title strip, the tab's ⋮ menu and a restore button. Esc, a click outside or ⌃⌘P closes it.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A Layout button on every deck&lt;/strong&gt; with presets, pane checkboxes and Reset Sizes. Documents get their own pane after Main while files are open, and the Dashboard is a titleless frame in the deck's tint.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Focus mode's new layout:&lt;/strong&gt; Dashboard over Main on the left, Documents on the right, the Terminal bottom-right, with the same 36 pt deck bar as decks mode.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The deck tiles sit in the window title bar&lt;/strong&gt; by default; Preferences ▸ Decks ▸ Deck tiles can keep them in their own row.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Git from the branch chip:&lt;/strong&gt; Update Project, Commit… and Push… now work, each confirming first. The chip follows a &lt;code&gt;git switch&lt;/code&gt; in a terminal within about a second.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Terminals:&lt;/strong&gt; a font weight setting (thicker strokes, Medium and SemiBold faces) in Preferences ▸ Terminal; keyboard scrolling and scrollbar drags move the right rows; Preferences ▸ Terminal ▸ Startup Command now reaches deck terminals.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Smaller fixes:&lt;/strong&gt; dragging a deck by its title bar always works, the agent slot is called &lt;strong&gt;Main&lt;/strong&gt;, every deck and tab menu item has an icon, and terminal and split visibility is remembered separately for decks and focus mode.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-0.3.13-31.zip" length="22628066" type="application/octet-stream" sparkle:edSignature="7/NaKxjztTC45eZjWFdkqA/BfLz2NtzYMAPGEQaUvW+HajWnW1KJOrQ4wn7iSU4DGE78Yoqqjp/hloNL31D4Cw==" />
+    </item>
+    <item>
       <title>Deckosaurus 0.3.12</title>
       <sparkle:version>30</sparkle:version>
       <sparkle:shortVersionString>0.3.12</sparkle:shortVersionString>
