@@ -6,6 +6,25 @@
     <description>Updates for Deckosaurus.</description>
     <language>en</language>
     <item>
+      <title>Deckosaurus 0.3.16</title>
+      <sparkle:version>34</sparkle:version>
+      <sparkle:shortVersionString>0.3.16</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>canary</sparkle:channel>
+      <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/0.3.16-34.html</sparkle:releaseNotesLink>
+      <deck:entered channel="canary" date="2026-12-09" />
+      <description>&lt;h1&gt;Deckosaurus 0.3.16&lt;/h1&gt;
+&lt;h2&gt;Fixed&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;The file explorer shows new files as soon as they are written, including files an agent creates and workspaces opened through a symlink. Before, some new files never appeared until the deck was reopened.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;New&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Refresh&lt;/strong&gt; in the file explorer's right-click menu (also on the empty space below the files) re-reads every open folder.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-0.3.16-34.zip" length="22652606" type="application/octet-stream" sparkle:edSignature="pvC9NJ+Q5oTwssQJfelp2DlgXMkNGe3TnUYuvUGYFGP8cGWRmjxINUADBw4WAJ5duHxWFP63i0ZbVDRpNR8OAw==" />
+    </item>
+    <item>
       <title>Deckosaurus 0.3.15</title>
       <sparkle:version>33</sparkle:version>
       <sparkle:shortVersionString>0.3.15</sparkle:shortVersionString>
