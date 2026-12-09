@@ -6,6 +6,45 @@
     <description>Updates for Deckosaurus.</description>
     <language>en</language>
     <item>
+      <title>Deckosaurus 0.3.19</title>
+      <sparkle:version>37</sparkle:version>
+      <sparkle:shortVersionString>0.3.19</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>canary</sparkle:channel>
+      <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/0.3.19-37.html</sparkle:releaseNotesLink>
+      <deck:entered channel="canary" date="2026-12-09" />
+      <description>&lt;h1&gt;Deckosaurus 0.3.19&lt;/h1&gt;
+&lt;p&gt;A canary build: new work that has passed every test but has not yet been used for long.&lt;/p&gt;
+&lt;h2&gt;New&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Claude Code knows where it is.&lt;/strong&gt; Right-click a deck terminal and choose &lt;strong&gt;Start Claude Code here&lt;/strong&gt;. Claude starts knowing the app, the workspace and its folder, with no setup.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The &lt;code&gt;deck&lt;/code&gt; command.&lt;/strong&gt; In a deck terminal, Claude (or you) can run:&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;deck open &amp;lt;file&amp;gt;&lt;/code&gt;: opens a page, Markdown or source file in this deck, without taking the keyboard from the terminal;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;deck status&lt;/code&gt;;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;deck help&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Turn it off in Preferences ▸ Coding Agents.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Claude Code sessions come back.&lt;/strong&gt; Quit the app, or close a deck or a window, and Claude Code in a deck terminal resumes the same conversation next time.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Agent Chat&lt;/strong&gt; gets the same context and the same &lt;code&gt;deck open&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Dashboard widgets&lt;/strong&gt; (turn on in Preferences ▸ Advanced):&lt;/li&gt;
+&lt;li&gt;pages, with the page name at the top; hover to switch pages with pills;&lt;/li&gt;
+&lt;li&gt;Small, Medium and Large layouts that each remember their own arrangement;&lt;/li&gt;
+&lt;li&gt;native A2UI widgets and sandboxed HTML widgets;&lt;/li&gt;
+&lt;li&gt;a widget library to drag from;&lt;/li&gt;
+&lt;li&gt;live data from JSON files, or from the deck's own Git status, terminals and notifications;&lt;/li&gt;
+&lt;li&gt;built-in Git Status, Terminals and Unseen Notifications widgets.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Agents can make widgets.&lt;/strong&gt; Ask Claude in a deck terminal for a widget and it places it on this deck's Dashboard with &lt;code&gt;deck widget place&lt;/code&gt;, then updates it in place. Its scratch widgets go when its session ends, unless you press &lt;strong&gt;Keep&lt;/strong&gt;.&lt;/li&gt;
+&lt;li&gt;Each widget has a &lt;strong&gt;reload&lt;/strong&gt; button and a menu (⋮) when you hover over it.&lt;/li&gt;
+&lt;li&gt;Deck title bars have rounded top corners.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Fixed&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Clicking the top-left of the Dashboard no longer opens a New Tab page.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-0.3.19-37.zip" length="24546680" type="application/octet-stream" sparkle:edSignature="ou5YwxTPpK3SnS6wsdkPdkVKDe7v3wcs/TkLxzJXiSYlo9eRWHGyeeFMM11gyt4oIl5k32Jczi+v6KmOCxLVAw==" />
+    </item>
+    <item>
       <title>Deckosaurus 0.3.17</title>
       <sparkle:version>35</sparkle:version>
       <sparkle:shortVersionString>0.3.17</sparkle:shortVersionString>
