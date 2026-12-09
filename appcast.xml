@@ -6,6 +6,21 @@
     <description>Updates for Deckosaurus.</description>
     <language>en</language>
     <item>
+      <title>Deckosaurus 0.3.15</title>
+      <sparkle:version>33</sparkle:version>
+      <sparkle:shortVersionString>0.3.15</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>canary</sparkle:channel>
+      <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/0.3.15-33.html</sparkle:releaseNotesLink>
+      <deck:entered channel="canary" date="2026-12-09" />
+      <description>&lt;h1&gt;Deckosaurus 0.3.15&lt;/h1&gt;
+&lt;h2&gt;Fixed&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;In focus mode, the Documents tabs and the strip above a document respond to clicks again. An invisible "No document open" placeholder was lying on top of them while a document was open.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-0.3.15-33.zip" length="22651878" type="application/octet-stream" sparkle:edSignature="IeKG3jO1JqIhYLBcWSfHvR3dUw/HBeNJmj7Sdamw5gOQTdPGBvwZSE+dVmOWIgyNhemfLWBLZXV+s7wfTP1RCA==" />
+    </item>
+    <item>
       <title>Deckosaurus 0.3.14</title>
       <sparkle:version>32</sparkle:version>
       <sparkle:shortVersionString>0.3.14</sparkle:shortVersionString>
