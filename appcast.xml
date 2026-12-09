@@ -6,6 +6,36 @@
     <description>Updates for Deckosaurus.</description>
     <language>en</language>
     <item>
+      <title>Deckosaurus 0.3.14</title>
+      <sparkle:version>32</sparkle:version>
+      <sparkle:shortVersionString>0.3.14</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>canary</sparkle:channel>
+      <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/0.3.14-32.html</sparkle:releaseNotesLink>
+      <deck:entered channel="canary" date="2026-12-09" />
+      <description>&lt;h1&gt;Deckosaurus 0.3.14&lt;/h1&gt;
+&lt;h2&gt;Title bar and windows&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Previous/Next, Focus, Overview and the Decks menu sit on the right of the title bar; the deck tiles are centred and the window title shows in full beside them.&lt;/li&gt;
+&lt;li&gt;Board windows merged into tabs (Window ▸ Merge All Windows) come back as tabs of one window after a relaunch, in the same order, with the same tab selected.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Menus&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Every ⋮ and right-click menu now uses one menu system, with icons, shortcuts and checkmarks everywhere. A tab's ⋮ shows the same full list as its right-click.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Look&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;New settings in Appearance ▸ Layout: the gap between decks (default 4 pt), between panels (2 pt) and around the board (0).&lt;/li&gt;
+&lt;li&gt;Deck title bars and tab strips share one hairline; panel bodies have none, and there is no double line under a deck's title bar.&lt;/li&gt;
+&lt;li&gt;The panel strip controls line up under the deck title bar's controls.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Terminal settings&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Terminal ▸ Appearance holds the background opacity, the terminal padding (the padding terminals actually use) and the split divider width. The old Appearance ▸ Window section, whose Padding did nothing, is gone.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-0.3.14-32.zip" length="22651442" type="application/octet-stream" sparkle:edSignature="fMwgUdysbDSdyN4oQ80e1be8D/O5d1rEDawsLjML6qubn5OeGrpo7UuMBQEo9jXgqw/uB09zOZBH7bK2JuPuAg==" />
+    </item>
+    <item>
       <title>Deckosaurus 0.3.13</title>
       <sparkle:version>31</sparkle:version>
       <sparkle:shortVersionString>0.3.13</sparkle:shortVersionString>
