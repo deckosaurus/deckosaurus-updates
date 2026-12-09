@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item xmlns:deck="https://updates.deckosaurus.com/ns" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <title>Deckosaurus 0.3.17</title>
+  <sparkle:version>35</sparkle:version>
+  <sparkle:shortVersionString>0.3.17</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+  <sparkle:channel>canary</sparkle:channel>
+  <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/0.3.17-35.html</sparkle:releaseNotesLink>
+  <deck:entered channel="canary" date="2026-12-09" />
+  <description>&lt;h1&gt;Deckosaurus 0.3.17&lt;/h1&gt;
+&lt;h2&gt;New&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Live deck reorder.&lt;/strong&gt; Drag a deck by its title bar and it lifts and follows your pointer. The other decks slide out of its way as you go, and when you let go it settles into its new place. Press Esc, or release off the board, and everything slides back. Drag out of the window to tear the deck off or drop it on another window, as before.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Fixed&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;A deck dragged to the right no longer lands one place further than shown.&lt;/li&gt;
+&lt;li&gt;Dragging a deck within the same window no longer shows a dashed drop area.&lt;/li&gt;
+&lt;/ul&gt;</description>
+  <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-0.3.17-35.zip" length="22685787" type="application/octet-stream" sparkle:edSignature="ZyEeQlu+n/iWkMPN69XNGBHDMdWamC5dUAoaFQdxpdrjCPxXLbMQszaGAqrHJALGds08qylMlKUhhdEGqIpVDw==" />
+</item>
