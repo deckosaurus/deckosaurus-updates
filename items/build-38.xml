@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item xmlns:deck="https://updates.deckosaurus.com/ns" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <title>Deckosaurus 0.3.20</title>
+  <sparkle:version>38</sparkle:version>
+  <sparkle:shortVersionString>0.3.20</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+  <sparkle:channel>canary</sparkle:channel>
+  <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/0.3.20-38.html</sparkle:releaseNotesLink>
+  <deck:entered channel="canary" date="2026-12-10" />
+  <description>&lt;h1&gt;Deckosaurus 0.3.20&lt;/h1&gt;
+&lt;p&gt;A canary build of two small fixes.&lt;/p&gt;
+&lt;h2&gt;New&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Deck title bars in decks mode have rounded top corners.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Fixed&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Release notes are readable in the update dialog in dark mode.&lt;/li&gt;
+&lt;/ul&gt;</description>
+  <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-0.3.20-38.zip" length="22715119" type="application/octet-stream" sparkle:edSignature="4wl53vgMz3lMv4gQfGIDEQSslfOn/IuKMBRJqz7xBLGgZVkXGvKQIj5YXuVVE4qduRJRsLzYYGlFCR70NINSAw==" />
+</item>
