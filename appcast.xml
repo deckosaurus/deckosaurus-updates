@@ -6,6 +6,23 @@
     <description>Updates for Deckosaurus.</description>
     <language>en</language>
     <item>
+      <title>Deckosaurus 0.3.23</title>
+      <sparkle:version>41</sparkle:version>
+      <sparkle:shortVersionString>0.3.23</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>canary</sparkle:channel>
+      <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/0.3.23-41.html</sparkle:releaseNotesLink>
+      <deck:entered channel="canary" date="2026-12-10" />
+      <description>&lt;h1&gt;Deckosaurus 0.3.23&lt;/h1&gt;
+&lt;p&gt;A canary build on top of 0.3.22.&lt;/p&gt;
+&lt;h2&gt;Changed&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Terminal text now sits on the bottom edge of its pane instead of being centred, so the bottom rows of decks side by side line up. It follows font size (⌘+ / ⌘−), padding, theme changes and splits.&lt;/li&gt;
+&lt;li&gt;The window's title area is now a solid colour, the same as the board's background, instead of a translucent bar tinted by the desktop behind the window.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-0.3.23-41.zip" length="24585038" type="application/octet-stream" sparkle:edSignature="EF8nUO8+e7EcPj31vscR7x5LqzDQnwzwLvsxrO4+s/W5HWvtSq0WTW5+c0WPATFHzqPe3WfZgWRuO6evdmXtCw==" />
+    </item>
+    <item>
       <title>Deckosaurus 0.3.22</title>
       <sparkle:version>40</sparkle:version>
       <sparkle:shortVersionString>0.3.22</sparkle:shortVersionString>
