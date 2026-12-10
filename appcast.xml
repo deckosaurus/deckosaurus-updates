@@ -6,6 +6,22 @@
     <description>Updates for Deckosaurus.</description>
     <language>en</language>
     <item>
+      <title>Deckosaurus 0.3.22</title>
+      <sparkle:version>40</sparkle:version>
+      <sparkle:shortVersionString>0.3.22</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>canary</sparkle:channel>
+      <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/0.3.22-40.html</sparkle:releaseNotesLink>
+      <deck:entered channel="canary" date="2026-12-10" />
+      <description>&lt;h1&gt;Deckosaurus 0.3.22&lt;/h1&gt;
+&lt;p&gt;A canary build of one fix on top of 0.3.21.&lt;/p&gt;
+&lt;h2&gt;Fixed&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;The Git branch chip in a deck's title bar no longer disappears. It could vanish when something else showing the same workspace's Git, such as a Dashboard Git Status widget, left the screen.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-0.3.22-40.zip" length="24572643" type="application/octet-stream" sparkle:edSignature="88/lMqq86aLh9+WWqqssfARnTTVfJDNpv127jiwvIxhDaqFjH7f8jG3FWygS577a8Hzls55eV0jhhu6FS8/FAA==" />
+    </item>
+    <item>
       <title>Deckosaurus 0.3.21</title>
       <sparkle:version>39</sparkle:version>
       <sparkle:shortVersionString>0.3.21</sparkle:shortVersionString>
