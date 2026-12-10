@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Deckosaurus 0.3.21</title>
+<style>
+  /* Sparkle's update dialog shows this page in a web view over its own (dark-mode) background: declare both
+     schemes and colour from the system, never a fixed near-black, or the notes are unreadable in dark mode. */
+  :root { color-scheme: light dark; }
+  body { font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+          max-width: 640px; margin: 48px auto; padding: 0 24px; color: CanvasText; background: transparent; }
+  h1, h2, h3, h4, h5, h6 { line-height: 1.25; }
+  code { background: rgba(127, 127, 127, 0.16); padding: 0.1em 0.4em; border-radius: 4px; font-size: 0.9em; }
+  pre { background: rgba(127, 127, 127, 0.16); padding: 12px 16px; border-radius: 8px; overflow-x: auto; }
+  pre code { background: none; padding: 0; }
+  a { color: LinkText; }
+  @media (prefers-color-scheme: dark) { a { color: #4da3ff; } }
+</style>
+</head>
+<body>
+<h1>Deckosaurus 0.3.21</h1>
+<p>A canary build: everything from 0.3.19 and 0.3.20 together, plus two fixes for moving decks between windows.</p>
+<h2>New</h2>
+<ul>
+<li><strong>Claude Code knows where it is.</strong> Right-click a deck terminal and choose <strong>Start Claude Code here</strong>. Claude starts knowing the app, the workspace and its folder.</li>
+<li><strong>The <code>deck</code> command.</strong> In a deck terminal, Claude (or you) can open a page, Markdown or source file in this deck with <code>deck open &lt;file&gt;</code>, without taking the keyboard from the terminal. <code>deck status</code> and <code>deck help</code> too. Turn it off in Preferences ▸ Coding Agents.</li>
+<li><strong>Claude Code sessions come back.</strong> Quit the app, or close a deck or a window, and Claude Code in a deck terminal resumes the same conversation next time.</li>
+<li><strong>Dashboard widgets</strong> (turn on in Preferences ▸ Advanced):</li>
+<li>pages, with the page name at the top; hover to switch pages with pills;</li>
+<li>Small, Medium and Large layouts that each remember their own arrangement;</li>
+<li>native A2UI widgets and sandboxed HTML widgets, with a widget library to drag from;</li>
+<li>live data from JSON files, or from the deck's own Git status, terminals and notifications;</li>
+<li>built-in Git Status, Terminals and Unseen Notifications widgets, and examples to start from.</li>
+<li><strong>Agents can make widgets.</strong> Ask Claude in a deck terminal for a widget and it places it on this deck's Dashboard, then updates it in place. Its scratch widgets go when its session ends, unless you press <strong>Keep</strong>.</li>
+<li><strong>The tile strip shows decks from every window.</strong> Other windows' decks appear dimmed after a divider; click one to bring its window forward. Turn it off in Preferences ▸ Decks.</li>
+<li>Each widget has a <strong>reload</strong> button and a menu (⋮) when you hover over it.</li>
+</ul>
+<h2>Fixed</h2>
+<ul>
+<li>Moving a deck to another window keeps its terminals running instead of starting new shells.</li>
+<li>The example widgets show a made-up project instead of this app's own planning board. The Mini Board example draws from a data file and takes its deck's colour.</li>
+<li>Clicking the top-left of the Dashboard no longer opens a New Tab page.</li>
+</ul>
+</body>
+</html>
