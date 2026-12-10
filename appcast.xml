@@ -6,6 +6,26 @@
     <description>Updates for Deckosaurus.</description>
     <language>en</language>
     <item>
+      <title>Deckosaurus 0.3.26</title>
+      <sparkle:version>44</sparkle:version>
+      <sparkle:shortVersionString>0.3.26</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>canary</sparkle:channel>
+      <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/0.3.26-44.html</sparkle:releaseNotesLink>
+      <deck:entered channel="canary" date="2026-12-10" />
+      <description>&lt;h2&gt;Deckosaurus 0.3.26&lt;/h2&gt;
+&lt;h3&gt;Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Terminal splits open in the workspace folder. A split of a terminal that records its session history started in the home folder.&lt;/li&gt;
+&lt;li&gt;Renaming a workspace in its settings updates the deck's title bar at once. It kept the old name until the deck was rebuilt.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Removed unused New Workspace code.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-0.3.26-44.zip" length="24595420" type="application/octet-stream" sparkle:edSignature="lWd1PdY1+yCGODGi/wBWwuwuC3U+rnvnY3FebidzOOfLZg2fxwHTW3xRr8Ls0Ll9nb/0wegPwJskit0mANZvDw==" />
+    </item>
+    <item>
       <title>Deckosaurus 0.3.24</title>
       <sparkle:version>42</sparkle:version>
       <sparkle:shortVersionString>0.3.24</sparkle:shortVersionString>
