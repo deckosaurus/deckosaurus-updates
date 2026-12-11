@@ -4,9 +4,9 @@
   <sparkle:version>51</sparkle:version>
   <sparkle:shortVersionString>0.3.33</sparkle:shortVersionString>
   <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-  <sparkle:channel>canary</sparkle:channel>
   <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/0.3.33-51.html</sparkle:releaseNotesLink>
   <deck:entered channel="canary" date="2026-12-11" />
+  <deck:promoted channel="stable" date="2026-12-11" />
   <description>&lt;h2&gt;Deckosaurus 0.3.33&lt;/h2&gt;
 &lt;h3&gt;Added&lt;/h3&gt;
 &lt;ul&gt;
