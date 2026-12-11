@@ -6,6 +6,38 @@
     <description>Updates for Deckosaurus.</description>
     <language>en</language>
     <item>
+      <title>Deckosaurus 0.3.33</title>
+      <sparkle:version>51</sparkle:version>
+      <sparkle:shortVersionString>0.3.33</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>canary</sparkle:channel>
+      <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/0.3.33-51.html</sparkle:releaseNotesLink>
+      <deck:entered channel="canary" date="2026-12-11" />
+      <description>&lt;h2&gt;Deckosaurus 0.3.33&lt;/h2&gt;
+&lt;h3&gt;Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;New Tab page: the + on the Main, Terminal and Documents panes opens a page offering what the tab can become. Main offers Agent Chat, the terminal apps (Claude Code, Antigravity, Terminal) and your recent chats; Terminal offers the terminal apps; Documents offers New File, Web Browser, Explorer and the terminal apps.&lt;/li&gt;
+&lt;li&gt;⌘T opens a New Tab page in the pane you are in, from anywhere, a terminal included.&lt;/li&gt;
+&lt;li&gt;On the page: arrows move, Return or Space choose, 1–9 pick a row, T picks a plain Terminal, Esc or ⌘W closes it.&lt;/li&gt;
+&lt;li&gt;Choosing Claude Code or Antigravity starts it in the workspace folder, and the conversation comes back after a relaunch. An agent that isn't installed is greyed out with the reason.&lt;/li&gt;
+&lt;li&gt;A workspace whose Main pane is set to Terminal lists the terminal apps first.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;⌘T no longer focuses or toggles the Terminal; ⌃` does that.&lt;/li&gt;
+&lt;li&gt;In focus mode the Terminal pane can be dragged taller than a third of its column.&lt;/li&gt;
+&lt;li&gt;Documents no longer offers AI Chat; chats belong in the Main pane.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;The ⌄ open-tabs menu is back at the left of a tab strip, shown only when the tabs don't all fit, and a mouse wheel scrolls an overflowing strip sideways.&lt;/li&gt;
+&lt;li&gt;⌘W closes a terminal tab in the Main pane, after the confirm when something is running.&lt;/li&gt;
+&lt;li&gt;After ⌘W closes a Terminal-pane tab, the remaining tab has focus and takes typing.&lt;/li&gt;
+&lt;li&gt;A terminal chosen on the New Tab page takes typing and ⌘W straight away.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-0.3.33-51.zip" length="25265992" type="application/octet-stream" sparkle:edSignature="jWlX0fV0H2jvHcPpxvjKi1NfuUJLUF4o0Sfaeo4RKYduK+6iomJ4TlkY3AO4ssoSCkDWjGNyMU95nMs4xZP2CQ==" />
+    </item>
+    <item>
       <title>Deckosaurus 0.3.31</title>
       <sparkle:version>49</sparkle:version>
       <sparkle:shortVersionString>0.3.31</sparkle:shortVersionString>
