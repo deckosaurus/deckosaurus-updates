@@ -6,6 +6,28 @@
     <description>Updates for Deckosaurus.</description>
     <language>en</language>
     <item>
+      <title>Deckosaurus 0.3.38</title>
+      <sparkle:version>56</sparkle:version>
+      <sparkle:shortVersionString>0.3.38</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>canary</sparkle:channel>
+      <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/0.3.38-56.html</sparkle:releaseNotesLink>
+      <deck:entered channel="canary" date="2026-12-11" />
+      <description>&lt;h2&gt;Deckosaurus 0.3.38&lt;/h2&gt;
+&lt;h3&gt;Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Typing &lt;code&gt;claude&lt;/code&gt; or &lt;code&gt;agy&lt;/code&gt; in a zsh deck terminal now starts it like "Start Claude Code / Antigravity here": the deck's briefing, the &lt;code&gt;deck&lt;/code&gt; command, and a session that resumes after a relaunch. &lt;code&gt;claude -p&lt;/code&gt;, &lt;code&gt;--version&lt;/code&gt;, &lt;code&gt;--help&lt;/code&gt; and subcommands run exactly as typed; your own &lt;code&gt;--model&lt;/code&gt;, &lt;code&gt;--resume&lt;/code&gt; and system prompt win; &lt;code&gt;command claude&lt;/code&gt; runs it plain. A Preferences switch turns it off.&lt;/li&gt;
+&lt;li&gt;Agents held by Dozable (&lt;code&gt;doz hold claude&lt;/code&gt; or &lt;code&gt;doz hold agy&lt;/code&gt; in a deck terminal) are connected to that deck too. The tab shows the held agent's icon, it reconnects on its own after a relaunch, and the New Tab page offers "Claude Code · in a doz session" and "Antigravity · in a doz session".&lt;/li&gt;
+&lt;li&gt;Several cards of the same built-in widget (Billboards, Sticky Notes, Whiteboard) each keep their own data; later cards are titled "Billboards 2" and so on.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Cards that already shared data are split on upgrade: the oldest keeps the files and each later card gets a copy, logged in Widget Activity.&lt;/li&gt;
+&lt;li&gt;Removing a widget card keeps its data.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-0.3.38-56.zip" length="25390366" type="application/octet-stream" sparkle:edSignature="gCQLvBNdJsGrrZ/Rk1TF1luJMms3ApM9943N/qqt1r7oau+UoMJ/d2jaI0PUbg9y+1f0p+xuh0zDdDxkJI32BQ==" />
+    </item>
+    <item>
       <title>Deckosaurus 0.3.33</title>
       <sparkle:version>51</sparkle:version>
       <sparkle:shortVersionString>0.3.33</sparkle:shortVersionString>

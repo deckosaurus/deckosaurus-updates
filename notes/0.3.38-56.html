@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Deckosaurus 0.3.38</title>
+<style>
+  /* Sparkle's update dialog shows this page in a web view over its own (dark-mode) background: declare both
+     schemes and colour from the system, never a fixed near-black, or the notes are unreadable in dark mode. */
+  :root { color-scheme: light dark; }
+  body { font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+          max-width: 640px; margin: 48px auto; padding: 0 24px; color: CanvasText; background: transparent; }
+  h1, h2, h3, h4, h5, h6 { line-height: 1.25; }
+  code { background: rgba(127, 127, 127, 0.16); padding: 0.1em 0.4em; border-radius: 4px; font-size: 0.9em; }
+  pre { background: rgba(127, 127, 127, 0.16); padding: 12px 16px; border-radius: 8px; overflow-x: auto; }
+  pre code { background: none; padding: 0; }
+  a { color: LinkText; }
+  @media (prefers-color-scheme: dark) { a { color: #4da3ff; } }
+</style>
+</head>
+<body>
+<h2>Deckosaurus 0.3.38</h2>
+<h3>Added</h3>
+<ul>
+<li>Typing <code>claude</code> or <code>agy</code> in a zsh deck terminal now starts it like "Start Claude Code / Antigravity here": the deck's briefing, the <code>deck</code> command, and a session that resumes after a relaunch. <code>claude -p</code>, <code>--version</code>, <code>--help</code> and subcommands run exactly as typed; your own <code>--model</code>, <code>--resume</code> and system prompt win; <code>command claude</code> runs it plain. A Preferences switch turns it off.</li>
+<li>Agents held by Dozable (<code>doz hold claude</code> or <code>doz hold agy</code> in a deck terminal) are connected to that deck too. The tab shows the held agent's icon, it reconnects on its own after a relaunch, and the New Tab page offers "Claude Code · in a doz session" and "Antigravity · in a doz session".</li>
+<li>Several cards of the same built-in widget (Billboards, Sticky Notes, Whiteboard) each keep their own data; later cards are titled "Billboards 2" and so on.</li>
+</ul>
+<h3>Changed</h3>
+<ul>
+<li>Cards that already shared data are split on upgrade: the oldest keeps the files and each later card gets a copy, logged in Widget Activity.</li>
+<li>Removing a widget card keeps its data.</li>
+</ul>
+</body>
+</html>
