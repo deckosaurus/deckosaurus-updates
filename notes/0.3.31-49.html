@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Deckosaurus 0.3.31</title>
+<style>
+  /* Sparkle's update dialog shows this page in a web view over its own (dark-mode) background: declare both
+     schemes and colour from the system, never a fixed near-black, or the notes are unreadable in dark mode. */
+  :root { color-scheme: light dark; }
+  body { font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+          max-width: 640px; margin: 48px auto; padding: 0 24px; color: CanvasText; background: transparent; }
+  h1, h2, h3, h4, h5, h6 { line-height: 1.25; }
+  code { background: rgba(127, 127, 127, 0.16); padding: 0.1em 0.4em; border-radius: 4px; font-size: 0.9em; }
+  pre { background: rgba(127, 127, 127, 0.16); padding: 12px 16px; border-radius: 8px; overflow-x: auto; }
+  pre code { background: none; padding: 0; }
+  a { color: LinkText; }
+  @media (prefers-color-scheme: dark) { a { color: #4da3ff; } }
+</style>
+</head>
+<body>
+<h2>Deckosaurus 0.3.31</h2>
+<h3>Added</h3>
+<ul>
+<li>Whiteboard: follow mode, a minimap of the whole roll, scroll-bar scrubbing, and a + to add a blank page (⌥ + inserts one).</li>
+<li>Whiteboard: export a region to PNG or SVG; draw alongside an agent, with prompts to copy.</li>
+<li>Billboards: styled text you and your agents both edit, edited in place in its own style.</li>
+<li>Sticky Notes: pastel notes you and your agents both edit, with zoom, pan, Auto-fit and Rearrange to Fit.</li>
+<li>"Start Antigravity here" beside "Start Claude Code here" in a terminal's menu. An Antigravity conversation in a deck terminal survives quitting the app or closing the deck, like Claude Code's.</li>
+<li>While Claude Code or Antigravity runs in a terminal, its tab shows the agent, the conversation's title and the agent's icon.</li>
+<li>⌃` focuses the deck's Terminal, showing it first when hidden; pressed in the Terminal, it hides it.</li>
+</ul>
+<h3>Changed</h3>
+<ul>
+<li>Explorer, Search and Source Control each show one view under a simple header, with no tabs, splits or drop targets. Extra tabs saved in them by an older version are removed.</li>
+<li>The Explorer's preview toggle has its own icon, and the Explorer's ⋮ menu offers Preview Files on Click.</li>
+<li>⌃Tab and ⌃⇧Tab step through tabs the same way in the Terminal, main and Documents panes, and the tab you land on gets the keyboard.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>⌃Tab cycles terminal tabs in the main pane while the Terminal pane is hidden; it used to move focus to the next deck.</li>
+<li>Hiding a pane returns focus to the pane you were last in.</li>
+<li>Dashboard hover controls survive opening a menu, and the Sticky Notes board stays inside its card when shrunk to fit.</li>
+</ul>
+</body>
+</html>

@@ -6,6 +6,39 @@
     <description>Updates for Deckosaurus.</description>
     <language>en</language>
     <item>
+      <title>Deckosaurus 0.3.31</title>
+      <sparkle:version>49</sparkle:version>
+      <sparkle:shortVersionString>0.3.31</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>canary</sparkle:channel>
+      <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/0.3.31-49.html</sparkle:releaseNotesLink>
+      <deck:entered channel="canary" date="2026-12-11" />
+      <description>&lt;h2&gt;Deckosaurus 0.3.31&lt;/h2&gt;
+&lt;h3&gt;Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Whiteboard: follow mode, a minimap of the whole roll, scroll-bar scrubbing, and a + to add a blank page (⌥ + inserts one).&lt;/li&gt;
+&lt;li&gt;Whiteboard: export a region to PNG or SVG; draw alongside an agent, with prompts to copy.&lt;/li&gt;
+&lt;li&gt;Billboards: styled text you and your agents both edit, edited in place in its own style.&lt;/li&gt;
+&lt;li&gt;Sticky Notes: pastel notes you and your agents both edit, with zoom, pan, Auto-fit and Rearrange to Fit.&lt;/li&gt;
+&lt;li&gt;"Start Antigravity here" beside "Start Claude Code here" in a terminal's menu. An Antigravity conversation in a deck terminal survives quitting the app or closing the deck, like Claude Code's.&lt;/li&gt;
+&lt;li&gt;While Claude Code or Antigravity runs in a terminal, its tab shows the agent, the conversation's title and the agent's icon.&lt;/li&gt;
+&lt;li&gt;⌃` focuses the deck's Terminal, showing it first when hidden; pressed in the Terminal, it hides it.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Explorer, Search and Source Control each show one view under a simple header, with no tabs, splits or drop targets. Extra tabs saved in them by an older version are removed.&lt;/li&gt;
+&lt;li&gt;The Explorer's preview toggle has its own icon, and the Explorer's ⋮ menu offers Preview Files on Click.&lt;/li&gt;
+&lt;li&gt;⌃Tab and ⌃⇧Tab step through tabs the same way in the Terminal, main and Documents panes, and the tab you land on gets the keyboard.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;⌃Tab cycles terminal tabs in the main pane while the Terminal pane is hidden; it used to move focus to the next deck.&lt;/li&gt;
+&lt;li&gt;Hiding a pane returns focus to the pane you were last in.&lt;/li&gt;
+&lt;li&gt;Dashboard hover controls survive opening a menu, and the Sticky Notes board stays inside its card when shrunk to fit.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-0.3.31-49.zip" length="25217919" type="application/octet-stream" sparkle:edSignature="FU/441DcDXWSNv/IauLOQv8FTeWaxqpimGhY4X7KcvdVRhiuIMKBs4ANWTUm/pUymASziakiDg6BWP4M6IITCg==" />
+    </item>
+    <item>
       <title>Deckosaurus 0.3.26</title>
       <sparkle:version>44</sparkle:version>
       <sparkle:shortVersionString>0.3.26</sparkle:shortVersionString>
