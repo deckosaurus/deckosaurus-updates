@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item xmlns:deck="https://updates.deckosaurus.com/ns" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <title>Deckosaurus 0.3.43</title>
+  <sparkle:version>61</sparkle:version>
+  <sparkle:shortVersionString>0.3.43</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+  <sparkle:channel>canary</sparkle:channel>
+  <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/0.3.43-61.html</sparkle:releaseNotesLink>
+  <deck:entered channel="canary" date="2026-12-12" />
+  <description>&lt;h2&gt;Deckosaurus 0.3.43&lt;/h2&gt;
+&lt;h3&gt;Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Agent status on deck tiles and terminal tabs: working (blue dots), waiting on you (an amber "?" that hops until you look), your turn (green ✓), stopped with an error (red △). A tab keeps its mark in a fixed slot before its icon; an exited terminal shows a red ✕ there. Hover a tab's mark for what it means and how long ago.&lt;/li&gt;
+&lt;li&gt;Notifications when an agent waits on you, a Dock badge counting waiting decks, terminal notifications (OSC 9 / 777) as banners, and the bell as a tile glow. Preferences ▸ Notifications holds the switches.&lt;/li&gt;
+&lt;li&gt;Settings ▸ Appearance ▸ Deck Tiles: placement, style (workspace colour or Quiet), decks shown (all windows or this one), show numbers, highlight visible decks, show agent status. Press and hold (or ⌥-drag) a tile to reorder decks.&lt;/li&gt;
+&lt;li&gt;Every text file under 10 MB opens editable in a real code editor: undo, ⌘S in the file's own encoding, Find &amp;amp; Replace, indent and comment keys, and colour everywhere in the file. Unsaved changes show an orange dot and are asked about before closing or quitting; a file changed on disk reloads, or offers Reload / Keep Mine when you have edits.&lt;/li&gt;
+&lt;li&gt;Settings ▸ Appearance ▸ Editor: font, size and colour theme. Explorer previews open read-only, with an Edit button.&lt;/li&gt;
+&lt;li&gt;Mermaid diagrams, drawn natively: a &lt;code&gt;mermaid&lt;/code&gt; block in a markdown preview, or any &lt;code&gt;.mmd&lt;/code&gt; / &lt;code&gt;.mermaid&lt;/code&gt; file. All 33 diagram types, light and dark, with zoom, pan, Expand to the whole window, themes and clickable links. Settings ▸ Appearance ▸ Mermaid sets the defaults.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Deck tiles take the deck's workspace colour, other windows' decks follow a divider, and the tile row no longer clips its glow.&lt;/li&gt;
+&lt;li&gt;Big documents open in one stage with text on screen at once; the Markdown preview scrolls smoothly and opens 10 MB files.&lt;/li&gt;
+&lt;li&gt;The Dashboard canvas is the Dashboard's only view, on for everyone.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Double-clicking the title bar's empty space zooms the window again.&lt;/li&gt;
+&lt;li&gt;The Dashboard canvas comes back after a restart in every workspace, not only the first one saved.&lt;/li&gt;
+&lt;li&gt;A Claude Code prompt keeps its waiting mark until it is answered.&lt;/li&gt;
+&lt;/ul&gt;</description>
+  <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-0.3.43-61.zip" length="29121646" type="application/octet-stream" sparkle:edSignature="ytlBPV5ezgc/PgHKogQ+yzL6XIz+uh4bGxJuAhHtZ93ti/V7htBNPd9/8+LJDBmRhNVzdDUum5Lr7IcJZ+bHCw==" />
+</item>
