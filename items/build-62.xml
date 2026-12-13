@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item xmlns:deck="https://updates.deckosaurus.com/ns" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <title>Deckosaurus 0.3.44</title>
+  <sparkle:version>62</sparkle:version>
+  <sparkle:shortVersionString>0.3.44</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+  <sparkle:channel>canary</sparkle:channel>
+  <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/0.3.44-62.html</sparkle:releaseNotesLink>
+  <deck:entered channel="canary" date="2026-12-13" />
+  <description>&lt;h2&gt;Deckosaurus 0.3.44&lt;/h2&gt;
+&lt;h3&gt;Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Clicking a tab, or anywhere in a tab's content (terminal, editor, preview, chat), selects and focuses that tab and makes its deck the active one. A click on a window in the background brings it forward and acts on what you clicked.&lt;/li&gt;
+&lt;li&gt;Clicking an editor tab puts the cursor in its text; read-only previews take focus too, so find, select and copy work there.&lt;/li&gt;
+&lt;li&gt;Agent terminal tabs restored after a restart show their agent icon straight away, and agent or held-session tabs behind other tabs start at launch without being clicked.&lt;/li&gt;
+&lt;li&gt;A restored board comes back with an active deck and its last focused tab, ready for typing.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;The editor no longer uses ⌘[ / ⌘] to indent: Tab and ⇧Tab indent and unindent, and ⌘[ / ⌘] always step decks.&lt;/li&gt;
+&lt;/ul&gt;</description>
+  <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-0.3.44-62.zip" length="29149238" type="application/octet-stream" sparkle:edSignature="z5lQE03V+iGlOAiyBJkclamIXBkdmgXIO2A+gKtVeSJ+wNNtB4PKpNe0FYULU/ifNGd4QihPAwTT+Dt/oLIHDA==" />
+</item>
