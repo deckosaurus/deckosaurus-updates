@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Deckosaurus 0.3.46</title>
+<style>
+  /* Sparkle's update dialog shows this page in a web view over its own (dark-mode) background: declare both
+     schemes and colour from the system, never a fixed near-black, or the notes are unreadable in dark mode. */
+  :root { color-scheme: light dark; }
+  body { font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+          max-width: 640px; margin: 48px auto; padding: 0 24px; color: CanvasText; background: transparent; }
+  h1, h2, h3, h4, h5, h6 { line-height: 1.25; }
+  code { background: rgba(127, 127, 127, 0.16); padding: 0.1em 0.4em; border-radius: 4px; font-size: 0.9em; }
+  pre { background: rgba(127, 127, 127, 0.16); padding: 12px 16px; border-radius: 8px; overflow-x: auto; }
+  pre code { background: none; padding: 0; }
+  a { color: LinkText; }
+  @media (prefers-color-scheme: dark) { a { color: #4da3ff; } }
+</style>
+</head>
+<body>
+<h2>Deckosaurus 0.3.46</h2>
+<h3>Added</h3>
+<ul>
+<li>Preferences ▸ Keyboard Shortcuts is back: every board, editor and File menu command, grouped by area, searchable by name or by chord, with a primary and a secondary shortcut each. A new shortcut works on the next key press, no relaunch.</li>
+<li>The recorder refuses chords it must not take (⌘Q, ⌘C on a board command, another menu item's chord, an App Shortcut you set in System Settings) and warns, with Undo, when a chord would take a key from another command — for example ⌘] for Shift Right stops Next Deck while you type in the editor.</li>
+<li>A ⚠ on a row says on the row what the shortcut collides with: another command in the same area, or a macOS shortcut that would keep the key.</li>
+<li>Read-only Built-in and macOS groups list the shortcuts you can't edit here, each with its reason, and the macOS shortcuts enabled on this Mac.</li>
+<li>A shortcut can be turned off and kept: a checkbox on each row; it stays configured and dimmed, and does nothing until turned back on.</li>
+<li>The File menu's New Workspace, Open Deck Document, New Board Window and the two Save commands are rebindable, and the menu shows the current shortcut.</li>
+<li>⌘1…⌘8 select that deck and ⌘9 the last, as Chrome does with tabs.</li>
+<li>The title bar's + and deck layout menus show each item's shortcut.</li>
+<li>Preferences ▸ Integrations ▸ Dozable: what Dozable is and does here, a master switch, whether doz is installed and its version (with a refresh button), its command, and a Homebrew install run in a visible Terminal.</li>
+</ul>
+<h3>Changed</h3>
+<ul>
+<li>⇧⌘= now fits fewer decks and ⇧⌘− fits more.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>A launch no longer restores empty board windows.</li>
+<li>A New Tab page restored at launch now gains its "in a doz session" rows.</li>
+<li>Shortcuts macOS holds only on keypad keys, or that macOS does not name, no longer show a false ⚠ (Zoom's keypad keys, ⇧⌘F).</li>
+<li>Tooltips that named stale shortcuts (Overview's ⇧⌘\) now read the keymap.</li>
+</ul>
+</body>
+</html>

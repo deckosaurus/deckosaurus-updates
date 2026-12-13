@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item xmlns:deck="https://updates.deckosaurus.com/ns" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <title>Deckosaurus 0.3.46</title>
+  <sparkle:version>64</sparkle:version>
+  <sparkle:shortVersionString>0.3.46</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+  <sparkle:channel>canary</sparkle:channel>
+  <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/0.3.46-64.html</sparkle:releaseNotesLink>
+  <deck:entered channel="canary" date="2026-12-13" />
+  <description>&lt;h2&gt;Deckosaurus 0.3.46&lt;/h2&gt;
+&lt;h3&gt;Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Preferences ▸ Keyboard Shortcuts is back: every board, editor and File menu command, grouped by area, searchable by name or by chord, with a primary and a secondary shortcut each. A new shortcut works on the next key press, no relaunch.&lt;/li&gt;
+&lt;li&gt;The recorder refuses chords it must not take (⌘Q, ⌘C on a board command, another menu item's chord, an App Shortcut you set in System Settings) and warns, with Undo, when a chord would take a key from another command — for example ⌘] for Shift Right stops Next Deck while you type in the editor.&lt;/li&gt;
+&lt;li&gt;A ⚠ on a row says on the row what the shortcut collides with: another command in the same area, or a macOS shortcut that would keep the key.&lt;/li&gt;
+&lt;li&gt;Read-only Built-in and macOS groups list the shortcuts you can't edit here, each with its reason, and the macOS shortcuts enabled on this Mac.&lt;/li&gt;
+&lt;li&gt;A shortcut can be turned off and kept: a checkbox on each row; it stays configured and dimmed, and does nothing until turned back on.&lt;/li&gt;
+&lt;li&gt;The File menu's New Workspace, Open Deck Document, New Board Window and the two Save commands are rebindable, and the menu shows the current shortcut.&lt;/li&gt;
+&lt;li&gt;⌘1…⌘8 select that deck and ⌘9 the last, as Chrome does with tabs.&lt;/li&gt;
+&lt;li&gt;The title bar's + and deck layout menus show each item's shortcut.&lt;/li&gt;
+&lt;li&gt;Preferences ▸ Integrations ▸ Dozable: what Dozable is and does here, a master switch, whether doz is installed and its version (with a refresh button), its command, and a Homebrew install run in a visible Terminal.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;⇧⌘= now fits fewer decks and ⇧⌘− fits more.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;A launch no longer restores empty board windows.&lt;/li&gt;
+&lt;li&gt;A New Tab page restored at launch now gains its "in a doz session" rows.&lt;/li&gt;
+&lt;li&gt;Shortcuts macOS holds only on keypad keys, or that macOS does not name, no longer show a false ⚠ (Zoom's keypad keys, ⇧⌘F).&lt;/li&gt;
+&lt;li&gt;Tooltips that named stale shortcuts (Overview's ⇧⌘\) now read the keymap.&lt;/li&gt;
+&lt;/ul&gt;</description>
+  <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-0.3.46-64.zip" length="29425298" type="application/octet-stream" sparkle:edSignature="d4lgtFisQ6IAUeHyBZm4LoEe9dkNWMouKjzCRTJV2/i0taMdXsyh1fOCAHyhRz3v9NPhUi1+p5ak9Zk9tl5XDQ==" />
+</item>
