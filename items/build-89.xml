@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item xmlns:deck="https://updates.deckosaurus.com/ns" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <title>Deckosaurus 0.3.71</title>
+  <sparkle:version>89</sparkle:version>
+  <sparkle:shortVersionString>0.3.71</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+  <sparkle:channel>canary</sparkle:channel>
+  <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/0.3.71-89.html</sparkle:releaseNotesLink>
+  <deck:entered channel="canary" date="2026-12-14" />
+  <description>&lt;h2&gt;Deckosaurus 0.3.71&lt;/h2&gt;
+&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;CI's main test run is about 7 s shorter: the Whiteboard tests (5.7 s → 0.2 s) and the agent-bridge listener tests (6.2 s → 4.4 s) now wait for the work to finish instead of sleeping past it. Every timing the app uses is unchanged; the tests check the same things, a few more strictly.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;An agent-bridge test's background thread kept writing for 4 s to a connection the test had already closed.&lt;/li&gt;
+&lt;/ul&gt;</description>
+  <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-0.3.71-89.zip" length="29549885" type="application/octet-stream" sparkle:edSignature="1TvgI8gcZqB565NMnsjuFPD1540OVFk2gZV4pqE5pJEMBsKTHUck4kXkBx6UlqRTrZ3csomi8WNPIklX4DwvCQ==" />
+</item>
