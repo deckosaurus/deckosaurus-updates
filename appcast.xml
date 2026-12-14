@@ -6,6 +6,18 @@
     <description>Updates for Deckosaurus.</description>
     <language>en</language>
     <item>
+      <title>Deckosaurus 0.3.70</title>
+      <sparkle:version>88</sparkle:version>
+      <sparkle:shortVersionString>0.3.70</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>canary</sparkle:channel>
+      <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/0.3.70-88.html</sparkle:releaseNotesLink>
+      <deck:entered channel="canary" date="2026-12-14" />
+      <description>&lt;h2&gt;Deckosaurus 0.3.70&lt;/h2&gt;
+&lt;p&gt;&lt;code&gt;doz sessions watch @mac --json&lt;/code&gt; pushes this Mac's sessions' status as it changes — a snapshot first, then one JSON line per change, and nothing while nothing changes — instead of a client asking for the whole list every few seconds. The daemon works the status out once per change for every watcher, and the watch never starts a daemon, reconnects by itself across restarts and upgrades, and ends with the app that started it; its lines are a public, versioned format. Deckosaurus now runs one watch per host for the whole app in place of a &lt;code&gt;doz sessions ls&lt;/code&gt; every 4 seconds per board, and falls back to polling an older doz. On a test store a state change reached Deckosaurus in about 12 ms, and the watch cost the daemon nothing measurable.&lt;/p&gt;</description>
+      <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-0.3.70-88.zip" length="29616452" type="application/octet-stream" sparkle:edSignature="fwF+HAt2a71gbTpmx8WISk001RfRY/TQ9at2CVWDkfym0hKYX5NlKdIYlF/knyfFPF/TilCqqufOSpUnSzLLBg==" />
+    </item>
+    <item>
       <title>Deckosaurus 0.3.67</title>
       <sparkle:version>85</sparkle:version>
       <sparkle:shortVersionString>0.3.67</sparkle:shortVersionString>

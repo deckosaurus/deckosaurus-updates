@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Deckosaurus 0.3.70</title>
+<style>
+  /* Sparkle's update dialog shows this page in a web view over its own (dark-mode) background: declare both
+     schemes and colour from the system, never a fixed near-black, or the notes are unreadable in dark mode. */
+  :root { color-scheme: light dark; }
+  body { font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+          max-width: 640px; margin: 48px auto; padding: 0 24px; color: CanvasText; background: transparent; }
+  h1, h2, h3, h4, h5, h6 { line-height: 1.25; }
+  code { background: rgba(127, 127, 127, 0.16); padding: 0.1em 0.4em; border-radius: 4px; font-size: 0.9em; }
+  pre { background: rgba(127, 127, 127, 0.16); padding: 12px 16px; border-radius: 8px; overflow-x: auto; }
+  pre code { background: none; padding: 0; }
+  a { color: LinkText; }
+  @media (prefers-color-scheme: dark) { a { color: #4da3ff; } }
+</style>
+</head>
+<body>
+<h2>Deckosaurus 0.3.70</h2>
+<p><code>doz sessions watch @mac --json</code> pushes this Mac's sessions' status as it changes — a snapshot first, then one JSON line per change, and nothing while nothing changes — instead of a client asking for the whole list every few seconds. The daemon works the status out once per change for every watcher, and the watch never starts a daemon, reconnects by itself across restarts and upgrades, and ends with the app that started it; its lines are a public, versioned format. Deckosaurus now runs one watch per host for the whole app in place of a <code>doz sessions ls</code> every 4 seconds per board, and falls back to polling an older doz. On a test store a state change reached Deckosaurus in about 12 ms, and the watch cost the daemon nothing measurable.</p>
+</body>
+</html>
