@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item xmlns:deck="https://updates.deckosaurus.com/ns" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <title>Deckosaurus 0.3.65</title>
+  <sparkle:version>83</sparkle:version>
+  <sparkle:shortVersionString>0.3.65</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+  <sparkle:channel>canary</sparkle:channel>
+  <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/0.3.65-83.html</sparkle:releaseNotesLink>
+  <deck:entered channel="canary" date="2026-12-14" />
+  <description>&lt;h2&gt;Deckosaurus 0.3.65&lt;/h2&gt;
+&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Builds and CI are faster. The audit scans take 12 s in CI instead of 81 s (10 s instead of 157 s locally), because each scan reads the tree once instead of once per pattern. CI builds the app and its tests in one pass (64 s → 24 s for that step), and a push to &lt;code&gt;main&lt;/code&gt; no longer re-tests a tree its pull request already passed.&lt;/li&gt;
+&lt;li&gt;CI no longer rebuilds everything on almost every run: two small jobs were wiping the shared build folder, and every job was capped at 3 parallel compiles on the 8-core runners.&lt;/li&gt;
+&lt;li&gt;Local builds no longer recompile or relink everything when they are started from a different place (a shell, &lt;code&gt;make dev&lt;/code&gt;, a Python script): a no-change build is ~2.5 s instead of 15–42 s, and starting one from Python no longer recompiles all ~1,450 files.&lt;/li&gt;
+&lt;li&gt;The release chain skips its test run when CI already passed that exact tree, reruns just the failing test class once on a failure (recording it as flaky), and can time every step (&lt;code&gt;make release-timed&lt;/code&gt;). &lt;code&gt;/sdlc:ship&lt;/code&gt; starts a canary build after an app merge.&lt;/li&gt;
+&lt;li&gt;The test suite is smaller and quicker: 194 tests of dead code or of little value are gone (the suite went from 113 s to 98 s on the CI Mac).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Removed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Every test that opened an AppKit window is deleted, and the window-test switch with it; a test may no longer create a window (&lt;code&gt;make audit-window-tests&lt;/code&gt;). The window-free tests that shared their files now run everywhere.&lt;/li&gt;
+&lt;/ul&gt;</description>
+  <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-0.3.65-83.zip" length="29529825" type="application/octet-stream" sparkle:edSignature="qEf7UI0IlgHomAtp7CfpuDw9uMSK2hkYVh2OVyVKMQCd/S/ZCXkrEfyT5SUbuETYxO4og87DDWegBXkhFxiuBQ==" />
+</item>
