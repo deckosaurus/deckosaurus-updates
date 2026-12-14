@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item xmlns:deck="https://updates.deckosaurus.com/ns" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <title>Deckosaurus 0.3.73</title>
+  <sparkle:version>91</sparkle:version>
+  <sparkle:shortVersionString>0.3.73</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+  <sparkle:channel>canary</sparkle:channel>
+  <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/0.3.73-91.html</sparkle:releaseNotesLink>
+  <deck:entered channel="canary" date="2026-12-14" />
+  <description>&lt;h2&gt;Deckosaurus 0.3.73&lt;/h2&gt;
+&lt;p&gt;Dozable and Deckosaurus no longer build a new date formatter each time they read or write a date — about 44 places in Dozable (the history index among them, every 30 seconds) and 13 in Deckosaurus now share one per format, with the same output and the same dates accepted as before. Building a formatter is slow and takes a lock every program shares, so this takes more load off the daemon.&lt;/p&gt;</description>
+  <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-0.3.73-91.zip" length="29619701" type="application/octet-stream" sparkle:edSignature="x3miTJiQI+LuNjn/8lbLf6uCwxI7t3l0VSpAVD6J/9Uexyc/b1tBnfL/aI2XtHel0CG/xqWDNgRNYu1/xl05DQ==" />
+</item>
