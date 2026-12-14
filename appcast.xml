@@ -6,6 +6,26 @@
     <description>Updates for Deckosaurus.</description>
     <language>en</language>
     <item>
+      <title>Deckosaurus 0.3.74</title>
+      <sparkle:version>92</sparkle:version>
+      <sparkle:shortVersionString>0.3.74</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>canary</sparkle:channel>
+      <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/0.3.74-92.html</sparkle:releaseNotesLink>
+      <deck:entered channel="canary" date="2026-12-14" />
+      <description>&lt;h2&gt;Deckosaurus 0.3.74&lt;/h2&gt;
+&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;CI is about 40% faster on m1max3, now the only CI runner: the test suite runs as five concurrent test processes (never &lt;code&gt;--parallel&lt;/code&gt;; each runs its classes in order), split by measured class time, with the settings-sharing tests run first on their own. The test step went from 82 s to about 17–19 s and a warm CI run from 149 s to about 91 s; 10 consecutive runs were green with every test counted exactly once.&lt;/li&gt;
+&lt;li&gt;Local &lt;code&gt;make test&lt;/code&gt; and every other runner are unchanged (one process) unless &lt;code&gt;TEST_SHARDS&lt;/code&gt; is set.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Three tests that could collide when run in separate processes now use their own settings or directories (terminal split restore, terminal history), and a live-preview test no longer races its own file watcher.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-0.3.74-92.zip" length="29549310" type="application/octet-stream" sparkle:edSignature="auyaeeCsrJVKOwVQxpxNvutKEzkbN84xtnC9+795n9fr/hD2hA+TwmiSyfipbY2FtMVteYfbonSelXkFt1F+Dg==" />
+    </item>
+    <item>
       <title>Deckosaurus 0.3.73</title>
       <sparkle:version>91</sparkle:version>
       <sparkle:shortVersionString>0.3.73</sparkle:shortVersionString>
