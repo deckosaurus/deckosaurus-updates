@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item xmlns:deck="https://updates.deckosaurus.com/ns" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <title>Deckosaurus 26.12.3</title>
+  <sparkle:version>100</sparkle:version>
+  <sparkle:shortVersionString>26.12.3</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+  <sparkle:channel>canary</sparkle:channel>
+  <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/26.12.3-100.html</sparkle:releaseNotesLink>
+  <deck:entered channel="canary" date="2026-12-15" />
+  <description>&lt;h2&gt;Deckosaurus 26.12.3&lt;/h2&gt;
+&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;The dark appearance now matches IntelliJ's dark theme, measured rather than eyeballed. The window title bar, tab strips, terminal background, board and gaps use IntelliJ's own greys. Every surface measures ΔE 0.00 against IntelliJ, where the title bar was 10.56 and the tab bar 14.46. The light appearance is unchanged.&lt;/li&gt;
+&lt;li&gt;Terminal text renders as IntelliJ's does. There is a new built-in theme, IntelliJ Dark, and the default text weight and line height now match. Strokes are within 2% of IntelliJ's on the same text, and the line height is identical; in a blind A/B test the owner could not tell the two apps apart. A theme you chose yourself is kept. The line height can be changed in Preferences.&lt;/li&gt;
+&lt;li&gt;Workspace colours in deck headers. The active deck's header shows its workspace colour, solid; other decks show it as a fading wash. The colours are derived so that every one has readable title text and stays distinct from the others. A workspace with no colour gets a dark neutral header.&lt;/li&gt;
+&lt;li&gt;Quieter tabs. The active tab is marked by a square 2 pt line under it. Tabs are tighter, every tab reserves room for its ⋮ and ✕ so nothing shifts on hover, and the ✕, + and overflow ⌄ match the other controls.&lt;/li&gt;
+&lt;li&gt;Quieter deck headers. A deck's controls show on hover; the active deck's ✕ is always shown.&lt;/li&gt;
+&lt;li&gt;The deck tiles sit in a real toolbar item in the title bar, centred, larger, and no longer overlapping. Notifications show as a coloured badge on the bottom edge of a tile, and "needs you" bounces. A new Simple style (in the tiles' ⌄ menu) draws outlines, with only the active deck filled. Running dots are off by default.&lt;/li&gt;
+&lt;li&gt;The Dashboard gets its height back. The page selector floats at the top only when there is more than one page and the pointer is near the top.&lt;/li&gt;
+&lt;li&gt;New decks open on the New Tab chooser with a taller (200 pt) Dashboard.&lt;/li&gt;
+&lt;/ul&gt;</description>
+  <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-26.12.3-100.zip" length="37967109" type="application/octet-stream" sparkle:edSignature="Byy09k4ON7I4ZpWLP7wsF1aqRznswNSXvJq9yYhy7aA1ehfLDfqfKLLmDynRoZ1ax3QcKmo8lMHMb+Dv4uAWAQ==" />
+</item>
