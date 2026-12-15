@@ -6,6 +6,26 @@
     <description>Updates for Deckosaurus.</description>
     <language>en</language>
     <item>
+      <title>Deckosaurus 26.12.1</title>
+      <sparkle:version>98</sparkle:version>
+      <sparkle:shortVersionString>26.12.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>canary</sparkle:channel>
+      <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/26.12.1-98.html</sparkle:releaseNotesLink>
+      <deck:entered channel="canary" date="2026-12-15" />
+      <description>&lt;h2&gt;Deckosaurus 26.12.1&lt;/h2&gt;
+&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Faster builds of the app itself: the board's main model no longer makes the compiler re-read its whole 4,400-line class for every member (19% less type-checking in the main module, and about 0.8 s off every rebuild that touches it), and every compiler warning is fixed (216 of them), so a cold local debug build no longer spends ~50 s printing warnings after compiling (211 s → 144 s).&lt;/li&gt;
+&lt;li&gt;CI: a manual run with no runner chosen now goes to the same Mac as pull requests (it went to m1b), a new &lt;code&gt;deck_jobs&lt;/code&gt; option sets &lt;code&gt;-j&lt;/code&gt; for one run, and m1max3 builds at &lt;code&gt;-j 8&lt;/code&gt; — measured like for like, &lt;code&gt;-j 10&lt;/code&gt; gained nothing on its 8 performance cores.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Tests that touched main-thread state from synchronous setup now set up and tear down on the main thread.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-26.12.1-98.zip" length="29550573" type="application/octet-stream" sparkle:edSignature="iRnToTbAiIndI0Dsyuq/AS/tw23B+5Bi5o2ZKsJ/vb+6h7+hieUPEJq2ON1Ac9Zn5zLHmvhVQ7U6OBCwJdIzDQ==" />
+    </item>
+    <item>
       <title>Deckosaurus 0.3.74</title>
       <sparkle:version>92</sparkle:version>
       <sparkle:shortVersionString>0.3.74</sparkle:shortVersionString>
