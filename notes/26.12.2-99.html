@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Deckosaurus 26.12.2</title>
+<style>
+  /* Sparkle's update dialog shows this page in a web view over its own (dark-mode) background: declare both
+     schemes and colour from the system, never a fixed near-black, or the notes are unreadable in dark mode. */
+  :root { color-scheme: light dark; }
+  body { font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+          max-width: 640px; margin: 48px auto; padding: 0 24px; color: CanvasText; background: transparent; }
+  h1, h2, h3, h4, h5, h6 { line-height: 1.25; }
+  code { background: rgba(127, 127, 127, 0.16); padding: 0.1em 0.4em; border-radius: 4px; font-size: 0.9em; }
+  pre { background: rgba(127, 127, 127, 0.16); padding: 12px 16px; border-radius: 8px; overflow-x: auto; }
+  pre code { background: none; padding: 0; }
+  a { color: LinkText; }
+  @media (prefers-color-scheme: dark) { a { color: #4da3ff; } }
+</style>
+</head>
+<body>
+<h2>Deckosaurus 26.12.2</h2>
+<h3>Changed</h3>
+<ul>
+<li>Faster release builds: the app's main module is split into four that build side by side — Base (shared models and seams), Core (the board, terminals, editor), Workbench (chat, Dashboard, agent bridge, Settings) and Mermaid (the diagram renderer) — instead of one long single-threaded compile. Measured on m1max3: a release compile from nothing 294 s → 195 s (−34%), and the part every canary rebuilds 159 s → 105 s (−34%). Debug builds and what the app does are unchanged; the module layout and its dependency rule are documented in the app's CLAUDE.md.</li>
+</ul>
+</body>
+</html>

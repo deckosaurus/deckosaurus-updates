@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item xmlns:deck="https://updates.deckosaurus.com/ns" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <title>Deckosaurus 26.12.2</title>
+  <sparkle:version>99</sparkle:version>
+  <sparkle:shortVersionString>26.12.2</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+  <sparkle:channel>canary</sparkle:channel>
+  <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/26.12.2-99.html</sparkle:releaseNotesLink>
+  <deck:entered channel="canary" date="2026-12-15" />
+  <description>&lt;h2&gt;Deckosaurus 26.12.2&lt;/h2&gt;
+&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Faster release builds: the app's main module is split into four that build side by side — Base (shared models and seams), Core (the board, terminals, editor), Workbench (chat, Dashboard, agent bridge, Settings) and Mermaid (the diagram renderer) — instead of one long single-threaded compile. Measured on m1max3: a release compile from nothing 294 s → 195 s (−34%), and the part every canary rebuilds 159 s → 105 s (−34%). Debug builds and what the app does are unchanged; the module layout and its dependency rule are documented in the app's CLAUDE.md.&lt;/li&gt;
+&lt;/ul&gt;</description>
+  <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-26.12.2-99.zip" length="37951545" type="application/octet-stream" sparkle:edSignature="Oy88e6eUmBIgvWOtenPPbnbCts86EzcnqBBNfmkAOp9QFF8DZrBFs8WSIMs5Gj4Pg1ZSj7ACKpfKOqdbTalOBA==" />
+</item>
