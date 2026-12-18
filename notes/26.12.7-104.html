@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Deckosaurus 26.12.7</title>
+<style>
+  /* Sparkle's update dialog shows this page in a web view over its own (dark-mode) background: declare both
+     schemes and colour from the system, never a fixed near-black, or the notes are unreadable in dark mode. */
+  :root { color-scheme: light dark; }
+  body { font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+          max-width: 640px; margin: 48px auto; padding: 0 24px; color: CanvasText; background: transparent; }
+  h1, h2, h3, h4, h5, h6 { line-height: 1.25; }
+  code { background: rgba(127, 127, 127, 0.16); padding: 0.1em 0.4em; border-radius: 4px; font-size: 0.9em; }
+  pre { background: rgba(127, 127, 127, 0.16); padding: 12px 16px; border-radius: 8px; overflow-x: auto; }
+  pre code { background: none; padding: 0; }
+  a { color: LinkText; }
+  @media (prefers-color-scheme: dark) { a { color: #4da3ff; } }
+</style>
+</head>
+<body>
+<h2>Deckosaurus 26.12.7</h2>
+<h3>Added</h3>
+<ul>
+<li><strong>CSV and TSV open as tables.</strong> Source | Both | Preview, with Wrap | Scroll. The header row is pinned. A Header switch makes the first row ordinary data, and a Rows switch adds small row numbers; both are kept per tab. Number columns are right-aligned, and the strip shows rows × columns. You can select rows or a column and copy them as tab-separated text, including rows scrolled off screen. In Both, the source and the table scroll together. Typing in the source updates the table within about a second, and a 50,000-row file scrolls smoothly. Files over 10 MB show the editor's message.</li>
+<li><strong>Live HTML and SVG previews.</strong> Typing in Both updates the page within about half a second, without saving. The preview follows you to the part you are editing, and relative stylesheets, images and scripts load. Links to other files open as tabs, and nothing outside the page's folder loads. A broken SVG keeps its last good drawing under a short error line.</li>
+<li><strong>Syntax colouring for Markdown and Mermaid.</strong> Markdown gets headings, emphasis, code, links, quotes, list and task markers, tables and YAML front matter, and a fenced block is coloured as its language. <code>.mmd</code> / <code>.mermaid</code> files get comments, directives, diagram keywords, arrows and strings.</li>
+<li><strong>Tree-sitter colouring for JavaScript (and JSX), Python and Bash</strong>, including <code>.zsh</code>, the shell dotfiles and <code>.pyi</code>. In JSON and YAML, <code>true</code> / <code>false</code> / <code>null</code> take the keyword colour.</li>
+<li><strong>Completions.</strong> In Markdown, a list opens as you type <code>](</code> (files next to the document), <code>](#</code> (its headings) or a code fence (language names). ⌃Space opens it anywhere else: Mermaid diagram types, keywords and node ids; JavaScript, Python and shell keywords and words from the file. ⌃Space is rebindable in Settings ▸ Keyboard Shortcuts, which flags a clash with macOS's own ⌃Space.</li>
+<li><strong>Format Document</strong> (⇧⌥F, or ⋯ in the strip): aligns Markdown tables and trims trailing spaces, keeping hard breaks and code; re-indents JSON, keeping key order and values; tidies Mermaid whitespace. One ⌘Z undoes it and puts the selection back.</li>
+<li><strong>Unsaved edits survive a quit, a crash or a Force Quit.</strong> A tab comes back with its changes, still unsaved, and a note saying so. If the file changed on disk meanwhile, you are asked to Reload or Keep Mine.</li>
+<li><strong>The File Explorer browses with the arrow keys.</strong> ↑ / ↓ move through files with the Peek tab following; → / ← open and close folders; Return keeps the tab; typing a name selects it.</li>
+</ul>
+<h3>Changed</h3>
+<ul>
+<li>The single-click tab is now called the <strong>Peek tab</strong> everywhere: an italic title, a "Peek — read-only" bar with Keep Open, and "Peek tabs are read-only" in Settings. "Preview" now only means the rendered view.</li>
+<li>A long Markdown preview ends at its last line instead of a page of blank space, and typing near the end no longer grows it. A small file with a diagram shows no scroll-sync icon, because it can't sync.</li>
+<li>The live preview of big Markdown files does less work: switching modes without editing re-renders nothing, and a cold open in Both reads the file once.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>Long Markdown tables no longer turn into plain text with pipes partway down (VERSIONS.md's dozable table broke after about 6 KB).</li>
+<li>A tab with unsaved edits now notices when its file changes on disk, and a clean tab reloaded from disk is coloured at once.</li>
+<li>⌘A highlights every line, the last one included.</li>
+</ul>
+<h2>Also in this build: 26.12.4 (not released to canary on its own)</h2>
+<h4>Added</h4>
+<ul>
+<li><strong>Maximize and Restore.</strong> Double-clicking a tab, or the empty part of a pane's tab strip, maximizes that pane over the whole content area. An orange Restore button sits where − was, and ⌘⌥\ toggles it. Holding ⌥ (a setting) maximizes within the pane's stack instead. Hide is locked while maximized, and the first hide shows a short help pointer.</li>
+<li><strong>Pop Out</strong> (renamed from Expand to Window) floats a pane in its own window, with its own full-screen control; Esc steps out one level at a time.</li>
+<li><strong>The Dashboard as a tab.</strong> It has no strip of its own, and its controls appear when you linger near its top-right corner (a faint dashed outline shows where). Drag it by its grabber to another pane (⌥ picks the column side), or use Move To ▸. Tabs dropped onto its canvas share its pane. <strong>Reset Dashboard Position</strong> puts everything back.</li>
+<li><strong>Dashboard placement in focus mode:</strong> Auto (it goes to the right when it would be tall), Right or Above. Dragging it yourself makes the choice Manual. <strong>Show in Decks Mode</strong> for Documents and the Terminal, and sensible defaults for a new deck.</li>
+<li><strong>Return to … Pane</strong> on any tab moved away from where it started.</li>
+<li><strong>Agent boards:</strong> a guideline for how an agent shows its work (<code>docs/AGENT-BOARDS.md</code>), and the Departures board, with five looks you switch in the widget.</li>
+<li><strong>Widgets open links and deck files.</strong> A web link opens where "Open web links in" says (⌥ opens it in the other place). A <code>deckfile:</code> or <code>file:///</code> link to a workspace file opens it as a Documents tab, and a path outside the workspace is refused and logged.</li>
+</ul>
+<h4>Changed</h4>
+<ul>
+<li>Main's width is no longer capped as a pane: the readable width moved into its content, with handles you drag. When the right column has nothing in it, Main takes the whole width.</li>
+<li>Heights are kept per mode (decks and focus).</li>
+<li>A big whiteboard loads and replays off the main thread behind a loading overlay, so it never stalls the app.</li>
+<li>The app runs git far less when idle: about 9.5 times a minute with five workspaces on screen, down from 60. Every git it starts is now logged (<code>git.spawn</code>), so it can be measured.</li>
+</ul>
+<h4>Fixed</h4>
+<ul>
+<li>A launch hang with a large whiteboard.</li>
+<li><code>deck</code> works in the dev app's own terminals.</li>
+<li>The Dashboard's grabber was invisible (an icon name that doesn't exist); a test now checks every icon name.</li>
+<li>Tabs could be dropped onto the Dashboard's canvas only in a strip a few pixels tall.</li>
+<li>The terminal's width handles moved half as far as the mouse.</li>
+<li>Documents moved into the Terminal pane got the terminal's width handles and a blank first frame.</li>
+<li>Moving the Dashboard left an empty pane behind, and the divider between a right-hand Dashboard and Documents was missing.</li>
+</ul>
+</body>
+</html>
