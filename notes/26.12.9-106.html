@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Deckosaurus 26.12.9</title>
+<style>
+  /* Sparkle's update dialog shows this page in a web view over its own (dark-mode) background: declare both
+     schemes and colour from the system, never a fixed near-black, or the notes are unreadable in dark mode. */
+  :root { color-scheme: light dark; }
+  body { font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+          max-width: 640px; margin: 48px auto; padding: 0 24px; color: CanvasText; background: transparent; }
+  h1, h2, h3, h4, h5, h6 { line-height: 1.25; }
+  code { background: rgba(127, 127, 127, 0.16); padding: 0.1em 0.4em; border-radius: 4px; font-size: 0.9em; }
+  pre { background: rgba(127, 127, 127, 0.16); padding: 12px 16px; border-radius: 8px; overflow-x: auto; }
+  pre code { background: none; padding: 0; }
+  a { color: LinkText; }
+  @media (prefers-color-scheme: dark) { a { color: #4da3ff; } }
+</style>
+</head>
+<body>
+<h2>Deckosaurus 26.12.9</h2>
+<h3>Added</h3>
+<ul>
+<li><strong>Line counts beside the branch.</strong> The title-bar git chip and the Git Status widget show lines added (+N, green) and deleted (−M, red), with untracked files as a count. Saving, staging, committing, discarding or switching branch updates them within about a second, and a screen reader reads them as words.</li>
+<li><strong>Git marks in the File Explorer.</strong> Each changed file, and every folder above it, is marked as modified, added, deleted or untracked. Deleted files stay in the tree, struck through and dimmed, and git-ignored files are dimmed. The Explorer's ⋮ menu has <strong>Show Git Info</strong> (that deck's Explorer only), <strong>Show Deleted Files</strong> and <strong>Dim Ignored Files</strong>, all on by default and remembered per workspace.</li>
+<li><strong>Source Control is the Git panel</strong>, and the Dashboard's Git widget at sizes M and L shows the same panel: repository, branch, state, counts and files in Staged, Changes and Conflicts. Stage and unstage per file (a partly staged file appears in both groups), Fetch (only when pressed), Stash and Pop, and Continue… / Abort… for a merge, rebase or cherry-pick, each asking first. Nothing destructive is offered: no Discard, force, amend or skip-hooks.</li>
+<li><strong>States and errors in words.</strong> The chip and the panel name the repository's state (MERGING, REBASING with its step, CHERRY-PICK, DETACHED, BISECTING, NO UPSTREAM and the rest), with a candy-cane fill for errors and warnings. A failed push or pull shows its error in the panel and a ! on the chip until dismissed; started from the chip's popup with no panel on screen, it shows an alert.</li>
+<li><strong>The title-bar chip's own controls,</strong> beside the search box in its popup: text size (Small, Medium, Large) and Opaque / Transparent. A second click on the chip closes the popup.</li>
+<li><strong>Settings ▸ Appearance ▸ Deck Title Bar:</strong> Tint as Solid, Gradient (the new default, for the chip's contrast) or Border, and a Gradient fade slider.</li>
+</ul>
+<h3>Changed</h3>
+<ul>
+<li><strong>Git runs only when something changes, and only for decks on screen.</strong> No more polling: with nothing changing the app runs no git at all, a build that writes only to ignored folders starts none, and a burst of saves causes at most two refreshes. A deck you can't see (another deck, a background window tab, Deckosaurus covered or minimised) runs no git while its files change, and catches up with one quick refresh when it comes back. Switching back to the app refreshes only the decks on screen. UI Performance decides how long a hidden deck's watcher is kept.</li>
+<li>The description of git support in Settings ▸ General says what it shows and when git runs.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>Running <code>git init</code> in a deck's folder shows the title-bar chip within about a second.</li>
+<li>Typing in the Git panel's commit message box keeps the focus there while files change.</li>
+</ul>
+</body>
+</html>

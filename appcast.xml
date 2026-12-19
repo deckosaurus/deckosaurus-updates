@@ -6,6 +6,36 @@
     <description>Updates for Deckosaurus.</description>
     <language>en</language>
     <item>
+      <title>Deckosaurus 26.12.9</title>
+      <sparkle:version>106</sparkle:version>
+      <sparkle:shortVersionString>26.12.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>canary</sparkle:channel>
+      <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/26.12.9-106.html</sparkle:releaseNotesLink>
+      <deck:entered channel="canary" date="2026-12-19" />
+      <description>&lt;h2&gt;Deckosaurus 26.12.9&lt;/h2&gt;
+&lt;h3&gt;Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Line counts beside the branch.&lt;/strong&gt; The title-bar git chip and the Git Status widget show lines added (+N, green) and deleted (−M, red), with untracked files as a count. Saving, staging, committing, discarding or switching branch updates them within about a second, and a screen reader reads them as words.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Git marks in the File Explorer.&lt;/strong&gt; Each changed file, and every folder above it, is marked as modified, added, deleted or untracked. Deleted files stay in the tree, struck through and dimmed, and git-ignored files are dimmed. The Explorer's ⋮ menu has &lt;strong&gt;Show Git Info&lt;/strong&gt; (that deck's Explorer only), &lt;strong&gt;Show Deleted Files&lt;/strong&gt; and &lt;strong&gt;Dim Ignored Files&lt;/strong&gt;, all on by default and remembered per workspace.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Source Control is the Git panel&lt;/strong&gt;, and the Dashboard's Git widget at sizes M and L shows the same panel: repository, branch, state, counts and files in Staged, Changes and Conflicts. Stage and unstage per file (a partly staged file appears in both groups), Fetch (only when pressed), Stash and Pop, and Continue… / Abort… for a merge, rebase or cherry-pick, each asking first. Nothing destructive is offered: no Discard, force, amend or skip-hooks.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;States and errors in words.&lt;/strong&gt; The chip and the panel name the repository's state (MERGING, REBASING with its step, CHERRY-PICK, DETACHED, BISECTING, NO UPSTREAM and the rest), with a candy-cane fill for errors and warnings. A failed push or pull shows its error in the panel and a ! on the chip until dismissed; started from the chip's popup with no panel on screen, it shows an alert.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The title-bar chip's own controls,&lt;/strong&gt; beside the search box in its popup: text size (Small, Medium, Large) and Opaque / Transparent. A second click on the chip closes the popup.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Settings ▸ Appearance ▸ Deck Title Bar:&lt;/strong&gt; Tint as Solid, Gradient (the new default, for the chip's contrast) or Border, and a Gradient fade slider.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Git runs only when something changes, and only for decks on screen.&lt;/strong&gt; No more polling: with nothing changing the app runs no git at all, a build that writes only to ignored folders starts none, and a burst of saves causes at most two refreshes. A deck you can't see (another deck, a background window tab, Deckosaurus covered or minimised) runs no git while its files change, and catches up with one quick refresh when it comes back. Switching back to the app refreshes only the decks on screen. UI Performance decides how long a hidden deck's watcher is kept.&lt;/li&gt;
+&lt;li&gt;The description of git support in Settings ▸ General says what it shows and when git runs.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Running &lt;code&gt;git init&lt;/code&gt; in a deck's folder shows the title-bar chip within about a second.&lt;/li&gt;
+&lt;li&gt;Typing in the Git panel's commit message box keeps the focus there while files change.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-26.12.9-106.zip" length="30872950" type="application/octet-stream" sparkle:edSignature="bmdtM66gseC6nX1gLYjcuX4ZUzmENnWnsTCa/Dbk0VuzTwJPvdPVoNGjUg+458CmBq1WtaYvLFMksUxFo3TDBw==" />
+    </item>
+    <item>
       <title>Deckosaurus 26.12.7</title>
       <sparkle:version>104</sparkle:version>
       <sparkle:shortVersionString>26.12.7</sparkle:shortVersionString>
