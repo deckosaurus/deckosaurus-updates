@@ -6,6 +6,25 @@
     <description>Updates for Deckosaurus.</description>
     <language>en</language>
     <item>
+      <title>Deckosaurus 26.12.13</title>
+      <sparkle:version>110</sparkle:version>
+      <sparkle:shortVersionString>26.12.13</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>canary</sparkle:channel>
+      <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/26.12.13-110.html</sparkle:releaseNotesLink>
+      <deck:entered channel="canary" date="2026-12-21" />
+      <description>&lt;h2&gt;Deckosaurus 26.12.13&lt;/h2&gt;
+&lt;h3&gt;Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Release downloads are about 8 MB smaller: a release build no longer ships a resource bundle left over from an earlier build. Since the module split (26.12.2) the app had carried a second, identical 14.8 MB copy of its resources; release builds now clear old resource bundles before compiling, so only what the build itself produces goes into the app (26.12.7 → 26.12.9: disk image 43.4 → 34.3 MB, app on disk 81.8 → 68.2 MB).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;A size history of every Deckosaurus release (disk image, update zip, app on disk, executable, resources), from 0.2.0 on, in the workspace's &lt;code&gt;docs/release-sizes/&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-26.12.13-110.zip" length="30890088" type="application/octet-stream" sparkle:edSignature="O9zi6OtT3BHQEcTg8h7HW3e1LuNxa3+l/c7cSm5tCvLm97eaeacqURi267ZOOY/oXB+KpJJNsZmoNihj6hJLBw==" />
+    </item>
+    <item>
       <title>Deckosaurus 26.12.10</title>
       <sparkle:version>107</sparkle:version>
       <sparkle:shortVersionString>26.12.10</sparkle:shortVersionString>
