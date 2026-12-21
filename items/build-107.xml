@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item xmlns:deck="https://updates.deckosaurus.com/ns" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <title>Deckosaurus 26.12.10</title>
+  <sparkle:version>107</sparkle:version>
+  <sparkle:shortVersionString>26.12.10</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+  <sparkle:channel>canary</sparkle:channel>
+  <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/26.12.10-107.html</sparkle:releaseNotesLink>
+  <deck:entered channel="canary" date="2026-12-21" />
+  <description>&lt;h2&gt;Deckosaurus 26.12.10&lt;/h2&gt;
+&lt;h3&gt;Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Terminal width in columns.&lt;/strong&gt; Settings ▸ Terminal ▸ Width chooses how a terminal sits in a wide pane: &lt;strong&gt;Max width, centred&lt;/strong&gt; (the default, 120 columns, with a handle each side) or &lt;strong&gt;Fill the pane&lt;/strong&gt; (no handles, so widening the container widens the terminal). Each terminal tab's ⋮ ▸ &lt;strong&gt;Width&lt;/strong&gt; overrides it for that tab — Auto (the setting), Fill the Pane or Max Width (N Columns) — and the tab keeps its choice across a relaunch. Dragging a handle sets the tab's column count; double-clicking one makes the tab fill its pane. Chats keep their readable column as before.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Close commands in the tab overflow menu.&lt;/strong&gt; The ⌄ menu a pane shows when its tabs don't fit starts with Close, Close Others, Close Tabs to the Right and Close All for the selected tab, then lists the tabs. Close Tabs to the Right is in every tab's menu too, and asks about unsaved documents first.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Markdown Preview tables no longer show blank bands while scrolling: every row's text is drawn, and no row is cut off mid-cell.&lt;/li&gt;
+&lt;li&gt;In focus mode with the Dashboard on the right (Auto or set by hand), the divider between Main and the right column is back.&lt;/li&gt;
+&lt;li&gt;A terminal reached in focus mode by a far jump (⌘1…⌘9, or a tile three or more decks away) now fills its pane's height instead of keeping the size it had in decks mode.&lt;/li&gt;
+&lt;li&gt;Double-clicking the window's title bar in empty space — either side of the deck tiles — fills the screen, and does it again to put the window back (or minimizes, per the system setting).&lt;/li&gt;
+&lt;li&gt;In the Terminal pane, a tab's Close Others and Close All now work (they did nothing).&lt;/li&gt;
+&lt;/ul&gt;</description>
+  <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-26.12.10-107.zip" length="30890099" type="application/octet-stream" sparkle:edSignature="PRsZm6hlzXrcm2jdaGF8lZDvNekQQeYd9efDWL+t+HqUrzooyh2HrCMe2m213/QziYsYnv45LIzOv9hAp4sxBg==" />
+</item>

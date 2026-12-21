@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Deckosaurus 26.12.10</title>
+<style>
+  /* Sparkle's update dialog shows this page in a web view over its own (dark-mode) background: declare both
+     schemes and colour from the system, never a fixed near-black, or the notes are unreadable in dark mode. */
+  :root { color-scheme: light dark; }
+  body { font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+          max-width: 640px; margin: 48px auto; padding: 0 24px; color: CanvasText; background: transparent; }
+  h1, h2, h3, h4, h5, h6 { line-height: 1.25; }
+  code { background: rgba(127, 127, 127, 0.16); padding: 0.1em 0.4em; border-radius: 4px; font-size: 0.9em; }
+  pre { background: rgba(127, 127, 127, 0.16); padding: 12px 16px; border-radius: 8px; overflow-x: auto; }
+  pre code { background: none; padding: 0; }
+  a { color: LinkText; }
+  @media (prefers-color-scheme: dark) { a { color: #4da3ff; } }
+</style>
+</head>
+<body>
+<h2>Deckosaurus 26.12.10</h2>
+<h3>Added</h3>
+<ul>
+<li><strong>Terminal width in columns.</strong> Settings ▸ Terminal ▸ Width chooses how a terminal sits in a wide pane: <strong>Max width, centred</strong> (the default, 120 columns, with a handle each side) or <strong>Fill the pane</strong> (no handles, so widening the container widens the terminal). Each terminal tab's ⋮ ▸ <strong>Width</strong> overrides it for that tab — Auto (the setting), Fill the Pane or Max Width (N Columns) — and the tab keeps its choice across a relaunch. Dragging a handle sets the tab's column count; double-clicking one makes the tab fill its pane. Chats keep their readable column as before.</li>
+<li><strong>Close commands in the tab overflow menu.</strong> The ⌄ menu a pane shows when its tabs don't fit starts with Close, Close Others, Close Tabs to the Right and Close All for the selected tab, then lists the tabs. Close Tabs to the Right is in every tab's menu too, and asks about unsaved documents first.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>Markdown Preview tables no longer show blank bands while scrolling: every row's text is drawn, and no row is cut off mid-cell.</li>
+<li>In focus mode with the Dashboard on the right (Auto or set by hand), the divider between Main and the right column is back.</li>
+<li>A terminal reached in focus mode by a far jump (⌘1…⌘9, or a tile three or more decks away) now fills its pane's height instead of keeping the size it had in decks mode.</li>
+<li>Double-clicking the window's title bar in empty space — either side of the deck tiles — fills the screen, and does it again to put the window back (or minimizes, per the system setting).</li>
+<li>In the Terminal pane, a tab's Close Others and Close All now work (they did nothing).</li>
+</ul>
+</body>
+</html>
