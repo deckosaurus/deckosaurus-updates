@@ -6,6 +6,38 @@
     <description>Updates for Deckosaurus.</description>
     <language>en</language>
     <item>
+      <title>Deckosaurus 26.12.16</title>
+      <sparkle:version>113</sparkle:version>
+      <sparkle:shortVersionString>26.12.16</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>canary</sparkle:channel>
+      <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/26.12.16-113.html</sparkle:releaseNotesLink>
+      <deck:entered channel="canary" date="2026-12-22" />
+      <description>&lt;h2&gt;Deckosaurus 26.12.16&lt;/h2&gt;
+&lt;h3&gt;Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Notifications say which agent, in which deck. A banner reads deck · agent first ("warp-bridge ▸ api · Claude Code"), then the terminal as its tab shows it and the state ("waiting on you", "your turn", "needs a look"). A terminal program's own banner (OSC 9) keeps its words, with the deck and terminal under them. Two agents in one deck put a count on the tile's badge and a line each in its hover card; clicking a line goes to that terminal.&lt;/li&gt;
+&lt;li&gt;A notification history. A bell in each board window's title bar counts what you have not seen; its list, newest first by day, goes to the deck and terminal of the entry you click. Mark all read, Clear (it asks first), kept across relaunches for 7 days or the newest 500. The count goes down as you look at a deck, by any route.&lt;/li&gt;
+&lt;li&gt;Preferences ▸ Notifications ▸ macOS banners says whether macOS lets the app post banners, in words, with Send Test Banner.&lt;/li&gt;
+&lt;li&gt;Notification bubbles under the tiles. One Liquid Glass bubble per window, centred under the tile strip, its sharp pointer at the newest deck's tile. The newest notification is full height in its workspace colour; the others are condensed lines under it, newest first, each with its age (now, 10 s steps, then minutes, then ten minutes). Click a line to go there; ✕ dismisses (the condensed lines show theirs on hover), and the header's ✕ dismisses them all. New notifications slide the list down, dismissed ones slide it up. Hover a line to point the arrow at its tile and ring the tile in its colour; hover a tile to light up its line instead of the tile's hover card. Your-turn and program notifications fade after 6 seconds unless the pointer is on them; the others stay until you look.&lt;/li&gt;
+&lt;li&gt;Resize the bubble by its corner grip: the width follows the pointer, the height snaps to whole lines.&lt;/li&gt;
+&lt;li&gt;A soft chime when a notification appears, with its own volume and an off switch (Preferences ▸ Notifications ▸ In-app bubbles).&lt;/li&gt;
+&lt;li&gt;Hold ⌘ for 300 ms to see each deck's number (1–8, 9 for the last) on its tile and on its notification, read from Keyboard Shortcuts, so a rebound Select Deck shows its new key.&lt;/li&gt;
+&lt;li&gt;The ⌄ tile menu has Show Notifications Under the Tiles, and in development builds Simulate Notifications.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Clicking a notification clears the tile's status mark (a setting, on by default).&lt;/li&gt;
+&lt;li&gt;The working dots on a tile's badge are bigger.&lt;/li&gt;
+&lt;li&gt;Another window's tiles are the same height as this window's, drawn as an outline with no fill.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Deckosaurus no longer burns CPU while agents work or wait. The tile badges' motion (the "needs you" hop, the working dots) is now run by Core Animation, so it no longer lays out the window's toolbar on every frame; the app stays near idle with agents working and waiting in several decks. The badges look and move as before.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-26.12.16-113.zip" length="31170654" type="application/octet-stream" sparkle:edSignature="8hLXm0RtEAfHAnZ7QGGWCwuVbl73Ov48tygewsJRUEktmiK56MdiZjurIM8napiRpUtUO60AxoBQStRHNNGXBQ==" />
+    </item>
+    <item>
       <title>Deckosaurus 26.12.14</title>
       <sparkle:version>111</sparkle:version>
       <sparkle:shortVersionString>26.12.14</sparkle:shortVersionString>
