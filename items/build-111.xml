@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item xmlns:deck="https://updates.deckosaurus.com/ns" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <title>Deckosaurus 26.12.14</title>
+  <sparkle:version>111</sparkle:version>
+  <sparkle:shortVersionString>26.12.14</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+  <sparkle:channel>canary</sparkle:channel>
+  <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/26.12.14-111.html</sparkle:releaseNotesLink>
+  <deck:entered channel="canary" date="2026-12-22" />
+  <description>&lt;h2&gt;Deckosaurus 26.12.14&lt;/h2&gt;
+&lt;h3&gt;Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;A new New Tab page.&lt;/strong&gt; The terminal agents are a table: one row each for Claude Code, Antigravity and a plain Terminal, with a column for starting it in this tab and one for running it in a doz session (a toggle turns it to one column per agent, remembered). A doz cell says &lt;strong&gt;Resume&lt;/strong&gt; when that agent's session already runs in the deck's folder — the page checks again while it is on screen — and shows the agent's colour icon with doz's underline; other cells are black and white. Keys: 1, 2 and T in this tab; D1, D2 and DT in doz (D then the key). The page is wider, and Agent Chat, now "Agent Chat (Experimental)", is at the bottom.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Attach to any doz session (DT).&lt;/strong&gt; New Tab ▸ DT opens doz's session picker (&lt;code&gt;doz a&lt;/code&gt;) in a new terminal. The tab carries doz's mark from the start, shows Claude Code's or Antigravity's icon when the session runs one, and attaches to the same session again after the app restarts.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Tabs named for their agent.&lt;/strong&gt; A terminal running Claude Code or Antigravity is titled "Claude", "Claude 2", "Antigravity" … from the moment it is chosen, with the agent's status after the name (Settings ▸ Terminal ▸ Behavior turns the status off).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Every way of starting an agent in a terminal — New Tab, "Start Claude Code here", or typing &lt;code&gt;claude&lt;/code&gt; / &lt;code&gt;agy&lt;/code&gt; in any of the app's terminals — goes through the same launch, so a typed &lt;code&gt;claude&lt;/code&gt; gets the deck's context and the &lt;code&gt;deck&lt;/code&gt; command, and the terminal shows &lt;code&gt;$ claude&lt;/code&gt; instead of a long command line. Antigravity starts full screen again, also when a tab is restored.&lt;/li&gt;
+&lt;li&gt;An empty pane offers one button, &lt;strong&gt;New Tab&lt;/strong&gt; (with its shortcut), centred and larger, above the split buttons.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;After a relaunch, a restored Claude Code or Antigravity tab resumes its conversation through the same launch, even while the app is still matching its terminals (it no longer prints "started without … launch").&lt;/li&gt;
+&lt;li&gt;A New Tab page restored at launch shows Resume for a doz session that already runs.&lt;/li&gt;
+&lt;/ul&gt;</description>
+  <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-26.12.14-111.zip" length="30946808" type="application/octet-stream" sparkle:edSignature="VJD0qwsApoHuIRiBCpvIUIqF6RcRSUuI31RbR8QGqcn6plefqSnwrneEU5EHAmjhbv8XkJOdvxIHZff3+R0aDQ==" />
+</item>

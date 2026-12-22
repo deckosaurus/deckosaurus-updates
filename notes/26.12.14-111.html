@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Deckosaurus 26.12.14</title>
+<style>
+  /* Sparkle's update dialog shows this page in a web view over its own (dark-mode) background: declare both
+     schemes and colour from the system, never a fixed near-black, or the notes are unreadable in dark mode. */
+  :root { color-scheme: light dark; }
+  body { font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+          max-width: 640px; margin: 48px auto; padding: 0 24px; color: CanvasText; background: transparent; }
+  h1, h2, h3, h4, h5, h6 { line-height: 1.25; }
+  code { background: rgba(127, 127, 127, 0.16); padding: 0.1em 0.4em; border-radius: 4px; font-size: 0.9em; }
+  pre { background: rgba(127, 127, 127, 0.16); padding: 12px 16px; border-radius: 8px; overflow-x: auto; }
+  pre code { background: none; padding: 0; }
+  a { color: LinkText; }
+  @media (prefers-color-scheme: dark) { a { color: #4da3ff; } }
+</style>
+</head>
+<body>
+<h2>Deckosaurus 26.12.14</h2>
+<h3>Added</h3>
+<ul>
+<li><strong>A new New Tab page.</strong> The terminal agents are a table: one row each for Claude Code, Antigravity and a plain Terminal, with a column for starting it in this tab and one for running it in a doz session (a toggle turns it to one column per agent, remembered). A doz cell says <strong>Resume</strong> when that agent's session already runs in the deck's folder — the page checks again while it is on screen — and shows the agent's colour icon with doz's underline; other cells are black and white. Keys: 1, 2 and T in this tab; D1, D2 and DT in doz (D then the key). The page is wider, and Agent Chat, now "Agent Chat (Experimental)", is at the bottom.</li>
+<li><strong>Attach to any doz session (DT).</strong> New Tab ▸ DT opens doz's session picker (<code>doz a</code>) in a new terminal. The tab carries doz's mark from the start, shows Claude Code's or Antigravity's icon when the session runs one, and attaches to the same session again after the app restarts.</li>
+<li><strong>Tabs named for their agent.</strong> A terminal running Claude Code or Antigravity is titled "Claude", "Claude 2", "Antigravity" … from the moment it is chosen, with the agent's status after the name (Settings ▸ Terminal ▸ Behavior turns the status off).</li>
+</ul>
+<h3>Changed</h3>
+<ul>
+<li>Every way of starting an agent in a terminal — New Tab, "Start Claude Code here", or typing <code>claude</code> / <code>agy</code> in any of the app's terminals — goes through the same launch, so a typed <code>claude</code> gets the deck's context and the <code>deck</code> command, and the terminal shows <code>$ claude</code> instead of a long command line. Antigravity starts full screen again, also when a tab is restored.</li>
+<li>An empty pane offers one button, <strong>New Tab</strong> (with its shortcut), centred and larger, above the split buttons.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>After a relaunch, a restored Claude Code or Antigravity tab resumes its conversation through the same launch, even while the app is still matching its terminals (it no longer prints "started without … launch").</li>
+<li>A New Tab page restored at launch shows Resume for a doz session that already runs.</li>
+</ul>
+</body>
+</html>
