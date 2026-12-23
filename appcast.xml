@@ -6,6 +6,64 @@
     <description>Updates for Deckosaurus.</description>
     <language>en</language>
     <item>
+      <title>Deckosaurus 26.12.23</title>
+      <sparkle:version>120</sparkle:version>
+      <sparkle:shortVersionString>26.12.23</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>canary</sparkle:channel>
+      <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/26.12.23-120.html</sparkle:releaseNotesLink>
+      <deck:entered channel="canary" date="2026-12-23" />
+      <description>&lt;h2&gt;Deckosaurus 26.12.23&lt;/h2&gt;
+&lt;h3&gt;Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;The Deckosaurus Assistant.&lt;/strong&gt; A sidebar on the right of the board window (⌥⌘B, or the ✦ button in the title bar) runs Claude Code — or Antigravity — as an assistant for Deckosaurus itself: it explains the app, opens files, decks, panes, workspaces and Preferences tabs, and switches decks in any window through its own &lt;code&gt;deck app …&lt;/code&gt; commands (answered only in its sidebar; ordinary deck terminals keep the commands they had). It resumes its conversation after a relaunch, and its header lights up while it has the focus. The title bar shows the ✦ button and the sidebar toggle; the sidebar's header shows the agent's icon beside the Assistant | Jobs switch.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Jobs.&lt;/strong&gt; The assistant can schedule jobs that run while the app is open: lists of &lt;code&gt;deck app&lt;/code&gt; commands (no model, no cost) or prompts run as a separate headless Claude Code within a per-run budget and a daily cap, off by default and waiting while your own agents work. It comes with four free maintenance jobs (workspace health, repo freshness, storage tidy, old unsaved drafts) and an optional daily briefing. Results land in the bell and in the sidebar's Jobs tab. Making or enabling a prompt job, closing a deck or tab, and moving files to the Trash wait for your Allow.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Preferences ▸ Assistant&lt;/strong&gt;, its own tab: on/off and start at launch; the agent (Claude Code or Antigravity), each with its own model box — type any model or pick one (Antigravity's list comes from &lt;code&gt;agy models&lt;/code&gt;); three permission levels (Ask first, Standard — the default, much less restrictive than before —, Full access) with "Show the exact rules"; the Jobs caps and notifications; and everything the assistant knows and may do, file by file.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;⌘\ and ⌘] / ⌘[ work while the assistant has the focus, and the focus stays in the assistant.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;A terminal restored after a relaunch could pick up another terminal's shell when two started in the same moment, so the assistant (or an agent tab) failed to resume; the app now matches them correctly.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Also in this build: 26.12.22&lt;/h2&gt;
+&lt;h4&gt;Added&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Held sessions without this deck's context are marked.&lt;/strong&gt; A Claude or Antigravity tab attached to a doz session that was started outside the deck shows a small amber warning on the doz mark, with a tooltip saying what is missing (no deck briefing, &lt;code&gt;deck&lt;/code&gt; can't reach the deck) and how to fix it.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Resume can restart a session connected.&lt;/strong&gt; On the New Tab page, Resume on such a session shows the warning too and asks first. With doz 0.60.87 or later, Restart Connected restarts it with this deck's context, keeping the conversation, and a banner over the terminal shows it restarting, then connected (or says what to do if it didn't).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Move the git widget in the title bar&lt;/strong&gt; to the left, middle or right, from its popup's header; the popup always opens under it.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Window ▸ Rename Window…&lt;/strong&gt; names a window. Windows are titled Deckosaurus, Deckosaurus 2, Deckosaurus 3 … unless named.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4&gt;Changed&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;The tiles' "working" animation&lt;/strong&gt; is the terminal's braille spinner, a gap running round a dot grid.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A tile's notification bounces only until you open its deck&lt;/strong&gt; after the notification arrived.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Long branch names show in full&lt;/strong&gt; in the title bar when there is room.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Workspace groups are gone.&lt;/strong&gt; The Workspaces sidebar is one list, its heading aligned with the rows; Preferences ▸ Groups and the New Workspace dialog's Group row are removed (saved groups are kept, unused).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The file explorer uses the workspace list's font size.&lt;/strong&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4&gt;Fixed&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Terminal padding in decks mode&lt;/strong&gt; is back to 8 pt when the deck is narrower than the terminal's maximum width.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The Workspaces sidebar no longer slides under the tab bar&lt;/strong&gt; when board windows are merged into tabs.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Dismissing title-bar notifications counts the bell down.&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;A restored tab whose held session had ended printed garbled characters in its message; it is plain text now.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Also in this build: 26.12.20&lt;/h2&gt;
+&lt;h4&gt;Fixed&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Restored terminals start in their deck's folder.&lt;/strong&gt; After a restart, a plain terminal in a deck that had not been opened yet started in your home folder; it now starts in the deck's workspace folder, like the rest.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4&gt;Added&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;A sound for each kind of notification.&lt;/strong&gt; A soft, short sound when an agent's turn finishes, another when it needs you, and a third when something fails. Each can be switched off on its own, and several notifications at once make one sound, the most important one's.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Five sound themes:&lt;/strong&gt; Glass (the default), Wood, Water, Bells and Chip, each with its own three sounds. Choose one in Settings ▸ Notifications ▸ In-app bubbles; choosing it plays its sounds, and Play All plays them again.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-26.12.23-120.zip" length="31711834" type="application/octet-stream" sparkle:edSignature="VbvWe/UpFZXGs4qkmArYnkeBWjtGfsPXz8T2AQhbDPnYzzW97bfrxu7WL8a6xgsKDEWm3fz7tOgM9gR3P/kZDg==" />
+    </item>
+    <item>
       <title>Deckosaurus 26.12.19</title>
       <sparkle:version>116</sparkle:version>
       <sparkle:shortVersionString>26.12.19</sparkle:shortVersionString>

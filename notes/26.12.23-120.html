@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Deckosaurus 26.12.23</title>
+<style>
+  /* Sparkle's update dialog shows this page in a web view over its own (dark-mode) background: declare both
+     schemes and colour from the system, never a fixed near-black, or the notes are unreadable in dark mode. */
+  :root { color-scheme: light dark; }
+  body { font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+          max-width: 640px; margin: 48px auto; padding: 0 24px; color: CanvasText; background: transparent; }
+  h1, h2, h3, h4, h5, h6 { line-height: 1.25; }
+  code { background: rgba(127, 127, 127, 0.16); padding: 0.1em 0.4em; border-radius: 4px; font-size: 0.9em; }
+  pre { background: rgba(127, 127, 127, 0.16); padding: 12px 16px; border-radius: 8px; overflow-x: auto; }
+  pre code { background: none; padding: 0; }
+  a { color: LinkText; }
+  @media (prefers-color-scheme: dark) { a { color: #4da3ff; } }
+</style>
+</head>
+<body>
+<h2>Deckosaurus 26.12.23</h2>
+<h3>Added</h3>
+<ul>
+<li><strong>The Deckosaurus Assistant.</strong> A sidebar on the right of the board window (⌥⌘B, or the ✦ button in the title bar) runs Claude Code — or Antigravity — as an assistant for Deckosaurus itself: it explains the app, opens files, decks, panes, workspaces and Preferences tabs, and switches decks in any window through its own <code>deck app …</code> commands (answered only in its sidebar; ordinary deck terminals keep the commands they had). It resumes its conversation after a relaunch, and its header lights up while it has the focus. The title bar shows the ✦ button and the sidebar toggle; the sidebar's header shows the agent's icon beside the Assistant | Jobs switch.</li>
+<li><strong>Jobs.</strong> The assistant can schedule jobs that run while the app is open: lists of <code>deck app</code> commands (no model, no cost) or prompts run as a separate headless Claude Code within a per-run budget and a daily cap, off by default and waiting while your own agents work. It comes with four free maintenance jobs (workspace health, repo freshness, storage tidy, old unsaved drafts) and an optional daily briefing. Results land in the bell and in the sidebar's Jobs tab. Making or enabling a prompt job, closing a deck or tab, and moving files to the Trash wait for your Allow.</li>
+<li><strong>Preferences ▸ Assistant</strong>, its own tab: on/off and start at launch; the agent (Claude Code or Antigravity), each with its own model box — type any model or pick one (Antigravity's list comes from <code>agy models</code>); three permission levels (Ask first, Standard — the default, much less restrictive than before —, Full access) with "Show the exact rules"; the Jobs caps and notifications; and everything the assistant knows and may do, file by file.</li>
+</ul>
+<h3>Changed</h3>
+<ul>
+<li>⌘\ and ⌘] / ⌘[ work while the assistant has the focus, and the focus stays in the assistant.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>A terminal restored after a relaunch could pick up another terminal's shell when two started in the same moment, so the assistant (or an agent tab) failed to resume; the app now matches them correctly.</li>
+</ul>
+<h2>Also in this build: 26.12.22</h2>
+<h4>Added</h4>
+<ul>
+<li><strong>Held sessions without this deck's context are marked.</strong> A Claude or Antigravity tab attached to a doz session that was started outside the deck shows a small amber warning on the doz mark, with a tooltip saying what is missing (no deck briefing, <code>deck</code> can't reach the deck) and how to fix it.</li>
+<li><strong>Resume can restart a session connected.</strong> On the New Tab page, Resume on such a session shows the warning too and asks first. With doz 0.60.87 or later, Restart Connected restarts it with this deck's context, keeping the conversation, and a banner over the terminal shows it restarting, then connected (or says what to do if it didn't).</li>
+<li><strong>Move the git widget in the title bar</strong> to the left, middle or right, from its popup's header; the popup always opens under it.</li>
+<li><strong>Window ▸ Rename Window…</strong> names a window. Windows are titled Deckosaurus, Deckosaurus 2, Deckosaurus 3 … unless named.</li>
+</ul>
+<h4>Changed</h4>
+<ul>
+<li><strong>The tiles' "working" animation</strong> is the terminal's braille spinner, a gap running round a dot grid.</li>
+<li><strong>A tile's notification bounces only until you open its deck</strong> after the notification arrived.</li>
+<li><strong>Long branch names show in full</strong> in the title bar when there is room.</li>
+<li><strong>Workspace groups are gone.</strong> The Workspaces sidebar is one list, its heading aligned with the rows; Preferences ▸ Groups and the New Workspace dialog's Group row are removed (saved groups are kept, unused).</li>
+<li><strong>The file explorer uses the workspace list's font size.</strong></li>
+</ul>
+<h4>Fixed</h4>
+<ul>
+<li><strong>Terminal padding in decks mode</strong> is back to 8 pt when the deck is narrower than the terminal's maximum width.</li>
+<li><strong>The Workspaces sidebar no longer slides under the tab bar</strong> when board windows are merged into tabs.</li>
+<li><strong>Dismissing title-bar notifications counts the bell down.</strong></li>
+<li>A restored tab whose held session had ended printed garbled characters in its message; it is plain text now.</li>
+</ul>
+<h2>Also in this build: 26.12.20</h2>
+<h4>Fixed</h4>
+<ul>
+<li><strong>Restored terminals start in their deck's folder.</strong> After a restart, a plain terminal in a deck that had not been opened yet started in your home folder; it now starts in the deck's workspace folder, like the rest.</li>
+</ul>
+<h4>Added</h4>
+<ul>
+<li><strong>A sound for each kind of notification.</strong> A soft, short sound when an agent's turn finishes, another when it needs you, and a third when something fails. Each can be switched off on its own, and several notifications at once make one sound, the most important one's.</li>
+<li><strong>Five sound themes:</strong> Glass (the default), Wood, Water, Bells and Chip, each with its own three sounds. Choose one in Settings ▸ Notifications ▸ In-app bubbles; choosing it plays its sounds, and Play All plays them again.</li>
+</ul>
+</body>
+</html>
