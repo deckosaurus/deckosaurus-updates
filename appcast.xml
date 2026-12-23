@@ -6,6 +6,27 @@
     <description>Updates for Deckosaurus.</description>
     <language>en</language>
     <item>
+      <title>Deckosaurus 26.12.24</title>
+      <sparkle:version>121</sparkle:version>
+      <sparkle:shortVersionString>26.12.24</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>canary</sparkle:channel>
+      <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/26.12.24-121.html</sparkle:releaseNotesLink>
+      <deck:entered channel="canary" date="2026-12-23" />
+      <description>&lt;h2&gt;Deckosaurus 26.12.24&lt;/h2&gt;
+&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;The Deck Dock is no longer in Deckosaurus.&lt;/strong&gt; The strip of pinned instances under each deck, and its section in Settings ▸ Decks, are gone from every build; your saved setting and pins are kept, unused.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Settings ▸ Tags is removed.&lt;/strong&gt; Nothing in the app could give a workspace a tag or use one.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The Settings window has the main window's background&lt;/strong&gt;, and the Keyboard Shortcuts list's group headers match it.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;The notifications bell opens at once.&lt;/strong&gt; With a long history it used to pause before its list appeared.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-26.12.24-121.zip" length="31681706" type="application/octet-stream" sparkle:edSignature="c7dTjl5XKy/YV1jtjxL5kzF1gg8IeXez1mW+1bFTTWq10nPay/M2hKLf/HFaO8NRHj1vLESy8FxK2BHSeRLxCQ==" />
+    </item>
+    <item>
       <title>Deckosaurus 26.12.23</title>
       <sparkle:version>120</sparkle:version>
       <sparkle:shortVersionString>26.12.23</sparkle:shortVersionString>
