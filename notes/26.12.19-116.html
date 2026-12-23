@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Deckosaurus 26.12.19</title>
+<style>
+  /* Sparkle's update dialog shows this page in a web view over its own (dark-mode) background: declare both
+     schemes and colour from the system, never a fixed near-black, or the notes are unreadable in dark mode. */
+  :root { color-scheme: light dark; }
+  body { font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+          max-width: 640px; margin: 48px auto; padding: 0 24px; color: CanvasText; background: transparent; }
+  h1, h2, h3, h4, h5, h6 { line-height: 1.25; }
+  code { background: rgba(127, 127, 127, 0.16); padding: 0.1em 0.4em; border-radius: 4px; font-size: 0.9em; }
+  pre { background: rgba(127, 127, 127, 0.16); padding: 12px 16px; border-radius: 8px; overflow-x: auto; }
+  pre code { background: none; padding: 0; }
+  a { color: LinkText; }
+  @media (prefers-color-scheme: dark) { a { color: #4da3ff; } }
+</style>
+</head>
+<body>
+<h2>Deckosaurus 26.12.19</h2>
+<h3>Changed</h3>
+<ul>
+<li><strong>Notifications name their deck and their agent.</strong> Every notification line shows its deck's number as a grey pill (the same number ⌘-hold shows on the deck), and the icon of what raised it: Claude Code, Antigravity, or a terminal for any other program.</li>
+<li><strong>A clearer notification banner.</strong> The newest notification is laid out square, its agent's icon large with the status icon at its bottom right; the older lines are taller, with the agent icon and the status icon side by side. The status icons are one size and stand in one column, and so do the deck numbers, whatever the age beside them.</li>
+<li>The agent icons are drawn at their size with hard edges, not smoothed.</li>
+</ul>
+<h2>Also in this build: 26.12.17 (not released to canary on its own)</h2>
+<h4>Added</h4>
+<ul>
+<li><strong>Move files and folders in the File Explorer.</strong> Drag them onto a folder to move them (a sheet asks first, with "Don't ask again"), or hold ⌥ while dropping to copy. The right-click menu has <strong>Move To…</strong>, and <strong>Copy To…</strong> with ⌥ held. A folder never goes into itself, a move never replaces an item of the same name, and a failure says why. Folders can be dragged too.</li>
+<li><strong>Open tabs follow a moved or renamed file.</strong> A tab keeps its unsaved edits and saves to the new place; tabs on files inside a moved folder follow it as well.</li>
+<li><strong>Git in the File Explorer's menu.</strong> Git ▸ Stage, Unstage, Add to .gitignore, Commit… and Show in Source Control, for files and folders (a deleted file's row stages the deletion).</li>
+<li><strong>Settings for the File Explorer</strong> (Settings ▸ General ▸ Deck left sidebar): where files sit — after folders (the new default), before them, or mixed in by name — and <strong>Show dotfiles and dotfolders</strong> (also in the Explorer's ⋮).</li>
+<li><strong><code>deck --version</code></strong> names the app that installed <code>deck</code>, with its version and build.</li>
+</ul>
+<h4>Changed</h4>
+<ul>
+<li>In the File Explorer, files now come after folders by default (they came first).</li>
+</ul>
+<h4>Fixed</h4>
+<ul>
+<li>The File Explorer follows links safely: a link to a folder opens as a folder; a link that leads nowhere, or back into a folder it is inside, is shown with its own icon and never opened, so nothing nests forever. Rename, Duplicate and Move to Trash act on a link itself, never on what it points to (trashing a link used to trash its target). Duplicate names a file with no extension "Makefile copy", not "Makefile copy.".</li>
+<li>An agent held by doz can use <code>deck</code> again after the app restarts: its session reconnects when the restored tab re-attaches, even before the app has matched every terminal (most sessions used to stay refused until attached again).</li>
+</ul>
+</body>
+</html>

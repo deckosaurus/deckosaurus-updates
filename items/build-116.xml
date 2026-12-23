@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item xmlns:deck="https://updates.deckosaurus.com/ns" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <title>Deckosaurus 26.12.19</title>
+  <sparkle:version>116</sparkle:version>
+  <sparkle:shortVersionString>26.12.19</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+  <sparkle:channel>canary</sparkle:channel>
+  <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/26.12.19-116.html</sparkle:releaseNotesLink>
+  <deck:entered channel="canary" date="2026-12-23" />
+  <description>&lt;h2&gt;Deckosaurus 26.12.19&lt;/h2&gt;
+&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Notifications name their deck and their agent.&lt;/strong&gt; Every notification line shows its deck's number as a grey pill (the same number ⌘-hold shows on the deck), and the icon of what raised it: Claude Code, Antigravity, or a terminal for any other program.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A clearer notification banner.&lt;/strong&gt; The newest notification is laid out square, its agent's icon large with the status icon at its bottom right; the older lines are taller, with the agent icon and the status icon side by side. The status icons are one size and stand in one column, and so do the deck numbers, whatever the age beside them.&lt;/li&gt;
+&lt;li&gt;The agent icons are drawn at their size with hard edges, not smoothed.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Also in this build: 26.12.17 (not released to canary on its own)&lt;/h2&gt;
+&lt;h4&gt;Added&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Move files and folders in the File Explorer.&lt;/strong&gt; Drag them onto a folder to move them (a sheet asks first, with "Don't ask again"), or hold ⌥ while dropping to copy. The right-click menu has &lt;strong&gt;Move To…&lt;/strong&gt;, and &lt;strong&gt;Copy To…&lt;/strong&gt; with ⌥ held. A folder never goes into itself, a move never replaces an item of the same name, and a failure says why. Folders can be dragged too.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Open tabs follow a moved or renamed file.&lt;/strong&gt; A tab keeps its unsaved edits and saves to the new place; tabs on files inside a moved folder follow it as well.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Git in the File Explorer's menu.&lt;/strong&gt; Git ▸ Stage, Unstage, Add to .gitignore, Commit… and Show in Source Control, for files and folders (a deleted file's row stages the deletion).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Settings for the File Explorer&lt;/strong&gt; (Settings ▸ General ▸ Deck left sidebar): where files sit — after folders (the new default), before them, or mixed in by name — and &lt;strong&gt;Show dotfiles and dotfolders&lt;/strong&gt; (also in the Explorer's ⋮).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;code&gt;deck --version&lt;/code&gt;&lt;/strong&gt; names the app that installed &lt;code&gt;deck&lt;/code&gt;, with its version and build.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4&gt;Changed&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;In the File Explorer, files now come after folders by default (they came first).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4&gt;Fixed&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;The File Explorer follows links safely: a link to a folder opens as a folder; a link that leads nowhere, or back into a folder it is inside, is shown with its own icon and never opened, so nothing nests forever. Rename, Duplicate and Move to Trash act on a link itself, never on what it points to (trashing a link used to trash its target). Duplicate names a file with no extension "Makefile copy", not "Makefile copy.".&lt;/li&gt;
+&lt;li&gt;An agent held by doz can use &lt;code&gt;deck&lt;/code&gt; again after the app restarts: its session reconnects when the restored tab re-attaches, even before the app has matched every terminal (most sessions used to stay refused until attached again).&lt;/li&gt;
+&lt;/ul&gt;</description>
+  <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-26.12.19-116.zip" length="31217415" type="application/octet-stream" sparkle:edSignature="dtYrBqgICS4NWbl2wyAdkgtSFJiWWHhlQr7NF5VBAq+okvJpvwiu5+997mPUKS5B3t6M/TwLpFWNnzoC6wprCQ==" />
+</item>
