@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item xmlns:deck="https://updates.deckosaurus.com/ns" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <title>Deckosaurus 26.12.25</title>
+  <sparkle:version>122</sparkle:version>
+  <sparkle:shortVersionString>26.12.25</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+  <sparkle:channel>canary</sparkle:channel>
+  <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/26.12.25-122.html</sparkle:releaseNotesLink>
+  <deck:entered channel="canary" date="2026-12-23" />
+  <description>&lt;h2&gt;Deckosaurus 26.12.25&lt;/h2&gt;
+&lt;h3&gt;Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;The Markdown preview reads like Obsidian.&lt;/strong&gt; A 44-file kitchen sink was rendered side by side with Obsidian running in a macOS VM, and 39 differences were worked through in an 18-step overnight loop: 32 resolved and 6 kept different on purpose. Body text, headings, spacing and line pitch now use Obsidian's reading-view numbers.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Obsidian's syntax:&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;callouts in 16 kinds with their aliases, colours, icons and custom titles, folding with a click, and nesting;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;==highlights==&lt;/code&gt;, hidden &lt;code&gt;%%comments%%&lt;/code&gt; and &lt;code&gt;^block-ids&lt;/code&gt;, and &lt;code&gt;#tags&lt;/code&gt; as pills;&lt;/li&gt;
+&lt;li&gt;wikilinks (&lt;code&gt;[[note]]&lt;/code&gt;, aliases, headings) that open the file, dimmer when the note is missing;&lt;/li&gt;
+&lt;li&gt;image embeds, and note embeds shown in place;&lt;/li&gt;
+&lt;li&gt;extra task states;&lt;/li&gt;
+&lt;li&gt;front matter as a compact Properties block;&lt;/li&gt;
+&lt;li&gt;typeset LaTeX math, inline and display, with no web view (a vendored SwiftMath).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Structure:&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;list items that hold paragraphs, code, quotes and nested lists, with correct numbering;&lt;/li&gt;
+&lt;li&gt;footnotes and inline footnotes with back-links;&lt;/li&gt;
+&lt;li&gt;reference links;&lt;/li&gt;
+&lt;li&gt;tables whose columns fit their content;&lt;/li&gt;
+&lt;li&gt;syntax colours in code blocks, from the editor's own lexer;&lt;/li&gt;
+&lt;li&gt;images, local and remote;&lt;/li&gt;
+&lt;li&gt;right-to-left paragraphs.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;HTML inside Markdown,&lt;/strong&gt; with no web view:&lt;/li&gt;
+&lt;li&gt;comments are hidden;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;&amp;lt;details&amp;gt;&lt;/code&gt; shows its summary;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;&amp;lt;div align&amp;gt;&lt;/code&gt;, &lt;code&gt;&amp;lt;hr&amp;gt;&lt;/code&gt;, &lt;code&gt;&amp;lt;pre&amp;gt;&lt;/code&gt; and simple tables render;&lt;/li&gt;
+&lt;li&gt;inline tags draw: &lt;code&gt;kbd&lt;/code&gt;, &lt;code&gt;sub&lt;/code&gt;, &lt;code&gt;sup&lt;/code&gt;, &lt;code&gt;mark&lt;/code&gt;, &lt;code&gt;b&lt;/code&gt;, &lt;code&gt;i&lt;/code&gt;, &lt;code&gt;u&lt;/code&gt;, &lt;code&gt;s&lt;/code&gt;, &lt;code&gt;code&lt;/code&gt;, &lt;code&gt;small&lt;/code&gt;, &lt;code&gt;a&lt;/code&gt;, &lt;code&gt;img&lt;/code&gt; and &lt;code&gt;br&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A light / dark switch in a Markdown tab's strip.&lt;/strong&gt; It shows the preview light or dark whatever the app's appearance, kept per tab; the ▾ menu offers Match App, Light and Dark.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A render speed test&lt;/strong&gt; (&lt;code&gt;MarkdownRenderPerfTests&lt;/code&gt;) and a capture harness that renders any folder of Markdown with the real preview (&lt;code&gt;make md-parity-capture&lt;/code&gt;, including &lt;code&gt;APPEARANCE=dark&lt;/code&gt;).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Rendering a 512 KB syntax-heavy document takes about 1.46× as long as before 918 (&lt;code&gt;main&lt;/code&gt; at 26.12.24). Plain prose takes 1.17×, and building it is slightly faster than before. The extra time is mostly the new rendering above. This is after the speed fixes, which made the pre-checks byte searches, reused checkbox and callout icons, and draw math at the screen's resolution.&lt;/li&gt;
+&lt;li&gt;Documents with Mermaid diagrams (drawn by the SwiftUI path) get the same look as every other document.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Soft line breaks show as line breaks, and code lines sit at an even pitch.&lt;/li&gt;
+&lt;li&gt;Nested bullets inside a numbered list stay bullets.&lt;/li&gt;
+&lt;li&gt;Setext headings, indented code, table pipes, lazy quote lines and entities render as CommonMark says.&lt;/li&gt;
+&lt;li&gt;Markup inside link text keeps its style.&lt;/li&gt;
+&lt;/ul&gt;</description>
+  <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-26.12.25-122.zip" length="32784990" type="application/octet-stream" sparkle:edSignature="ECeiyhyRMxfXUhmOionRDw3yQ0wKYCwp0V+96EnO1njPRunbsDoFMKHySQs/WKz4+hpayZ8fXJVVeJjBg1wfDA==" />
+</item>

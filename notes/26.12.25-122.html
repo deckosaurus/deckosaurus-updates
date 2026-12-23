@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Deckosaurus 26.12.25</title>
+<style>
+  /* Sparkle's update dialog shows this page in a web view over its own (dark-mode) background: declare both
+     schemes and colour from the system, never a fixed near-black, or the notes are unreadable in dark mode. */
+  :root { color-scheme: light dark; }
+  body { font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+          max-width: 640px; margin: 48px auto; padding: 0 24px; color: CanvasText; background: transparent; }
+  h1, h2, h3, h4, h5, h6 { line-height: 1.25; }
+  code { background: rgba(127, 127, 127, 0.16); padding: 0.1em 0.4em; border-radius: 4px; font-size: 0.9em; }
+  pre { background: rgba(127, 127, 127, 0.16); padding: 12px 16px; border-radius: 8px; overflow-x: auto; }
+  pre code { background: none; padding: 0; }
+  a { color: LinkText; }
+  @media (prefers-color-scheme: dark) { a { color: #4da3ff; } }
+</style>
+</head>
+<body>
+<h2>Deckosaurus 26.12.25</h2>
+<h3>Added</h3>
+<ul>
+<li><strong>The Markdown preview reads like Obsidian.</strong> A 44-file kitchen sink was rendered side by side with Obsidian running in a macOS VM, and 39 differences were worked through in an 18-step overnight loop: 32 resolved and 6 kept different on purpose. Body text, headings, spacing and line pitch now use Obsidian's reading-view numbers.</li>
+<li><strong>Obsidian's syntax:</strong></li>
+<li>callouts in 16 kinds with their aliases, colours, icons and custom titles, folding with a click, and nesting;</li>
+<li><code>==highlights==</code>, hidden <code>%%comments%%</code> and <code>^block-ids</code>, and <code>#tags</code> as pills;</li>
+<li>wikilinks (<code>[[note]]</code>, aliases, headings) that open the file, dimmer when the note is missing;</li>
+<li>image embeds, and note embeds shown in place;</li>
+<li>extra task states;</li>
+<li>front matter as a compact Properties block;</li>
+<li>typeset LaTeX math, inline and display, with no web view (a vendored SwiftMath).</li>
+<li><strong>Structure:</strong></li>
+<li>list items that hold paragraphs, code, quotes and nested lists, with correct numbering;</li>
+<li>footnotes and inline footnotes with back-links;</li>
+<li>reference links;</li>
+<li>tables whose columns fit their content;</li>
+<li>syntax colours in code blocks, from the editor's own lexer;</li>
+<li>images, local and remote;</li>
+<li>right-to-left paragraphs.</li>
+<li><strong>HTML inside Markdown,</strong> with no web view:</li>
+<li>comments are hidden;</li>
+<li><code>&lt;details&gt;</code> shows its summary;</li>
+<li><code>&lt;div align&gt;</code>, <code>&lt;hr&gt;</code>, <code>&lt;pre&gt;</code> and simple tables render;</li>
+<li>inline tags draw: <code>kbd</code>, <code>sub</code>, <code>sup</code>, <code>mark</code>, <code>b</code>, <code>i</code>, <code>u</code>, <code>s</code>, <code>code</code>, <code>small</code>, <code>a</code>, <code>img</code> and <code>br</code>.</li>
+<li><strong>A light / dark switch in a Markdown tab's strip.</strong> It shows the preview light or dark whatever the app's appearance, kept per tab; the ▾ menu offers Match App, Light and Dark.</li>
+<li><strong>A render speed test</strong> (<code>MarkdownRenderPerfTests</code>) and a capture harness that renders any folder of Markdown with the real preview (<code>make md-parity-capture</code>, including <code>APPEARANCE=dark</code>).</li>
+</ul>
+<h3>Changed</h3>
+<ul>
+<li>Rendering a 512 KB syntax-heavy document takes about 1.46× as long as before 918 (<code>main</code> at 26.12.24). Plain prose takes 1.17×, and building it is slightly faster than before. The extra time is mostly the new rendering above. This is after the speed fixes, which made the pre-checks byte searches, reused checkbox and callout icons, and draw math at the screen's resolution.</li>
+<li>Documents with Mermaid diagrams (drawn by the SwiftUI path) get the same look as every other document.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>Soft line breaks show as line breaks, and code lines sit at an even pitch.</li>
+<li>Nested bullets inside a numbered list stay bullets.</li>
+<li>Setext headings, indented code, table pipes, lazy quote lines and entities render as CommonMark says.</li>
+<li>Markup inside link text keeps its style.</li>
+</ul>
+</body>
+</html>
