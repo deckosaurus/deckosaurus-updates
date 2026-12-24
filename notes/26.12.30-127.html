@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Deckosaurus 26.12.30</title>
+<style>
+  /* Sparkle's update dialog shows this page in a web view over its own (dark-mode) background: declare both
+     schemes and colour from the system, never a fixed near-black, or the notes are unreadable in dark mode. */
+  :root { color-scheme: light dark; }
+  body { font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+          max-width: 640px; margin: 48px auto; padding: 0 24px; color: CanvasText; background: transparent; }
+  h1, h2, h3, h4, h5, h6 { line-height: 1.25; }
+  code { background: rgba(127, 127, 127, 0.16); padding: 0.1em 0.4em; border-radius: 4px; font-size: 0.9em; }
+  pre { background: rgba(127, 127, 127, 0.16); padding: 12px 16px; border-radius: 8px; overflow-x: auto; }
+  pre code { background: none; padding: 0; }
+  a { color: LinkText; }
+  @media (prefers-color-scheme: dark) { a { color: #4da3ff; } }
+</style>
+</head>
+<body>
+<h2>Deckosaurus 26.12.30</h2>
+<h3>Changed</h3>
+<ul>
+<li><strong>One Markdown renderer.</strong> Every Markdown file previews with the same windowed renderer, whatever its size or content. The older SwiftUI path, used for small files with a Mermaid diagram, is gone, and so is its 256 KB cut-over. A small Markdown file with a diagram now gets scroll sync in Both.</li>
+<li><strong>Mermaid diagrams in Markdown</strong> draw inside the text as native vector images. They are sized to the line, indent inside lists, quotes and callouts, and follow light and dark without a rebuild.</li>
+<li>A placeholder holds the place while a diagram renders, and editing a fence never flashes it.</li>
+<li>A single click opens the expanded view. The pointer becomes a hand, and a tooltip names the diagram.</li>
+<li>A fence over 64 KB, or one never closed, shows as code.</li>
+<li><strong>Settings ▸ Appearance ▸ Markdown:</strong> the sample is drawn by the real preview. "Mermaid in markdown" keeps one setting, "Expand fitted to the window". The inline diagram canvas and its controls are gone; <code>.mmd</code> tabs keep theirs.</li>
+<li><strong>The Peek tab keeps its view.</strong> A file opened in the Peek tab, or reached with Back, keeps the light / dark switch. Between previewable files it also keeps the Source | Both | Preview mode. Keep Open keeps both.</li>
+</ul>
+<h3>Added</h3>
+<ul>
+<li><strong>Inline HTML <code>style</code> in Markdown.</strong> <code>style</code> on <code>&lt;span&gt;</code>, <code>&lt;font&gt;</code>, <code>&lt;mark&gt;</code>, <code>&lt;div&gt;</code> and <code>&lt;p&gt;</code>, and <code>&lt;font color&gt;</code> / <code>&lt;font size&gt;</code>, draws:</li>
+<li>text colour and background;</li>
+<li>bold, italic, underline and strike-through;</li>
+<li>size, from 0.6× to 2.5×.</li>
+</ul>
+<p>A colour too close to what it sits on (black on a dark page, white on a light one) is lightened or darkened until it reads; hue is kept. Other properties are ignored.</p>
+<h3>Removed</h3>
+<ul>
+<li><strong>AgentTranscriptKit 0.2.0 (breaking).</strong> The library loses the hooks only the old path used: fence renderers, the code highlighter, the math typesetter, the image provider and the document typography. It adds <code>MarkdownInlineCSSAttribute</code>. The chat transcript is unchanged.</li>
+</ul>
+<h2>Also in this build: 26.12.29</h2>
+<h4>Added</h4>
+<ul>
+<li><strong>Three new free maintenance jobs for the assistant.</strong> <strong>Agents &amp; processes</strong> (every 30 minutes) names agents that have sat idle or waiting for a long time and processes that have kept a CPU busy, without reading anyone's command line. <strong>Git hygiene</strong> (Mondays) lists branches already merged, stale worktrees and repos far behind, and offers to delete the merged branches with <code>git branch -d</code> behind an Allow card; each branch is checked again just before it goes, and a branch you decline is left alone for 30 days. <strong>Build-cache sizes</strong> (Sundays) finds big <code>.build</code>, <code>node_modules</code> and DerivedData folders inside your workspaces and offers to move them to the Trash, again behind an Allow card and re-checked first. New <code>deck app agents</code>, <code>git hygiene</code>, <code>git prune</code>, <code>caches</code> and <code>caches trash</code> commands do the work, so you can run them yourself too.</li>
+<li><strong>Weekly digest</strong>, an optional prompt job (off by default): on Fridays at 17:00 it writes at most ten lines on the week's work across your repos, within $0.25. <code>deck app workspace activity --since 7d</code> gives it the facts.</li>
+<li><strong>Let This Tab Use deck app</strong>, in a terminal tab's ⋮ menu: that tab (marked ✦) may run the assistant's <code>deck app</code> commands, until you close it or quit. Anything that deletes, closes or changes a job from there always asks first, naming the tab.</li>
+<li>Clicking a job's macOS notification opens the sidebar's Jobs tab at that run, or at the request waiting for your OK; a highlighted run shows its full report.</li>
+</ul>
+<h4>Changed</h4>
+<ul>
+<li>The assistant runs <code>deck app tidy --dry-run</code> without a permission prompt, even at Ask first.</li>
+<li>At Standard and Full access the assistant's own shell refuses <code>git branch -D</code>, <code>git worktree remove --force</code> and <code>git clean</code>; Preferences ▸ Assistant lists them.</li>
+<li>Turning the assistant on mid-session adds its built-in jobs straight away, and a new build's jobs are added to an existing jobs list. An older Deckosaurus opening the same jobs file keeps the jobs it knows and leaves the newer ones untouched.</li>
+</ul>
+<h2>Also in this build: 26.12.28</h2>
+<p>Two small fixes after 26.12.24.</p>
+<h4>Fixed</h4>
+<ul>
+<li><strong>Show in Explorer on the Peek tab.</strong> A file tab's right-click menu has Show in Explorer, which opens the deck's Explorer, opens the folders above the file and selects it; the Peek bar of a peeked source file has the same button beside Keep Open.</li>
+<li><strong>The Explorer's open folders survive a restart.</strong> Each deck's Explorer remembers which folders were open (relative to the workspace folder, so a moved workspace keeps them) and opens them again at the next launch, nested ones included; a folder deleted since is skipped.</li>
+</ul>
+</body>
+</html>

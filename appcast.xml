@@ -6,6 +6,60 @@
     <description>Updates for Deckosaurus.</description>
     <language>en</language>
     <item>
+      <title>Deckosaurus 26.12.30</title>
+      <sparkle:version>127</sparkle:version>
+      <sparkle:shortVersionString>26.12.30</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>canary</sparkle:channel>
+      <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/26.12.30-127.html</sparkle:releaseNotesLink>
+      <deck:entered channel="canary" date="2026-12-24" />
+      <description>&lt;h2&gt;Deckosaurus 26.12.30&lt;/h2&gt;
+&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;One Markdown renderer.&lt;/strong&gt; Every Markdown file previews with the same windowed renderer, whatever its size or content. The older SwiftUI path, used for small files with a Mermaid diagram, is gone, and so is its 256 KB cut-over. A small Markdown file with a diagram now gets scroll sync in Both.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Mermaid diagrams in Markdown&lt;/strong&gt; draw inside the text as native vector images. They are sized to the line, indent inside lists, quotes and callouts, and follow light and dark without a rebuild.&lt;/li&gt;
+&lt;li&gt;A placeholder holds the place while a diagram renders, and editing a fence never flashes it.&lt;/li&gt;
+&lt;li&gt;A single click opens the expanded view. The pointer becomes a hand, and a tooltip names the diagram.&lt;/li&gt;
+&lt;li&gt;A fence over 64 KB, or one never closed, shows as code.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Settings ▸ Appearance ▸ Markdown:&lt;/strong&gt; the sample is drawn by the real preview. "Mermaid in markdown" keeps one setting, "Expand fitted to the window". The inline diagram canvas and its controls are gone; &lt;code&gt;.mmd&lt;/code&gt; tabs keep theirs.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The Peek tab keeps its view.&lt;/strong&gt; A file opened in the Peek tab, or reached with Back, keeps the light / dark switch. Between previewable files it also keeps the Source | Both | Preview mode. Keep Open keeps both.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Inline HTML &lt;code&gt;style&lt;/code&gt; in Markdown.&lt;/strong&gt; &lt;code&gt;style&lt;/code&gt; on &lt;code&gt;&amp;lt;span&amp;gt;&lt;/code&gt;, &lt;code&gt;&amp;lt;font&amp;gt;&lt;/code&gt;, &lt;code&gt;&amp;lt;mark&amp;gt;&lt;/code&gt;, &lt;code&gt;&amp;lt;div&amp;gt;&lt;/code&gt; and &lt;code&gt;&amp;lt;p&amp;gt;&lt;/code&gt;, and &lt;code&gt;&amp;lt;font color&amp;gt;&lt;/code&gt; / &lt;code&gt;&amp;lt;font size&amp;gt;&lt;/code&gt;, draws:&lt;/li&gt;
+&lt;li&gt;text colour and background;&lt;/li&gt;
+&lt;li&gt;bold, italic, underline and strike-through;&lt;/li&gt;
+&lt;li&gt;size, from 0.6× to 2.5×.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;A colour too close to what it sits on (black on a dark page, white on a light one) is lightened or darkened until it reads; hue is kept. Other properties are ignored.&lt;/p&gt;
+&lt;h3&gt;Removed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;AgentTranscriptKit 0.2.0 (breaking).&lt;/strong&gt; The library loses the hooks only the old path used: fence renderers, the code highlighter, the math typesetter, the image provider and the document typography. It adds &lt;code&gt;MarkdownInlineCSSAttribute&lt;/code&gt;. The chat transcript is unchanged.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Also in this build: 26.12.29&lt;/h2&gt;
+&lt;h4&gt;Added&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Three new free maintenance jobs for the assistant.&lt;/strong&gt; &lt;strong&gt;Agents &amp;amp; processes&lt;/strong&gt; (every 30 minutes) names agents that have sat idle or waiting for a long time and processes that have kept a CPU busy, without reading anyone's command line. &lt;strong&gt;Git hygiene&lt;/strong&gt; (Mondays) lists branches already merged, stale worktrees and repos far behind, and offers to delete the merged branches with &lt;code&gt;git branch -d&lt;/code&gt; behind an Allow card; each branch is checked again just before it goes, and a branch you decline is left alone for 30 days. &lt;strong&gt;Build-cache sizes&lt;/strong&gt; (Sundays) finds big &lt;code&gt;.build&lt;/code&gt;, &lt;code&gt;node_modules&lt;/code&gt; and DerivedData folders inside your workspaces and offers to move them to the Trash, again behind an Allow card and re-checked first. New &lt;code&gt;deck app agents&lt;/code&gt;, &lt;code&gt;git hygiene&lt;/code&gt;, &lt;code&gt;git prune&lt;/code&gt;, &lt;code&gt;caches&lt;/code&gt; and &lt;code&gt;caches trash&lt;/code&gt; commands do the work, so you can run them yourself too.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Weekly digest&lt;/strong&gt;, an optional prompt job (off by default): on Fridays at 17:00 it writes at most ten lines on the week's work across your repos, within $0.25. &lt;code&gt;deck app workspace activity --since 7d&lt;/code&gt; gives it the facts.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Let This Tab Use deck app&lt;/strong&gt;, in a terminal tab's ⋮ menu: that tab (marked ✦) may run the assistant's &lt;code&gt;deck app&lt;/code&gt; commands, until you close it or quit. Anything that deletes, closes or changes a job from there always asks first, naming the tab.&lt;/li&gt;
+&lt;li&gt;Clicking a job's macOS notification opens the sidebar's Jobs tab at that run, or at the request waiting for your OK; a highlighted run shows its full report.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4&gt;Changed&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;The assistant runs &lt;code&gt;deck app tidy --dry-run&lt;/code&gt; without a permission prompt, even at Ask first.&lt;/li&gt;
+&lt;li&gt;At Standard and Full access the assistant's own shell refuses &lt;code&gt;git branch -D&lt;/code&gt;, &lt;code&gt;git worktree remove --force&lt;/code&gt; and &lt;code&gt;git clean&lt;/code&gt;; Preferences ▸ Assistant lists them.&lt;/li&gt;
+&lt;li&gt;Turning the assistant on mid-session adds its built-in jobs straight away, and a new build's jobs are added to an existing jobs list. An older Deckosaurus opening the same jobs file keeps the jobs it knows and leaves the newer ones untouched.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Also in this build: 26.12.28&lt;/h2&gt;
+&lt;p&gt;Two small fixes after 26.12.24.&lt;/p&gt;
+&lt;h4&gt;Fixed&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Show in Explorer on the Peek tab.&lt;/strong&gt; A file tab's right-click menu has Show in Explorer, which opens the deck's Explorer, opens the folders above the file and selects it; the Peek bar of a peeked source file has the same button beside Keep Open.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The Explorer's open folders survive a restart.&lt;/strong&gt; Each deck's Explorer remembers which folders were open (relative to the workspace folder, so a moved workspace keeps them) and opens them again at the next launch, nested ones included; a folder deleted since is skipped.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-26.12.30-127.zip" length="32954444" type="application/octet-stream" sparkle:edSignature="2WlnnnpXQsxMU1ZK+cVGKzn+a6B+e3z/7jQKN8MyaDSPRGBcpt51JM4rESsBQWSELloEIMNNC+oFZoN7VNrZBA==" />
+    </item>
+    <item>
       <title>Deckosaurus 26.12.25</title>
       <sparkle:version>122</sparkle:version>
       <sparkle:shortVersionString>26.12.25</sparkle:shortVersionString>
