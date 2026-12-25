@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item xmlns:deck="https://updates.deckosaurus.com/ns" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <title>Deckosaurus 26.12.36</title>
+  <sparkle:version>132</sparkle:version>
+  <sparkle:shortVersionString>26.12.36</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+  <sparkle:channel>canary</sparkle:channel>
+  <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/26.12.36-132.html</sparkle:releaseNotesLink>
+  <deck:entered channel="canary" date="2026-12-25" />
+  <description>&lt;h2&gt;Deckosaurus 26.12.36&lt;/h2&gt;
+&lt;h3&gt;Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Shifted characters under Kitty keyboard protocol (&lt;code&gt;GhosttyTerminalKit&lt;/code&gt; v0.1.14).&lt;/strong&gt; &lt;code&gt;TerminalNSView.sendKeyEvent&lt;/code&gt; now populates &lt;code&gt;consumed_mods&lt;/code&gt;, &lt;code&gt;unshifted_codepoint&lt;/code&gt;, and filtered &lt;code&gt;text&lt;/code&gt; the same way upstream Ghostty does on macOS, using &lt;code&gt;ghostty_surface_key_translation_mods&lt;/code&gt;. Shifted punctuation and letters (such as &lt;code&gt;Shift+;&lt;/code&gt; → &lt;code&gt;:&lt;/code&gt; and &lt;code&gt;Shift+a&lt;/code&gt; → &lt;code&gt;A&lt;/code&gt;) now type normally in held Antigravity (&lt;code&gt;agy&lt;/code&gt;) and other Kitty-protocol sessions instead of emitting malformed CSI-u sequences (&lt;code&gt;ESC [ 58::59;2u&lt;/code&gt;), while preserving &lt;code&gt;Shift+Enter&lt;/code&gt;, &lt;code&gt;Shift+Tab&lt;/code&gt;, &lt;code&gt;Ctrl-]&lt;/code&gt;, and &lt;code&gt;Option-as-Alt&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;</description>
+  <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-26.12.36-132.zip" length="32958194" type="application/octet-stream" sparkle:edSignature="ZRQS6Y0R8+xp018eoPHN8nUnxB5k5KRYCdmReVK2uCbq3ysKU5Z2W4WqfVDZ9BQfwPOPaJyVgVPS54M/B+SJBA==" />
+</item>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Deckosaurus 26.12.36</title>
+<style>
+  /* Sparkle's update dialog shows this page in a web view over its own (dark-mode) background: declare both
+     schemes and colour from the system, never a fixed near-black, or the notes are unreadable in dark mode. */
+  :root { color-scheme: light dark; }
+  body { font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+          max-width: 640px; margin: 48px auto; padding: 0 24px; color: CanvasText; background: transparent; }
+  h1, h2, h3, h4, h5, h6 { line-height: 1.25; }
+  code { background: rgba(127, 127, 127, 0.16); padding: 0.1em 0.4em; border-radius: 4px; font-size: 0.9em; }
+  pre { background: rgba(127, 127, 127, 0.16); padding: 12px 16px; border-radius: 8px; overflow-x: auto; }
+  pre code { background: none; padding: 0; }
+  a { color: LinkText; }
+  @media (prefers-color-scheme: dark) { a { color: #4da3ff; } }
+</style>
+</head>
+<body>
+<h2>Deckosaurus 26.12.36</h2>
+<h3>Fixed</h3>
+<ul>
+<li><strong>Shifted characters under Kitty keyboard protocol (<code>GhosttyTerminalKit</code> v0.1.14).</strong> <code>TerminalNSView.sendKeyEvent</code> now populates <code>consumed_mods</code>, <code>unshifted_codepoint</code>, and filtered <code>text</code> the same way upstream Ghostty does on macOS, using <code>ghostty_surface_key_translation_mods</code>. Shifted punctuation and letters (such as <code>Shift+;</code> → <code>:</code> and <code>Shift+a</code> → <code>A</code>) now type normally in held Antigravity (<code>agy</code>) and other Kitty-protocol sessions instead of emitting malformed CSI-u sequences (<code>ESC [ 58::59;2u</code>), while preserving <code>Shift+Enter</code>, <code>Shift+Tab</code>, <code>Ctrl-]</code>, and <code>Option-as-Alt</code>.</li>
+</ul>
+</body>
+</html>
