@@ -6,6 +6,21 @@
     <description>Updates for Deckosaurus.</description>
     <language>en</language>
     <item>
+      <title>Deckosaurus 26.12.38</title>
+      <sparkle:version>134</sparkle:version>
+      <sparkle:shortVersionString>26.12.38</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>canary</sparkle:channel>
+      <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/26.12.38-134.html</sparkle:releaseNotesLink>
+      <deck:entered channel="canary" date="2026-12-26" />
+      <description>&lt;h2&gt;Deckosaurus 26.12.38&lt;/h2&gt;
+&lt;h3&gt;Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Inline HTML in the chat.&lt;/strong&gt; An agent's reply that uses &lt;code&gt;&amp;lt;span style="…"&amp;gt;&lt;/code&gt; now shows the styled text instead of the raw tags: its colour, background and size, with colours lightened or darkened enough to read on the chat background in light and dark. &lt;code&gt;&amp;lt;b&amp;gt; &amp;lt;i&amp;gt; &amp;lt;u&amp;gt; &amp;lt;s&amp;gt; &amp;lt;mark&amp;gt; &amp;lt;kbd&amp;gt; &amp;lt;sub&amp;gt; &amp;lt;sup&amp;gt; &amp;lt;small&amp;gt;&lt;/code&gt;, &lt;code&gt;&amp;lt;br&amp;gt;&lt;/code&gt; and &lt;code&gt;&amp;lt;a href&amp;gt;&lt;/code&gt; render too, as in the document preview. Only those tags count, and only written as an opening and closing pair, so prose that mentions &lt;code&gt;&amp;lt;div&amp;gt;&lt;/code&gt;, &lt;code&gt;Vec&amp;lt;String&amp;gt;&lt;/code&gt;, &lt;code&gt;#123&lt;/code&gt; or &lt;code&gt;==x==&lt;/code&gt; keeps it as written.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-26.12.38-134.zip" length="32964123" type="application/octet-stream" sparkle:edSignature="K9K1PHT5o64zQbrDLVgjffVRvMRFyI66Do7+VDw1ZgFhRliC2LOJxKXe6M0sWDWcb7FO4ZxKf2dmo3S59khyDg==" />
+    </item>
+    <item>
       <title>Deckosaurus 26.12.36</title>
       <sparkle:version>132</sparkle:version>
       <sparkle:shortVersionString>26.12.36</sparkle:shortVersionString>
