@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item xmlns:deck="https://updates.deckosaurus.com/ns" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <title>Deckosaurus 26.12.43</title>
+  <sparkle:version>139</sparkle:version>
+  <sparkle:shortVersionString>26.12.43</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+  <sparkle:channel>canary</sparkle:channel>
+  <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/26.12.43-139.html</sparkle:releaseNotesLink>
+  <deck:entered channel="canary" date="2026-12-27" />
+  <description>&lt;h2&gt;Deckosaurus 26.12.43&lt;/h2&gt;
+&lt;h3&gt;Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;The assistant remembers.&lt;/strong&gt; Deckosaurus keeps a memory for the assistant as small Markdown files in the app's storage folder, which you can read and edit in any editor: your preferences, workspace facts, decisions, job findings and notes. Every new conversation starts with a short digest of them (at most 8 KB), whichever agent the assistant runs. Every write passes a secrets guard, Forget moves the file to the Trash, and the memory holds up to 1,000 entries.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Conversations carry over between agents.&lt;/strong&gt; Each conversation gets a recap, written by the agent when asked or by the app when a conversation ends without one (&lt;code&gt;/clear&lt;/code&gt;, New Conversation, switching agent). Switch between Claude Code and Antigravity and the next one knows what you were doing.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Jobs use memory.&lt;/strong&gt; Every job run can read it, a prompt job may save up to three findings, and the digest lists recent job results, so a new conversation knows what failed.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Preferences ▸ Assistant ▸ Memory&lt;/strong&gt;: the switch, the counts, a searchable list with Edit, Pin and Forget, Forget All, a preview of the digest, and a one-time import of Claude Code's own memory.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The Jobs window&lt;/strong&gt; (Window ▸ Jobs, or Jobs in the assistant's top strip): every job with its schedule, its last run and its next run, plus the activity log. Pick one to see its switches, Run now and Remove, its last report, its history and, when it is waiting for your OK, every file it wants to move, with a preview, Show in Finder, Allow selected and Deny. Untick files to keep them: a job does not ask about them again for 30 days.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Request cards say what is being asked&lt;/strong&gt;: which job asks, what it would do, and More info listing every file with Quick Look and Show in Finder.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;History in the Source Control sidebar.&lt;/strong&gt; A &lt;code&gt;Changes | History&lt;/code&gt; toggle shows the commits: compact rows with branch and tag pills, short SHA, author or agent and age; scopes (This branch, First parent only, All branches, Unpushed); instant filtering; more commits as you scroll; and a commit expands to its full message and changed files. It opens at once and copes with a long history.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A coloured branch graph&lt;/strong&gt; beside the commits, with merge curves and a marked &lt;code&gt;HEAD&lt;/code&gt;. A toolbar button turns it on or off.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Diff tabs.&lt;/strong&gt; Click a file in an expanded commit to open its diff in a tab (unified or side by side, word diff, syntax highlighting, more context on demand, whitespace toggle, Keep Open); Open Full Diff shows the whole commit. Hover a file in Changes for a one-click Diff, and right-click a file in the Explorer for Compare with HEAD and Show File History.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;History picks its repository.&lt;/strong&gt; In a deck whose folder holds several repositories, a menu above History names the one shown and lists them all, plus &lt;strong&gt;All Repositories&lt;/strong&gt;: every repository's commits in one list, newest first, each tagged with its repository's name.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Group by day.&lt;/strong&gt; A calendar toggle groups History under Today, Yesterday, the weekday, Last Week, 2 / 3 Weeks Ago, then the month.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Window ▸ Assistant&lt;/strong&gt; and &lt;strong&gt;Window ▸ Jobs&lt;/strong&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;The assistant has its own window.&lt;/strong&gt; It floats over the board, resizes from any edge, and can stay in front of Deckosaurus windows (the pin) without floating over other apps. The sidebar button at its top right docks it beside the main window as a right sidebar that moves and resizes with it. Docked or floating, it comes back as you left it.&lt;/li&gt;
+&lt;li&gt;Job and "needs your OK" notifications, and Go on a job in the bell, open the Jobs window at that job or request.&lt;/li&gt;
+&lt;li&gt;The branch popup's repository page says &lt;strong&gt;Select&lt;/strong&gt; instead of "Make Primary".&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Explorer ▸ Show History on a file in a nested repository that is not the deck's primary one listed "No commits touch …". History now moves to that file's repository.&lt;/li&gt;
+&lt;/ul&gt;</description>
+  <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-26.12.43-139.zip" length="33829771" type="application/octet-stream" sparkle:edSignature="M7C7iYjt5tWkqqjLdnHNO5IOX+cG4+E+ct4QMTL3m6pE57enRw1CRc3/rqzs8kRfgaRt37TXf2v3P4aT/Bf2Aw==" />
+</item>
