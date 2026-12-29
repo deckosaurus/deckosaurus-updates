@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item xmlns:deck="https://updates.deckosaurus.com/ns" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <title>Deckosaurus 26.12.47</title>
+  <sparkle:version>143</sparkle:version>
+  <sparkle:shortVersionString>26.12.47</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+  <sparkle:channel>canary</sparkle:channel>
+  <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/26.12.47-143.html</sparkle:releaseNotesLink>
+  <deck:entered channel="canary" date="2026-12-29" />
+  <description>&lt;h2&gt;Deckosaurus 26.12.47&lt;/h2&gt;
+&lt;h3&gt;Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Go to File: tap Shift twice. A search over the active deck's files, filled in with the path in the clipboard when there is one. Copy &lt;code&gt;Sources/App.swift:42&lt;/code&gt; in a terminal and it opens at line 42. Turn it off in Preferences ▸ General, or give "Go to File" a shortcut of its own.&lt;/li&gt;
+&lt;li&gt;The File Explorer can follow you. A target button in its header keeps the open file selected; a clipboard button goes to the copied path, and its ⋮ menu can follow the clipboard. "Show in Explorer" wears the same target.&lt;/li&gt;
+&lt;li&gt;Browser settings (the gear in a browser tab, or Preferences ▸ General ▸ Web browser): what new tabs open on, the search engine, and the zoom. New tabs open on a start page with the workspace's bookmarks and recent pages, and words typed in the address field are searched.&lt;/li&gt;
+&lt;li&gt;Deck names under the tiles when the toolbar is set to "Icon and Text" (Wide tiles in the title bar).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Tabs shrink to fit before the row scrolls, and titles use the whole tab until its buttons show. From two tabs up the ⌄ menu is always there, with the number of tabs over it.&lt;/li&gt;
+&lt;li&gt;Wide tiles narrow much further. The names under them go first and the active deck's title last; in a very narrow window every tile is a thin strip.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Selecting in the browser's address field works: a click selects the whole address, a drag selects part of it.&lt;/li&gt;
+&lt;li&gt;Choosing Wide tiles takes effect at once; they were drawn inside the title bar's glass until the toolbar was rebuilt.&lt;/li&gt;
+&lt;li&gt;The toolbar's "Icon and Text" or "Icon Only" choice is kept after a restart, and applies to every window.&lt;/li&gt;
+&lt;li&gt;The sidebar button no longer hides in the » menu when the sidebar is closed and the toolbar shows text.&lt;/li&gt;
+&lt;li&gt;Double-clicking the top edge of the window is left to macOS, so the window no longer grows and springs back.&lt;/li&gt;
+&lt;/ul&gt;</description>
+  <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-26.12.47-143.zip" length="33964744" type="application/octet-stream" sparkle:edSignature="pbpzbfVPnHrbd4ByPrOU6zkTbf+a3Y9dtoAxy7Qk+EB1/Yz29iNG0nnuy7D5tvk7SJ6yJ76B8jfYGihdstVTCQ==" />
+</item>
