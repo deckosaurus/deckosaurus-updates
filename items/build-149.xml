@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item xmlns:deck="https://updates.deckosaurus.com/ns" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <title>Deckosaurus 26.12.53</title>
+  <sparkle:version>149</sparkle:version>
+  <sparkle:shortVersionString>26.12.53</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+  <sparkle:channel>canary</sparkle:channel>
+  <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/26.12.53-149.html</sparkle:releaseNotesLink>
+  <deck:entered channel="canary" date="2026-12-29" />
+  <description>&lt;h2&gt;Deckosaurus 26.12.53&lt;/h2&gt;
+&lt;h3&gt;Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;The sidebar can list workspaces in deck order&lt;/strong&gt;: Sort By ▸ Deck Order in the Workspaces heading's ⋯ menu groups them by window, as on the tiles, with the ones that are not open at the end. Dragging a row there moves its deck.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The File Explorer can show the project's folder.&lt;/strong&gt; Where a workspace lives in a &lt;code&gt;workspace&lt;/code&gt; folder, its top row now reads &lt;code&gt;project/workspace&lt;/code&gt;, and Show Parent Folder in the ⋮ menu lists the project folder itself.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;⌘N follows where you are&lt;/strong&gt;: in the File Explorer it names a new file in the selected folder; everywhere else it is still New Workspace.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A deck open in this window wears the stack icon of its title bar&lt;/strong&gt; in the sidebar, and the rows run nearly to the sidebar's edges.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Tile numbers are inside the tiles&lt;/strong&gt; in every style.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Dragging a workspace by its name in the sidebar works every time.&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The Workspaces heading and its menu stay in sight&lt;/strong&gt; while the list under them scrolls.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Tiles are centred in the title bar&lt;/strong&gt; in every style; with numbers or running dots on they sat too high.&lt;/li&gt;
+&lt;/ul&gt;</description>
+  <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-26.12.53-149.zip" length="34179117" type="application/octet-stream" sparkle:edSignature="4uNxwM8arusmhYLCJA5MzxbdPYQr309JLpeegU53dZ0OOTExY9Y0U0c7FyYPkHABd04zKFCs0sqyyoarND9gAg==" />
+</item>
