@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Deckosaurus 26.12.52</title>
+<style>
+  /* Sparkle's update dialog shows this page in a web view over its own (dark-mode) background: declare both
+     schemes and colour from the system, never a fixed near-black, or the notes are unreadable in dark mode. */
+  :root { color-scheme: light dark; }
+  body { font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+          max-width: 640px; margin: 48px auto; padding: 0 24px; color: CanvasText; background: transparent; }
+  h1, h2, h3, h4, h5, h6 { line-height: 1.25; }
+  code { background: rgba(127, 127, 127, 0.16); padding: 0.1em 0.4em; border-radius: 4px; font-size: 0.9em; }
+  pre { background: rgba(127, 127, 127, 0.16); padding: 12px 16px; border-radius: 8px; overflow-x: auto; }
+  pre code { background: none; padding: 0; }
+  a { color: LinkText; }
+  @media (prefers-color-scheme: dark) { a { color: #4da3ff; } }
+</style>
+</head>
+<body>
+<h2>Deckosaurus 26.12.52</h2>
+<h3>Added</h3>
+<ul>
+<li><strong>Markdown lists continue as you type.</strong> Return starts the next bullet, number, task or quote, and Return on an empty item ends the list. Numbers below follow when you add an item in the middle. Tab and ⇧Tab nest and un-nest items, one or several at once, and Backspace right after a marker removes it.</li>
+<li><strong>Markdown formatting from the keyboard.</strong> ⌘I makes the word at the caret, or the selection, italic and ⌘K makes it inline code; press again to undo it. Bold, Highlight, Strikethrough and Toggle Task are in Keyboard Shortcuts, ready for the keys you choose.</li>
+<li><strong>Type a marker over a selection to wrap it:</strong> <code>*</code>, <code>_</code>, <code></code> <code> </code><code>, </code>~<code> and </code>=` in Markdown. Paste a web address over selected text to make it a link.</li>
+<li><strong>Code blocks close themselves.</strong> Return after an opening <code> </code><code></code> ` line adds the closing one.</li>
+<li><strong>Each language indents its own way.</strong> Return goes in a level after a line that opens a block in Python, YAML, shell, JSON, JavaScript, TypeScript and Makefiles, and words such as <code>fi</code> step back out. Code blocks and front matter inside a Markdown file follow the rules of their own language.</li>
+<li><strong>Tab uses the file's own indent,</strong> two spaces, four spaces or a tab, worked out from what is already in the file.</li>
+<li><strong>Switches for the typing rules</strong> in Settings ▸ Appearance ▸ Editor ▸ Typing.</li>
+<li><strong>Day bands in Source Control ▸ History.</strong> With Group by day on, every day has its own heading — "Today", "Yesterday", then the full date ("Thursday 24 Dec", with the year only when it is not this year's) and "37 commits". Each heading is a coloured band that sticks at the top while its day scrolls under it, with ▲ ▼ to jump to the previous or next day; on the last day loaded, ▼ reads older commits until the next day comes in. The heading stuck at the top has a Top button back to Today.</li>
+<li><strong>Browse History with the keyboard.</strong> Click a commit, then ↑ / ↓ move through commits and the files of the expanded one, each diff opening in the Peek tab (holding ↓ opens only where it stops); → expands and steps into the files, ← steps back out and collapses, Return expands a commit or opens a file.</li>
+</ul>
+<h3>Changed</h3>
+<ul>
+<li><strong>An apostrophe in Markdown no longer types a second one,</strong> and trailing spaces, which Markdown uses for a line break, are kept. Other files still trim them.</li>
+<li>All Repositories gives every repository its own tag colour, the same in History and the branch popup.</li>
+<li>The History filter matches a repository's name; when nothing loaded matches, Load more is offered beside Clear filter.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>⇧Tab on the first line of a file could crash the app at the next key.</li>
+<li>After a lot of editing, new text at the top of a file could stay invisible until you scrolled.</li>
+<li>Find's highlights were in the wrong place on the second and later rows of a wrapped line.</li>
+<li>Typing a pair of brackets and undoing it no longer leaves one of them behind.</li>
+<li>Return in a file with Windows line endings indents correctly and keeps those line endings.</li>
+<li>Toggling Side by side or Words while a multi-file diff was still loading could leave a file with a spinner for good.</li>
+<li>A Documents split whose one side held only diff Peek tabs came back as an empty pane after a relaunch.</li>
+<li>All Repositories now says which repositories could not be read, and a failed page of older commits says so.</li>
+<li>History's empty states describe the repository shown, not the deck's primary one.</li>
+<li>Leaving a History page, a commit's details or a diff before it finished loading now stops its <code>git</code> at once instead of leaving it running until it timed out, and a read cancelled before it starts runs no <code>git</code> at all. Commit, Push, Update and every other write still run to completion.</li>
+<li>All Repositories reads at most six repositories at a time (it started all of them at once — 18 in a large workspace), still listing their commits in the same order; switching away mid-load starts none of the rest.</li>
+</ul>
+</body>
+</html>
