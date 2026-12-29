@@ -6,6 +6,28 @@
     <description>Updates for Deckosaurus.</description>
     <language>en</language>
     <item>
+      <title>Deckosaurus 26.12.54</title>
+      <sparkle:version>150</sparkle:version>
+      <sparkle:shortVersionString>26.12.54</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>canary</sparkle:channel>
+      <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/26.12.54-150.html</sparkle:releaseNotesLink>
+      <deck:entered channel="canary" date="2026-12-29" />
+      <description>&lt;h2&gt;Deckosaurus 26.12.54&lt;/h2&gt;
+&lt;h3&gt;Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Source Control ▸ History has a Group menu in place of the calendar button: None, By day, and By feature. A choice made before the update comes back (grouped by day opens By day).&lt;/li&gt;
+&lt;li&gt;By feature gathers commits under sticky two-line feature bands — the number, the title from &lt;code&gt;changes/&lt;/code&gt;, Shipped vX, Merged or Open, the commit count, the span in days (and the repositories in All Repositories) — ordered by latest activity or by feature number. Sub-features show as chips that filter the band; history, version and merge commits fold into one "N bookkeeping commits" row; commits that name no feature fall under "Not part of a feature" bands by day. Bands collapse on a click, ▲ ▼ step between them (▼ on the last reads older pages), and the keys step through bands, commits, fold rows and files, with ⌥↑ / ⌥↓ jumping bands. The filter matches a feature number or title. The paths read that spots bookkeeping commits runs in By feature only; None and By day read as before.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;History's Top button no longer shows when the list is already at the top.&lt;/li&gt;
+&lt;li&gt;A commit's tag and HEAD pills always show whole; the subject is shortened for them instead.&lt;/li&gt;
+&lt;li&gt;The sidebar can be dragged wider than 500 pt: it can take the whole window except the editor's room.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-26.12.54-150.zip" length="34319982" type="application/octet-stream" sparkle:edSignature="gYcjDaHLfA3JPwYdk/dOSR16ZxGqqPIcrZNUJls7AaT7V1Kq2flbK1vgQT9uUp7MQRugXKAHYT+1SPOqF5OKAg==" />
+    </item>
+    <item>
       <title>Deckosaurus 26.12.53</title>
       <sparkle:version>149</sparkle:version>
       <sparkle:shortVersionString>26.12.53</sparkle:shortVersionString>
