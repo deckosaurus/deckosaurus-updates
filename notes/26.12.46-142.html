@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Deckosaurus 26.12.46</title>
+<style>
+  /* Sparkle's update dialog shows this page in a web view over its own (dark-mode) background: declare both
+     schemes and colour from the system, never a fixed near-black, or the notes are unreadable in dark mode. */
+  :root { color-scheme: light dark; }
+  body { font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+          max-width: 640px; margin: 48px auto; padding: 0 24px; color: CanvasText; background: transparent; }
+  h1, h2, h3, h4, h5, h6 { line-height: 1.25; }
+  code { background: rgba(127, 127, 127, 0.16); padding: 0.1em 0.4em; border-radius: 4px; font-size: 0.9em; }
+  pre { background: rgba(127, 127, 127, 0.16); padding: 12px 16px; border-radius: 8px; overflow-x: auto; }
+  pre code { background: none; padding: 0; }
+  a { color: LinkText; }
+  @media (prefers-color-scheme: dark) { a { color: #4da3ff; } }
+</style>
+</head>
+<body>
+<h2>Deckosaurus 26.12.46</h2>
+<h3>Added</h3>
+<ul>
+<li><strong>A Wide tile style</strong> (⌄ menu beside the tiles ▸ Tile Style, or Preferences ▸ Appearance ▸ Deck Tiles): tiles nearly as tall as the title bar, with the deck's number and its agent's status inside. The active deck's tile is wider, with its title and the status in words.</li>
+<li><strong>Active Tile ▸ System / Light / Dark</strong> for the Wide style: black text on a bright tile, white on a deep one, or whichever matches the app.</li>
+<li><strong>Align Tiles ▸ Left / Centre / Right.</strong> The notifications under the tiles line up the same way.</li>
+<li><strong>Tile Numbers ▸ All decks / Current deck / Decks with notifications / None</strong>, for every style. It replaces "Show numbers", and keeps that choice.</li>
+<li><strong>A tile's hover card shows the deck's last status and how long ago it was</strong>, such as "Your turn 31 mins ago".</li>
+</ul>
+<h3>Changed</h3>
+<ul>
+<li><strong>The tiles now start at the left of the title bar</strong>; they were centred. Choose Align Tiles ▸ Centre to put them back. With the tiles at the left or right, the window's title sits in the middle.</li>
+<li><strong>In a narrow window the title gives way first</strong>; then Wide tiles narrow to fit.</li>
+<li><strong>A tile's hover card opens at once</strong>, with no delay.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li><strong>Held (doz) terminals come back at once after a restart.</strong> Each tab waited about 3.6 seconds, one after another, for a check by the doz daemon; with 15 tabs the last took nearly a minute. Restored tabs no longer show doz's own small notices, such as "detached".</li>
+</ul>
+</body>
+</html>

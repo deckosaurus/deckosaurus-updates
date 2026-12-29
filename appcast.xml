@@ -6,6 +6,35 @@
     <description>Updates for Deckosaurus.</description>
     <language>en</language>
     <item>
+      <title>Deckosaurus 26.12.46</title>
+      <sparkle:version>142</sparkle:version>
+      <sparkle:shortVersionString>26.12.46</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>canary</sparkle:channel>
+      <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/26.12.46-142.html</sparkle:releaseNotesLink>
+      <deck:entered channel="canary" date="2026-12-29" />
+      <description>&lt;h2&gt;Deckosaurus 26.12.46&lt;/h2&gt;
+&lt;h3&gt;Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;A Wide tile style&lt;/strong&gt; (⌄ menu beside the tiles ▸ Tile Style, or Preferences ▸ Appearance ▸ Deck Tiles): tiles nearly as tall as the title bar, with the deck's number and its agent's status inside. The active deck's tile is wider, with its title and the status in words.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Active Tile ▸ System / Light / Dark&lt;/strong&gt; for the Wide style: black text on a bright tile, white on a deep one, or whichever matches the app.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Align Tiles ▸ Left / Centre / Right.&lt;/strong&gt; The notifications under the tiles line up the same way.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Tile Numbers ▸ All decks / Current deck / Decks with notifications / None&lt;/strong&gt;, for every style. It replaces "Show numbers", and keeps that choice.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A tile's hover card shows the deck's last status and how long ago it was&lt;/strong&gt;, such as "Your turn 31 mins ago".&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;The tiles now start at the left of the title bar&lt;/strong&gt;; they were centred. Choose Align Tiles ▸ Centre to put them back. With the tiles at the left or right, the window's title sits in the middle.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;In a narrow window the title gives way first&lt;/strong&gt;; then Wide tiles narrow to fit.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A tile's hover card opens at once&lt;/strong&gt;, with no delay.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Held (doz) terminals come back at once after a restart.&lt;/strong&gt; Each tab waited about 3.6 seconds, one after another, for a check by the doz daemon; with 15 tabs the last took nearly a minute. Restored tabs no longer show doz's own small notices, such as "detached".&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-26.12.46-142.zip" length="33868269" type="application/octet-stream" sparkle:edSignature="+a2k2MLcOHbwET/IcOuPbUgKPGM5sJY8rX5HBTOCYIEsfVIUWFEmluyac5T/ADENnNmWnYphYBEyufDl4VLRCA==" />
+    </item>
+    <item>
       <title>Deckosaurus 26.12.43</title>
       <sparkle:version>139</sparkle:version>
       <sparkle:shortVersionString>26.12.43</sparkle:shortVersionString>
