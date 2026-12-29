@@ -6,6 +6,31 @@
     <description>Updates for Deckosaurus.</description>
     <language>en</language>
     <item>
+      <title>Deckosaurus 26.12.55</title>
+      <sparkle:version>151</sparkle:version>
+      <sparkle:shortVersionString>26.12.55</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>canary</sparkle:channel>
+      <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/26.12.55-151.html</sparkle:releaseNotesLink>
+      <deck:entered channel="canary" date="2026-12-29" />
+      <description>&lt;h2&gt;Deckosaurus 26.12.55&lt;/h2&gt;
+&lt;h3&gt;Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Next Notification, ⇧⌘]&lt;/strong&gt;: goes to the top notification's deck, and again to the next. With none left it goes round the decks that are waiting or working. It takes the place of macOS's Next Window Tab, which is still on ⌃⇧`.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A deck can have a status you set&lt;/strong&gt;, such as Parked, from Status in its ⋮ menu or its sidebar row's menu. It shows on the deck's tile and sidebar row. Settings ▸ Decks edits the list.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A deck's tile can flash for its notification&lt;/strong&gt;, in its workspace's colour: once, three times, or until the notification goes.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Notifications can sit directly under their deck's tile&lt;/strong&gt;, instead of under the row of tiles.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Notification Size&lt;/strong&gt;: Smaller, Normal or Large. All three options are in the tiles' ⌄ menu and in Settings ▸ Notifications.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;The notifications under the tiles have a new look&lt;/strong&gt;: larger, solid, and in the sidebar's style. The newest is a band in its deck's colour at the top, and how many decks want you, with Dismiss all, is at the bottom.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The pointer reaches every tile&lt;/strong&gt;: when a tile is past the notifications' edge, it leans out to it from the corner.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Pointing at a deck's tile brings its notification to the top.&lt;/strong&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-26.12.55-151.zip" length="34378156" type="application/octet-stream" sparkle:edSignature="7Xnc7j/+N/sJCRKVrvGzYDKY9x4kc1ZbFifnQIl84lle1VuYqgOAsJthFpp1/jhSltuH6lKNqeUuiEtZNJFADA==" />
+    </item>
+    <item>
       <title>Deckosaurus 26.12.54</title>
       <sparkle:version>150</sparkle:version>
       <sparkle:shortVersionString>26.12.54</sparkle:shortVersionString>

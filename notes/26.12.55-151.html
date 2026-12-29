@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Deckosaurus 26.12.55</title>
+<style>
+  /* Sparkle's update dialog shows this page in a web view over its own (dark-mode) background: declare both
+     schemes and colour from the system, never a fixed near-black, or the notes are unreadable in dark mode. */
+  :root { color-scheme: light dark; }
+  body { font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+          max-width: 640px; margin: 48px auto; padding: 0 24px; color: CanvasText; background: transparent; }
+  h1, h2, h3, h4, h5, h6 { line-height: 1.25; }
+  code { background: rgba(127, 127, 127, 0.16); padding: 0.1em 0.4em; border-radius: 4px; font-size: 0.9em; }
+  pre { background: rgba(127, 127, 127, 0.16); padding: 12px 16px; border-radius: 8px; overflow-x: auto; }
+  pre code { background: none; padding: 0; }
+  a { color: LinkText; }
+  @media (prefers-color-scheme: dark) { a { color: #4da3ff; } }
+</style>
+</head>
+<body>
+<h2>Deckosaurus 26.12.55</h2>
+<h3>Added</h3>
+<ul>
+<li><strong>Next Notification, ⇧⌘]</strong>: goes to the top notification's deck, and again to the next. With none left it goes round the decks that are waiting or working. It takes the place of macOS's Next Window Tab, which is still on ⌃⇧`.</li>
+<li><strong>A deck can have a status you set</strong>, such as Parked, from Status in its ⋮ menu or its sidebar row's menu. It shows on the deck's tile and sidebar row. Settings ▸ Decks edits the list.</li>
+<li><strong>A deck's tile can flash for its notification</strong>, in its workspace's colour: once, three times, or until the notification goes.</li>
+<li><strong>Notifications can sit directly under their deck's tile</strong>, instead of under the row of tiles.</li>
+<li><strong>Notification Size</strong>: Smaller, Normal or Large. All three options are in the tiles' ⌄ menu and in Settings ▸ Notifications.</li>
+</ul>
+<h3>Changed</h3>
+<ul>
+<li><strong>The notifications under the tiles have a new look</strong>: larger, solid, and in the sidebar's style. The newest is a band in its deck's colour at the top, and how many decks want you, with Dismiss all, is at the bottom.</li>
+<li><strong>The pointer reaches every tile</strong>: when a tile is past the notifications' edge, it leans out to it from the corner.</li>
+<li><strong>Pointing at a deck's tile brings its notification to the top.</strong></li>
+</ul>
+</body>
+</html>
