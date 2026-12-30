@@ -6,6 +6,30 @@
     <description>Updates for Deckosaurus.</description>
     <language>en</language>
     <item>
+      <title>Deckosaurus 26.12.62</title>
+      <sparkle:version>158</sparkle:version>
+      <sparkle:shortVersionString>26.12.62</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>canary</sparkle:channel>
+      <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/26.12.62-158.html</sparkle:releaseNotesLink>
+      <deck:entered channel="canary" date="2026-12-30" />
+      <description>&lt;h2&gt;Deckosaurus 26.12.62&lt;/h2&gt;
+&lt;h3&gt;Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Images show in Live.&lt;/strong&gt; A Markdown image appears in place of its text. Click it, or put the caret on it, to see and edit the Markdown.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Paste or drop an image into a Markdown file&lt;/strong&gt;, in Source or Live. A screenshot, or a file from outside the workspace, is saved in an &lt;code&gt;images&lt;/code&gt; folder beside the document; an image that is already in the workspace is linked where it is. Settings ▸ Appearance ▸ Typing has the folder's name.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Drag an image's corner in Live to resize it.&lt;/strong&gt; The width is kept in the file, and Preview shows it too.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Edit tables as tables in Live&lt;/strong&gt; (944). Type straight into a cell: long text wraps and the grid stays. Tab goes to the next cell, Return to the one below, ⇧Return adds a row. Right-click to add, move or delete rows and columns, or align a column. The file keeps its plain Markdown table.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Known limits&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;In Live, tables inside quotes and lists, and those over 1,000 rows, show as you typed them, as does an image in a table cell.&lt;/li&gt;
+&lt;li&gt;Tab between cells works in Live only, not in Source.&lt;/li&gt;
+&lt;li&gt;Undoing a pasted image leaves its file in the folder.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-26.12.62-158.zip" length="34858805" type="application/octet-stream" sparkle:edSignature="hseA9BNVsGo53WfkM9nZ9YjR06Cc/TwhcVi1nMq1TVSt+5eemQ3O9TLrH9bRYtHCPksCN6Uq7AJV2Gj5LslsAQ==" />
+    </item>
+    <item>
       <title>Deckosaurus 26.12.61</title>
       <sparkle:version>157</sparkle:version>
       <sparkle:shortVersionString>26.12.61</sparkle:shortVersionString>

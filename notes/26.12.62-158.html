@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Deckosaurus 26.12.62</title>
+<style>
+  /* Sparkle's update dialog shows this page in a web view over its own (dark-mode) background: declare both
+     schemes and colour from the system, never a fixed near-black, or the notes are unreadable in dark mode. */
+  :root { color-scheme: light dark; }
+  body { font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+          max-width: 640px; margin: 48px auto; padding: 0 24px; color: CanvasText; background: transparent; }
+  h1, h2, h3, h4, h5, h6 { line-height: 1.25; }
+  code { background: rgba(127, 127, 127, 0.16); padding: 0.1em 0.4em; border-radius: 4px; font-size: 0.9em; }
+  pre { background: rgba(127, 127, 127, 0.16); padding: 12px 16px; border-radius: 8px; overflow-x: auto; }
+  pre code { background: none; padding: 0; }
+  a { color: LinkText; }
+  @media (prefers-color-scheme: dark) { a { color: #4da3ff; } }
+</style>
+</head>
+<body>
+<h2>Deckosaurus 26.12.62</h2>
+<h3>Added</h3>
+<ul>
+<li><strong>Images show in Live.</strong> A Markdown image appears in place of its text. Click it, or put the caret on it, to see and edit the Markdown.</li>
+<li><strong>Paste or drop an image into a Markdown file</strong>, in Source or Live. A screenshot, or a file from outside the workspace, is saved in an <code>images</code> folder beside the document; an image that is already in the workspace is linked where it is. Settings ▸ Appearance ▸ Typing has the folder's name.</li>
+<li><strong>Drag an image's corner in Live to resize it.</strong> The width is kept in the file, and Preview shows it too.</li>
+<li><strong>Edit tables as tables in Live</strong> (944). Type straight into a cell: long text wraps and the grid stays. Tab goes to the next cell, Return to the one below, ⇧Return adds a row. Right-click to add, move or delete rows and columns, or align a column. The file keeps its plain Markdown table.</li>
+</ul>
+<h3>Known limits</h3>
+<ul>
+<li>In Live, tables inside quotes and lists, and those over 1,000 rows, show as you typed them, as does an image in a table cell.</li>
+<li>Tab between cells works in Live only, not in Source.</li>
+<li>Undoing a pasted image leaves its file in the folder.</li>
+</ul>
+</body>
+</html>
