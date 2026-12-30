@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Deckosaurus 26.12.65</title>
+<style>
+  /* Sparkle's update dialog shows this page in a web view over its own (dark-mode) background: declare both
+     schemes and colour from the system, never a fixed near-black, or the notes are unreadable in dark mode. */
+  :root { color-scheme: light dark; }
+  body { font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+          max-width: 640px; margin: 48px auto; padding: 0 24px; color: CanvasText; background: transparent; }
+  h1, h2, h3, h4, h5, h6 { line-height: 1.25; }
+  code { background: rgba(127, 127, 127, 0.16); padding: 0.1em 0.4em; border-radius: 4px; font-size: 0.9em; }
+  pre { background: rgba(127, 127, 127, 0.16); padding: 12px 16px; border-radius: 8px; overflow-x: auto; }
+  pre code { background: none; padding: 0; }
+  a { color: LinkText; }
+  @media (prefers-color-scheme: dark) { a { color: #4da3ff; } }
+</style>
+</head>
+<body>
+<h2>Deckosaurus 26.12.65</h2>
+<h3>Added</h3>
+<ul>
+<li>History ▸ By feature: each feature band has a ⋯ menu (the same items on right-click): Open Feature Diff, Copy Summary, Show <code>changes/NNN…</code> in Explorer, Open Issue, Filter to NNN and Collapse Others. A "Not part of a feature" band offers Copy Summary and Collapse Others.</li>
+<li>Open Feature Diff opens one tab, "Feature NNN", with everything the feature changed: a section per repository with its header and +N −M, and the total in the tab's header. A merged feature shows its pull request's changes; an open one, everything since it left main; one committed straight on main, its mainline range (labelled, since it may include other commits). <code>[</code> and <code>]</code> go file to file across repositories. Opening it again selects the same tab, and it is not kept after a quit.</li>
+<li>Copy Summary puts the feature as Markdown on the clipboard: heading and state, commit counts and repositories, the span, and its latest commits.</li>
+<li>Documentation: an engineering reference for the whole History viewer (<code>docs/SOURCE-CONTROL-HISTORY.md</code>), a "Source Control and History" topic for the in-app assistant, and an illustrated guide (<code>docs/pages/source-control-history/</code>).</li>
+</ul>
+</body>
+</html>

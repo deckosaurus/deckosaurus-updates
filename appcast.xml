@@ -6,6 +6,24 @@
     <description>Updates for Deckosaurus.</description>
     <language>en</language>
     <item>
+      <title>Deckosaurus 26.12.65</title>
+      <sparkle:version>161</sparkle:version>
+      <sparkle:shortVersionString>26.12.65</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>canary</sparkle:channel>
+      <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/26.12.65-161.html</sparkle:releaseNotesLink>
+      <deck:entered channel="canary" date="2026-12-30" />
+      <description>&lt;h2&gt;Deckosaurus 26.12.65&lt;/h2&gt;
+&lt;h3&gt;Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;History ▸ By feature: each feature band has a ⋯ menu (the same items on right-click): Open Feature Diff, Copy Summary, Show &lt;code&gt;changes/NNN…&lt;/code&gt; in Explorer, Open Issue, Filter to NNN and Collapse Others. A "Not part of a feature" band offers Copy Summary and Collapse Others.&lt;/li&gt;
+&lt;li&gt;Open Feature Diff opens one tab, "Feature NNN", with everything the feature changed: a section per repository with its header and +N −M, and the total in the tab's header. A merged feature shows its pull request's changes; an open one, everything since it left main; one committed straight on main, its mainline range (labelled, since it may include other commits). &lt;code&gt;[&lt;/code&gt; and &lt;code&gt;]&lt;/code&gt; go file to file across repositories. Opening it again selects the same tab, and it is not kept after a quit.&lt;/li&gt;
+&lt;li&gt;Copy Summary puts the feature as Markdown on the clipboard: heading and state, commit counts and repositories, the span, and its latest commits.&lt;/li&gt;
+&lt;li&gt;Documentation: an engineering reference for the whole History viewer (&lt;code&gt;docs/SOURCE-CONTROL-HISTORY.md&lt;/code&gt;), a "Source Control and History" topic for the in-app assistant, and an illustrated guide (&lt;code&gt;docs/pages/source-control-history/&lt;/code&gt;).&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-26.12.65-161.zip" length="34932472" type="application/octet-stream" sparkle:edSignature="fTcK/JiqvA0Uq/+SXS9BmmiINd+qWAC92/7nBnPywszL2powfZmz9j/h4I2znKaqLOSshNR0GmLQgcc33EmEBQ==" />
+    </item>
+    <item>
       <title>Deckosaurus 26.12.63</title>
       <sparkle:version>159</sparkle:version>
       <sparkle:shortVersionString>26.12.63</sparkle:shortVersionString>
