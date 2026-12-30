@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item xmlns:deck="https://updates.deckosaurus.com/ns" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <title>Deckosaurus 26.12.61</title>
+  <sparkle:version>157</sparkle:version>
+  <sparkle:shortVersionString>26.12.61</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+  <sparkle:channel>canary</sparkle:channel>
+  <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/26.12.61-157.html</sparkle:releaseNotesLink>
+  <deck:entered channel="canary" date="2026-12-30" />
+  <description>&lt;h2&gt;Deckosaurus 26.12.61&lt;/h2&gt;
+&lt;h3&gt;Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Insert blank space anywhere on the Whiteboard: the ↔ tool, with a click or a click and drag. The + at the left edge of the first page puts a blank page before the whole drawing.&lt;/li&gt;
+&lt;li&gt;Drag a selection on the Whiteboard to move the drawing in it.&lt;/li&gt;
+&lt;li&gt;Whiteboard commands for agents: &lt;code&gt;deck widget move whiteboard --by DX,DY&lt;/code&gt; or &lt;code&gt;--center&lt;/code&gt;, and &lt;code&gt;deck widget scroll whiteboard --insert-space WIDTH --at X&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;A deck with a status shows its icon where the stack was, in the title bar, the sidebar and notifications.&lt;/li&gt;
+&lt;li&gt;A document's toolbar fits a narrow pane: it drops its words first, then moves the controls that do not fit into the ⋯ menu.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;A document in a narrow pane wraps to the pane; it was cut off on both sides.&lt;/li&gt;
+&lt;li&gt;An empty checklist item draws its box, in documents and in the chat transcript.&lt;/li&gt;
+&lt;li&gt;A wrapped numbered checkbox item lines up under its text, in Live and Preview.&lt;/li&gt;
+&lt;/ul&gt;</description>
+  <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-26.12.61-157.zip" length="34784037" type="application/octet-stream" sparkle:edSignature="MQh94enl9Plb3foFNsxIpjlwwwZa+y+fYmdlHDF2BYa48/u6msf4IC7zfagCXXGG7rpys9Txpr9lpIp5OwqUBA==" />
+</item>
