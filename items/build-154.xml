@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item xmlns:deck="https://updates.deckosaurus.com/ns" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <title>Deckosaurus 26.12.58</title>
+  <sparkle:version>154</sparkle:version>
+  <sparkle:shortVersionString>26.12.58</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+  <sparkle:channel>canary</sparkle:channel>
+  <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/26.12.58-154.html</sparkle:releaseNotesLink>
+  <deck:entered channel="canary" date="2026-12-30" />
+  <description>&lt;h2&gt;Deckosaurus 26.12.58&lt;/h2&gt;
+&lt;h3&gt;Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Live, a fourth mode for Markdown files.&lt;/strong&gt; Edit the file while it looks like the preview: large headings, real bold, bullets, numbered lists and boxes. The file stays plain Markdown, and Source, Live, Both and Preview share one text and one undo history. ⌘E switches between Live and Preview and keeps your place, caret and selection. A striped edge shows that you are editing.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Markers hide until you need them.&lt;/strong&gt; Put the caret in a bold word, a link or a code block and what you typed appears; move on and it hides again. The eye beside the mode control shows every marker, in every Live tab.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Tick a task in Live by clicking its box.&lt;/strong&gt; ⌘Z takes it back.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Copy a code block in one click.&lt;/strong&gt; In Live, click the language at its top right. In Preview, point at the block and click the copy icon.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Copy as Rich Text&lt;/strong&gt; pastes formatted text into Mail or Notes, from the ⋯ menu or the right-click menu. ⌘C still copies plain Markdown.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Preview could cut off the bottom of the page until you scrolled.&lt;/li&gt;
+&lt;li&gt;A Markdown file with Windows line endings showed as one block of text in Preview.&lt;/li&gt;
+&lt;li&gt;Code copied from Preview pasted with bad characters in place of its line breaks.&lt;/li&gt;
+&lt;li&gt;The grey behind inline code that wraps no longer runs across the whole line in Preview.&lt;/li&gt;
+&lt;li&gt;A code block that starts on a bullet's own line no longer turns the text below it into code.&lt;/li&gt;
+&lt;li&gt;A comment in a Markdown file is coloured to its end in Source, over blank lines too.&lt;/li&gt;
+&lt;li&gt;A document tab dragged out of the Documents pane works where you drop it, and opening the same file goes to that tab.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Known limits&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;In Live, tables, images and maths show as you typed them. Editing tables is next.&lt;/li&gt;
+&lt;/ul&gt;</description>
+  <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-26.12.58-154.zip" length="34705459" type="application/octet-stream" sparkle:edSignature="ohk2lhSSN4uc3d61tfd369EwQnaj/f4CurC+HukeOFJ0W4wldjotfV7WzMu4GU2Uy5NEc1T0qAV3H8uXhkD1CA==" />
+</item>
