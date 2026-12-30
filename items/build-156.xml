@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item xmlns:deck="https://updates.deckosaurus.com/ns" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <title>Deckosaurus 26.12.60</title>
+  <sparkle:version>156</sparkle:version>
+  <sparkle:shortVersionString>26.12.60</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+  <sparkle:channel>canary</sparkle:channel>
+  <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/26.12.60-156.html</sparkle:releaseNotesLink>
+  <deck:entered channel="canary" date="2026-12-30" />
+  <description>&lt;h2&gt;Deckosaurus 26.12.60&lt;/h2&gt;
+&lt;h3&gt;Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;An example in Settings ▸ Appearance ▸ Deck Title Bar&lt;/strong&gt; that follows every setting in the section, as you change it.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Solid tint on the active deck&lt;/strong&gt;: with Gradient or Border, fills the active deck's title bar with its colour.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A deck's title bar can flash when the deck becomes active&lt;/strong&gt;, once or three times, in its workspace's colour.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Deck icon&lt;/strong&gt; in the title bar: Always, When room or Never.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The Whiteboard's tools go into the corner&lt;/strong&gt;, by the arrow at the toolbar's right end or by themselves after a few seconds, and stay there until clicked.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Very narrow decks show their whole title&lt;/strong&gt; until the pointer brings up the controls. The git widget becomes its glyph with the status dot over it, and still opens the branch popup.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The Whiteboard's toolbar stays on one row longer&lt;/strong&gt;: it gets smaller before it breaks into two.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Clicking the terminal of a deck that is partly off screen only selects the deck.&lt;/strong&gt; It used to select text too, and copy it in programs that copy a selection.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;"Brighter tint on the active deck" works in dark mode&lt;/strong&gt;, where the title bar ignored it.&lt;/li&gt;
+&lt;/ul&gt;</description>
+  <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-26.12.60-156.zip" length="34757222" type="application/octet-stream" sparkle:edSignature="rDO55sNnN5ezNfXXYIpgirTcv+4dl8CzAlq3KpMKKmppq+SpeQJ8xU4KjXHKqJPStv+/qGWSW8QGaDaYl8rqDg==" />
+</item>
