@@ -6,6 +6,27 @@
     <description>Updates for Deckosaurus.</description>
     <language>en</language>
     <item>
+      <title>Deckosaurus 26.12.63</title>
+      <sparkle:version>159</sparkle:version>
+      <sparkle:shortVersionString>26.12.63</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>canary</sparkle:channel>
+      <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/26.12.63-159.html</sparkle:releaseNotesLink>
+      <deck:entered channel="canary" date="2026-12-30" />
+      <description>&lt;h2&gt;Deckosaurus 26.12.63&lt;/h2&gt;
+&lt;h3&gt;Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Copying from the Markdown preview copies everything you selected.&lt;/strong&gt; In a long file, ⌘A then ⌘C copied only the part that was loaded, and nothing said the rest was missing. Long drags and shift-clicks after scrolling are whole now too.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A selection in the preview stays when you scroll&lt;/strong&gt;, and ⌘E selects the same text in Live.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Known limits&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;A selection over about 1 MB copies as plain text, without fonts and colours.&lt;/li&gt;
+&lt;li&gt;A rectangular (⌥-drag) selection still copies only the part that is loaded.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-26.12.63-159.zip" length="34865572" type="application/octet-stream" sparkle:edSignature="OF2PIFPPFpYSJMGFQqN20R79L7wO1UbJZfzcBoGKbaMqqoV9OQp9sxdicgSQV5KQb6xY9VJsESMlEvM1/jP4Cw==" />
+    </item>
+    <item>
       <title>Deckosaurus 26.12.62</title>
       <sparkle:version>158</sparkle:version>
       <sparkle:shortVersionString>26.12.62</sparkle:shortVersionString>
