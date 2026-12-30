@@ -6,6 +6,50 @@
     <description>Updates for Deckosaurus.</description>
     <language>en</language>
     <item>
+      <title>Deckosaurus 26.12.69</title>
+      <sparkle:version>165</sparkle:version>
+      <sparkle:shortVersionString>26.12.69</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>canary</sparkle:channel>
+      <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/26.12.69-165.html</sparkle:releaseNotesLink>
+      <deck:entered channel="canary" date="2026-12-30" />
+      <description>&lt;h2&gt;Deckosaurus 26.12.69&lt;/h2&gt;
+&lt;h3&gt;Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;The assistant can write and run scripts. Small JavaScript files in its &lt;code&gt;scripts&lt;/code&gt; folder call the same &lt;code&gt;deck app&lt;/code&gt; commands it already has. Each script declares the commands it may use, and anything else is refused. A dry run shows what it would do first, and &lt;code&gt;deck app script log&lt;/code&gt; shows every call it made. Preferences ▸ Assistant ▸ Scripts opens the folder and has a limit on notifications per run, off by default.&lt;/li&gt;
+&lt;li&gt;Scripts can't slow the app down. They run in a separate helper process with limits on time and memory, so an endless loop is stopped and Deckosaurus carries on.&lt;/li&gt;
+&lt;li&gt;Scheduled scripts. A job can run a script, at no model cost. You approve that exact version of the file; if it changes, the job waits until you approve it again. Jobs shows each run's calls and output, and has Dry Run Now and Stop. Scheduled scripts can only read and notify.&lt;/li&gt;
+&lt;li&gt;One approval for a whole script. A script that makes workspaces shows one card listing them all, and nothing is made until you allow it. Running it again makes only the ones that are missing.&lt;/li&gt;
+&lt;li&gt;New commands for the assistant: &lt;code&gt;deck app workspace new&lt;/code&gt;, with a name and colour, and &lt;code&gt;deck app whiteboard draw&lt;/code&gt;, which draws on blank paper and leaves what's there alone.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;code&gt;.deck&lt;/code&gt; and &lt;code&gt;.deckgroup&lt;/code&gt; files open in the document editor&lt;/strong&gt;, with YAML colours.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Tile Style, None&lt;/strong&gt;: no deck tiles in the title bar. The ⌄ menu stays, with a mark beside it when a deck wants you; click the mark to go to that deck. Notifications come from under the ⌄.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Open decks show their agent's mark in the left sidebar&lt;/strong&gt;. A setting in Appearance turns it off.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;The assistant's notifications appear as a bubble, or as a macOS notification while Deckosaurus is in the background.&lt;/li&gt;
+&lt;li&gt;At Standard, the Antigravity assistant runs &lt;code&gt;deck&lt;/code&gt; commands without asking each time, as Claude Code does.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A new app icon&lt;/strong&gt;: the dinosaur's face, close, in front of its decks.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A plainer New Workspace dialog&lt;/strong&gt;: "Create new" comes first, with no repeated headings or filler text.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;A terminal tab you have allowed to use &lt;code&gt;deck app&lt;/code&gt; is let in.&lt;/li&gt;
+&lt;li&gt;A drawing on a small whiteboard card is no longer cut off.&lt;/li&gt;
+&lt;li&gt;An approval that can't go ahead says why.&lt;/li&gt;
+&lt;li&gt;The assistant no longer shows "not running" while a new conversation starts.&lt;/li&gt;
+&lt;li&gt;When the assistant opens Preferences, the window appears on the tab it asked for.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Known limits&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;The single approval covers scripts only. At Standard the assistant can still make workspaces one at a time without asking.&lt;/li&gt;
+&lt;li&gt;The sidebar doesn't show a workspace's colour until the workspace is opened.&lt;/li&gt;
+&lt;li&gt;A workspace whose name has no Latin letters or digits gets a folder called &lt;code&gt;workspace&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Example scripts and a built-in script job are still to come.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-26.12.69-165.zip" length="35589525" type="application/octet-stream" sparkle:edSignature="Vm1VfceQ4IyoyF8Mp7EmX86PRBE20SGI7nCByGHqiuhbJ10Dz3Ml7YKXwVm77sdzzmDGcJyclXKrhAD8391dBA==" />
+    </item>
+    <item>
       <title>Deckosaurus 26.12.65</title>
       <sparkle:version>161</sparkle:version>
       <sparkle:shortVersionString>26.12.65</sparkle:shortVersionString>

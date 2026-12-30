@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Deckosaurus 26.12.69</title>
+<style>
+  /* Sparkle's update dialog shows this page in a web view over its own (dark-mode) background: declare both
+     schemes and colour from the system, never a fixed near-black, or the notes are unreadable in dark mode. */
+  :root { color-scheme: light dark; }
+  body { font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+          max-width: 640px; margin: 48px auto; padding: 0 24px; color: CanvasText; background: transparent; }
+  h1, h2, h3, h4, h5, h6 { line-height: 1.25; }
+  code { background: rgba(127, 127, 127, 0.16); padding: 0.1em 0.4em; border-radius: 4px; font-size: 0.9em; }
+  pre { background: rgba(127, 127, 127, 0.16); padding: 12px 16px; border-radius: 8px; overflow-x: auto; }
+  pre code { background: none; padding: 0; }
+  a { color: LinkText; }
+  @media (prefers-color-scheme: dark) { a { color: #4da3ff; } }
+</style>
+</head>
+<body>
+<h2>Deckosaurus 26.12.69</h2>
+<h3>Added</h3>
+<ul>
+<li>The assistant can write and run scripts. Small JavaScript files in its <code>scripts</code> folder call the same <code>deck app</code> commands it already has. Each script declares the commands it may use, and anything else is refused. A dry run shows what it would do first, and <code>deck app script log</code> shows every call it made. Preferences ▸ Assistant ▸ Scripts opens the folder and has a limit on notifications per run, off by default.</li>
+<li>Scripts can't slow the app down. They run in a separate helper process with limits on time and memory, so an endless loop is stopped and Deckosaurus carries on.</li>
+<li>Scheduled scripts. A job can run a script, at no model cost. You approve that exact version of the file; if it changes, the job waits until you approve it again. Jobs shows each run's calls and output, and has Dry Run Now and Stop. Scheduled scripts can only read and notify.</li>
+<li>One approval for a whole script. A script that makes workspaces shows one card listing them all, and nothing is made until you allow it. Running it again makes only the ones that are missing.</li>
+<li>New commands for the assistant: <code>deck app workspace new</code>, with a name and colour, and <code>deck app whiteboard draw</code>, which draws on blank paper and leaves what's there alone.</li>
+<li><strong><code>.deck</code> and <code>.deckgroup</code> files open in the document editor</strong>, with YAML colours.</li>
+<li><strong>Tile Style, None</strong>: no deck tiles in the title bar. The ⌄ menu stays, with a mark beside it when a deck wants you; click the mark to go to that deck. Notifications come from under the ⌄.</li>
+<li><strong>Open decks show their agent's mark in the left sidebar</strong>. A setting in Appearance turns it off.</li>
+</ul>
+<h3>Changed</h3>
+<ul>
+<li>The assistant's notifications appear as a bubble, or as a macOS notification while Deckosaurus is in the background.</li>
+<li>At Standard, the Antigravity assistant runs <code>deck</code> commands without asking each time, as Claude Code does.</li>
+<li><strong>A new app icon</strong>: the dinosaur's face, close, in front of its decks.</li>
+<li><strong>A plainer New Workspace dialog</strong>: "Create new" comes first, with no repeated headings or filler text.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>A terminal tab you have allowed to use <code>deck app</code> is let in.</li>
+<li>A drawing on a small whiteboard card is no longer cut off.</li>
+<li>An approval that can't go ahead says why.</li>
+<li>The assistant no longer shows "not running" while a new conversation starts.</li>
+<li>When the assistant opens Preferences, the window appears on the tab it asked for.</li>
+</ul>
+<h3>Known limits</h3>
+<ul>
+<li>The single approval covers scripts only. At Standard the assistant can still make workspaces one at a time without asking.</li>
+<li>The sidebar doesn't show a workspace's colour until the workspace is opened.</li>
+<li>A workspace whose name has no Latin letters or digits gets a folder called <code>workspace</code>.</li>
+<li>Example scripts and a built-in script job are still to come.</li>
+</ul>
+</body>
+</html>
