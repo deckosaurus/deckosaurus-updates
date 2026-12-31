@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item xmlns:deck="https://updates.deckosaurus.com/ns" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <title>Deckosaurus 26.12.70</title>
+  <sparkle:version>166</sparkle:version>
+  <sparkle:shortVersionString>26.12.70</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+  <sparkle:channel>canary</sparkle:channel>
+  <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/26.12.70-166.html</sparkle:releaseNotesLink>
+  <deck:entered channel="canary" date="2026-12-31" />
+  <description>&lt;h2&gt;Deckosaurus 26.12.70&lt;/h2&gt;
+&lt;h3&gt;Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Images and SVGs have a control bar&lt;/strong&gt;: zoom, Fit, 100%, the background (checks or a colour) and Copy. Drag to pan; the scroll wheel pans or zooms.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Markdown format shortcuts&lt;/strong&gt;, in Source and Live, on the line or every selected one: ⌥⌘1 to ⌥⌘4 for headings, ⌥⌘7 for a numbered list, ⌥⌘8 for bullets, and ⌥⌘T for a checkbox (none, empty, ticked, none).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Go to File has a button and ⌘P&lt;/strong&gt;: the magnifying glass beside the bell, ⌘P or ⇧⇧ opens and closes it. It can be moved and resized, wears the deck's colour, opens inside the active deck, and finds dotfiles and files in hidden folders.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Settings for Markdown&lt;/strong&gt;: "Show lines beside nested lists" and "Strike out checked items", both off.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Previous and next buttons beside the theme pickers&lt;/strong&gt;, and full-width Markdown and Mermaid previews that show more.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Eighteen workspace colours&lt;/strong&gt;, in order of hue and with names, without the brown. A workspace that is brown stays so until you pick another.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;The notification bell counts only jobs and the assistant&lt;/strong&gt;, and turns amber while a request needs your OK. Failed jobs and requests also show a bubble.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The new active deck's title bar shows before the board moves to it.&lt;/strong&gt; The flash, when it is on, comes when the move ends, and not in focus mode.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Tab, Shift-Tab and Return in a Markdown list take the look of the list they join&lt;/strong&gt;: its bullet or next number, and its checkbox.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Turning on a prompt job asks at the Standard permission level too&lt;/strong&gt;, and "Run now" no longer waits for busy agents.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Clicks and drags right of a line's end, and in the top and bottom margins of a Live page, reach the text.&lt;/li&gt;
+&lt;li&gt;An editor tab dragged to another pane is no longer empty.&lt;/li&gt;
+&lt;/ul&gt;</description>
+  <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-26.12.70-166.zip" length="35683264" type="application/octet-stream" sparkle:edSignature="1JEnLAt7tNxIXFIdJBQIlAkYilSblqiTQyAUTZUFzS5ZW5w/PJMj+kZwLucdq4deIiQUma/v65QqanJ+ZM69CA==" />
+</item>
