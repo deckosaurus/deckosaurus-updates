@@ -6,6 +6,33 @@
     <description>Updates for Deckosaurus.</description>
     <language>en</language>
     <item>
+      <title>Deckosaurus 27.1.5</title>
+      <sparkle:version>174</sparkle:version>
+      <sparkle:shortVersionString>27.1.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>canary</sparkle:channel>
+      <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/27.1.5-174.html</sparkle:releaseNotesLink>
+      <deck:entered channel="canary" date="2027-01-01" />
+      <description>&lt;h2&gt;Deckosaurus 27.1.5&lt;/h2&gt;
+&lt;h3&gt;Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;A closed window stays in the sidebar&lt;/strong&gt;, in Deck Order, as a group marked closed. Double-click its title or one of its decks to open it again. Drag decks in, out and within it, or use Move to Window, which opens it.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Rename a window from the sidebar&lt;/strong&gt;: right-click its title. A closed window also has Forget Window.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A Table menu in the Markdown Live editor&lt;/strong&gt;, above Row and Column: copy, copy for a spreadsheet, duplicate, sort the rows by this column, line up the columns, add text above or below, and delete the table.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Quick Look shows Mermaid files as their diagram&lt;/strong&gt;, and YAML, TOML, &lt;code&gt;.env&lt;/code&gt;, &lt;code&gt;.jsonl&lt;/code&gt;, &lt;code&gt;.ts&lt;/code&gt; and other text files as coloured text.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Big whiteboards are much faster to scroll and resize.&lt;/strong&gt; A drawing of 75,000 strokes took about half a second for each step; it now takes a few thousandths of a second.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The default Markdown theme is calmer&lt;/strong&gt;: bold, inline code, links, checkboxes and code blocks are neutral, and links are underlined. The workspace's colour stays on headings, bullets, quotes and rules.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;With "Strike out checked items" off, ticked lines were still dimmed.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-27.1.5-174.zip" length="36169831" type="application/octet-stream" sparkle:edSignature="M+K3DCoU25f+qNlwyM+B60qqJ+9Xbzsi98/QfTjwM11ecQczYJaGjcTdlCNAY3U/Z6KjldWOFPMfqxNfUla8BQ==" />
+    </item>
+    <item>
       <title>Deckosaurus 27.1.4</title>
       <sparkle:version>173</sparkle:version>
       <sparkle:shortVersionString>27.1.4</sparkle:shortVersionString>
