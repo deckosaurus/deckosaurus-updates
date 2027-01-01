@@ -6,6 +6,38 @@
     <description>Updates for Deckosaurus.</description>
     <language>en</language>
     <item>
+      <title>Deckosaurus 27.1.6</title>
+      <sparkle:version>175</sparkle:version>
+      <sparkle:shortVersionString>27.1.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>canary</sparkle:channel>
+      <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/27.1.6-175.html</sparkle:releaseNotesLink>
+      <deck:entered channel="canary" date="2027-01-01" />
+      <description>&lt;h2&gt;Deckosaurus 27.1.6&lt;/h2&gt;
+&lt;h3&gt;Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Quick Look shows Markdown as Preview does, and code and text in the editor's font and colours. Documents are 1024 wide, in the middle; handles to change the width show near either edge. Images fit the page, no larger than themselves; the wheel zooms, and a small bar shows the percentage and resets it.&lt;/li&gt;
+&lt;li&gt;Click an image in a Markdown preview to see it large, with the page's other images in a strip below.&lt;/li&gt;
+&lt;li&gt;Front matter in Live mode shows as properties: names in one column, tags as pills, true and false as a box to click. Right-click for Add Property.&lt;/li&gt;
+&lt;li&gt;Settings, Appearance, Markdown: switches for the tint of inline code, links and checkboxes, kept for each workspace theme.&lt;/li&gt;
+&lt;li&gt;Settings, General, Sidebars: Small, Medium or Large text and icons in the workspaces sidebar, the File Explorer, its bar of icons and the Files window.&lt;/li&gt;
+&lt;li&gt;Rename Deck, in the menu of the deck's title bar; right-click the name for the same menu.&lt;/li&gt;
+&lt;li&gt;A search button in the deck title bar opens Go to File for that deck.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;With the editor theme on System, the editor, Live, Preview and diffs have the terminal theme's background, and code has its colours.&lt;/li&gt;
+&lt;li&gt;An image resized in Live is written &lt;code&gt;![name|240](image.png)&lt;/code&gt; instead of an &lt;code&gt;&amp;lt;img&amp;gt;&lt;/code&gt; tag.&lt;/li&gt;
+&lt;li&gt;The deck title bar's buttons are in a new order: expand, layout, search, menu, close.&lt;/li&gt;
+&lt;li&gt;A few thumbnails in Quick Look sit in the middle of the strip.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;A file reopened with its caret just after a bracket, far below what is on screen, could crash the app.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-27.1.6-175.zip" length="36241372" type="application/octet-stream" sparkle:edSignature="SciD+wcSQIaOkfiXnYBYEvunmwhhKfKXlIY6zb+Mv1n3PqViFP4JhXf869z8ol0vdZKxJhkbPl5InYEgGK0fAg==" />
+    </item>
+    <item>
       <title>Deckosaurus 27.1.5</title>
       <sparkle:version>174</sparkle:version>
       <sparkle:shortVersionString>27.1.5</sparkle:shortVersionString>
