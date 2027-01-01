@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item xmlns:deck="https://updates.deckosaurus.com/ns" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <title>Deckosaurus 27.1.2</title>
+  <sparkle:version>171</sparkle:version>
+  <sparkle:shortVersionString>27.1.2</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+  <sparkle:channel>canary</sparkle:channel>
+  <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/27.1.2-171.html</sparkle:releaseNotesLink>
+  <deck:entered channel="canary" date="2027-01-01" />
+  <description>&lt;h2&gt;Deckosaurus 27.1.2&lt;/h2&gt;
+&lt;h3&gt;Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Scratch files&lt;/strong&gt; (⇧⌘N, the New Tab page, or the File Explorer's ⋮ menu), kept in the project's &lt;code&gt;scratches&lt;/code&gt; folder, outside the workspace's own. Making one turns on Show Parent Folder for that deck. A workspace that is a plain folder keeps them in Deckosaurus's storage.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;An auto-save switch in the strip above a document&lt;/strong&gt;, beside the unsaved changes dot. It is the one setting, for every file.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;⌃⇧1 to ⌃⇧8 select a tab by its place, ⌃⇧9 the last.&lt;/strong&gt; Hold ⌃⇧ and the numbers show in place of the tab icons.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Show Whitespace&lt;/strong&gt; in Source: spaces as dots, tabs as arrows. In a file's ⋯ menu, or Settings ▸ Appearance ▸ Editor.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Expand All and Collapse All&lt;/strong&gt; on every folder in the File Explorer.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;F2 renames the selected file&lt;/strong&gt; in the File Explorer. Function keys can now be recorded in Keyboard Shortcuts.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Coloured file icons&lt;/strong&gt;, a setting in General. Off, the icons are one grey.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;New Board Window is ⌥⌘N&lt;/strong&gt;: ⇧⌘N makes a scratch file.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A repository inside another is shown as one of its own&lt;/strong&gt; in the File Explorer: the root's icon, its own .gitignore and its own changes. The folders on the way to it are no longer dimmed.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A new file opens ready to type in&lt;/strong&gt;: Markdown in Live, everything else in Source. New File on the New Tab page makes &lt;code&gt;Untitled.txt&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;.jsonl files&lt;/strong&gt; have JSON's icon and colours.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Scrubbing the tiles marks the target with a brighter outline&lt;/strong&gt;, not a dashed box, and moving a tile marks nothing.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;The caret shows as soon as a file is opened for typing, not after the first key.&lt;/li&gt;
+&lt;/ul&gt;</description>
+  <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-27.1.2-171.zip" length="35944643" type="application/octet-stream" sparkle:edSignature="cR5zCKGZUXemPR/ygIgHLf9FnTQxYoF4PXirSCFb+2vmQ8lIEIvjmOr6A/KQvIhQw0caVvGaPdiQni0RnkcODw==" />
+</item>
