@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Deckosaurus 27.1.1</title>
+<style>
+  /* Sparkle's update dialog shows this page in a web view over its own (dark-mode) background: declare both
+     schemes and colour from the system, never a fixed near-black, or the notes are unreadable in dark mode. */
+  :root { color-scheme: light dark; }
+  body { font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+          max-width: 640px; margin: 48px auto; padding: 0 24px; color: CanvasText; background: transparent; }
+  h1, h2, h3, h4, h5, h6 { line-height: 1.25; }
+  code { background: rgba(127, 127, 127, 0.16); padding: 0.1em 0.4em; border-radius: 4px; font-size: 0.9em; }
+  pre { background: rgba(127, 127, 127, 0.16); padding: 12px 16px; border-radius: 8px; overflow-x: auto; }
+  pre code { background: none; padding: 0; }
+  a { color: LinkText; }
+  @media (prefers-color-scheme: dark) { a { color: #4da3ff; } }
+</style>
+</head>
+<body>
+<h2>Deckosaurus 27.1.1</h2>
+<h3>Added</h3>
+<ul>
+<li><strong>Auto-save</strong>, on by default: edits are saved a second after you stop typing. What an agent writes to the file meanwhile is joined with yours; only a line you both changed is asked about. Turn it off in a file's ⋯ menu, or in Settings ▸ Appearance ▸ Typing.</li>
+<li><strong>Slash commands in Markdown</strong>: / at the start of a line lists headings, lists, tables, code, callouts, dates and more.</li>
+<li><strong>A formatting bar over selected Markdown text</strong>: bold, italic, strikethrough, highlight, code, link, headings and lists.</li>
+<li><strong>Recent files in Go to File</strong>: with nothing usable in the clipboard it lists them, the last one closed selected, so Return reopens it.</li>
+<li><strong>⌘1 to ⌘9 in Go to File</strong> open its first nine files. Hold ⌘ to see the numbers.</li>
+<li><strong>The File Explorer sorts files</strong> by name, type or date modified, per deck (⋮ ▸ Sort Files By). The default is in Settings ▸ General.</li>
+<li><strong>Tile Placement in the menu beside the tiles</strong>: in the title bar or in their own row, and back.</li>
+</ul>
+<h3>Changed</h3>
+<ul>
+<li><strong>One set of file icons</strong> in the File Explorer, tabs, the strip above a document and Go to File. Markdown has its own; CSV, TSV and .tab files a table; files with no extension a blank page.</li>
+<li><strong>The strip above a document shows the file's type instead of its name</strong>, which the tab already has. Settings ▸ Appearance ▸ Editor brings the name back.</li>
+<li><strong>Image and SVG controls are in the strip above the document</strong>, and in its ⋯ menu in a narrow pane. The scroll wheel zooms at the pointer and a drag pans; the strip's button makes the wheel pan.</li>
+<li><strong>Refreshing the File Explorer is one update</strong>, with no "loading" row for folders already open.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>The New Tab button of an empty pane works on the first click, anywhere on it.</li>
+<li>Tab types a tab in .csv, .tsv and .tab files.</li>
+<li>Two lines stay free below the caret while you type near the bottom of the page.</li>
+<li>A newly opened image no longer jumps back after its first zoom.</li>
+</ul>
+</body>
+</html>

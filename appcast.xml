@@ -6,6 +6,41 @@
     <description>Updates for Deckosaurus.</description>
     <language>en</language>
     <item>
+      <title>Deckosaurus 27.1.1</title>
+      <sparkle:version>170</sparkle:version>
+      <sparkle:shortVersionString>27.1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>canary</sparkle:channel>
+      <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/27.1.1-170.html</sparkle:releaseNotesLink>
+      <deck:entered channel="canary" date="2027-01-01" />
+      <description>&lt;h2&gt;Deckosaurus 27.1.1&lt;/h2&gt;
+&lt;h3&gt;Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Auto-save&lt;/strong&gt;, on by default: edits are saved a second after you stop typing. What an agent writes to the file meanwhile is joined with yours; only a line you both changed is asked about. Turn it off in a file's ⋯ menu, or in Settings ▸ Appearance ▸ Typing.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Slash commands in Markdown&lt;/strong&gt;: / at the start of a line lists headings, lists, tables, code, callouts, dates and more.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A formatting bar over selected Markdown text&lt;/strong&gt;: bold, italic, strikethrough, highlight, code, link, headings and lists.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Recent files in Go to File&lt;/strong&gt;: with nothing usable in the clipboard it lists them, the last one closed selected, so Return reopens it.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;⌘1 to ⌘9 in Go to File&lt;/strong&gt; open its first nine files. Hold ⌘ to see the numbers.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The File Explorer sorts files&lt;/strong&gt; by name, type or date modified, per deck (⋮ ▸ Sort Files By). The default is in Settings ▸ General.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Tile Placement in the menu beside the tiles&lt;/strong&gt;: in the title bar or in their own row, and back.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;One set of file icons&lt;/strong&gt; in the File Explorer, tabs, the strip above a document and Go to File. Markdown has its own; CSV, TSV and .tab files a table; files with no extension a blank page.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The strip above a document shows the file's type instead of its name&lt;/strong&gt;, which the tab already has. Settings ▸ Appearance ▸ Editor brings the name back.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Image and SVG controls are in the strip above the document&lt;/strong&gt;, and in its ⋯ menu in a narrow pane. The scroll wheel zooms at the pointer and a drag pans; the strip's button makes the wheel pan.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Refreshing the File Explorer is one update&lt;/strong&gt;, with no "loading" row for folders already open.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;The New Tab button of an empty pane works on the first click, anywhere on it.&lt;/li&gt;
+&lt;li&gt;Tab types a tab in .csv, .tsv and .tab files.&lt;/li&gt;
+&lt;li&gt;Two lines stay free below the caret while you type near the bottom of the page.&lt;/li&gt;
+&lt;li&gt;A newly opened image no longer jumps back after its first zoom.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-27.1.1-170.zip" length="35914407" type="application/octet-stream" sparkle:edSignature="vuMZJJ+AYpNlHv5bNanp7K8rtFS3P4HKuELBnymChDkT4jTNFdfaK4nFBpwlmTamp/lA97UQAe7RXhhSDl0wDA==" />
+    </item>
+    <item>
       <title>Deckosaurus 27.1.0</title>
       <sparkle:version>169</sparkle:version>
       <sparkle:shortVersionString>27.1.0</sparkle:shortVersionString>
