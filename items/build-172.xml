@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item xmlns:deck="https://updates.deckosaurus.com/ns" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <title>Deckosaurus 27.1.3</title>
+  <sparkle:version>172</sparkle:version>
+  <sparkle:shortVersionString>27.1.3</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+  <sparkle:channel>canary</sparkle:channel>
+  <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/27.1.3-172.html</sparkle:releaseNotesLink>
+  <deck:entered channel="canary" date="2027-01-01" />
+  <description>&lt;h2&gt;Deckosaurus 27.1.3&lt;/h2&gt;
+&lt;h3&gt;Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;PDFs open in a tab&lt;/strong&gt;, with the system's own viewer: pages, zoom, Fit, find with ⌘F, copy. A PDF reloads when its file changes and keeps its place. Open now in a job's details shows a PDF in the Files window.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Two Markdown themes made from the workspace colour&lt;/strong&gt;: Workspace colour, and Workspace colour (2-tone), in Preview and Live. Each deck has its own colour, and its documents follow a change of it.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Markdown is shown in the workspace colour by default&lt;/strong&gt;; it was black and white. A theme you picked in Settings ▸ Appearance ▸ Markdown is kept.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The gap between panes is 4 points&lt;/strong&gt;, the same as between decks. Settings ▸ Appearance ▸ Layout changes it; a gap of 1 or 2 points moves to 4 once, and any other value is kept.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Auto-save is an Auto button right after Save&lt;/strong&gt; in the strip above a document, lit while it is on.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The scratches folder shows beside the root&lt;/strong&gt; in the File Explorer when there is no parent project folder to show it in.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The parent folder's row has the deck's stack icon&lt;/strong&gt; in the File Explorer, when Show Parent Folder is on.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Removed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Overview&lt;/strong&gt; (the grid of every deck): its title bar button and ⌘Home. The deck tiles and the sidebar find a deck.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Turning Show Whitespace on or off shows at once in the open document.&lt;/li&gt;
+&lt;/ul&gt;</description>
+  <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-27.1.3-172.zip" length="36000375" type="application/octet-stream" sparkle:edSignature="SsDrPEyPbcjipC3H/JsC8ogGIk1+fv/uWXuBrOI4uVUsPbq1Qkba75Sb7ngK1rgoZvEmQxpUrEz0PWADj227Dg==" />
+</item>
