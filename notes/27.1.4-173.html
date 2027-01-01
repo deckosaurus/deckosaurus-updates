@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Deckosaurus 27.1.4</title>
+<style>
+  /* Sparkle's update dialog shows this page in a web view over its own (dark-mode) background: declare both
+     schemes and colour from the system, never a fixed near-black, or the notes are unreadable in dark mode. */
+  :root { color-scheme: light dark; }
+  body { font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+          max-width: 640px; margin: 48px auto; padding: 0 24px; color: CanvasText; background: transparent; }
+  h1, h2, h3, h4, h5, h6 { line-height: 1.25; }
+  code { background: rgba(127, 127, 127, 0.16); padding: 0.1em 0.4em; border-radius: 4px; font-size: 0.9em; }
+  pre { background: rgba(127, 127, 127, 0.16); padding: 12px 16px; border-radius: 8px; overflow-x: auto; }
+  pre code { background: none; padding: 0; }
+  a { color: LinkText; }
+  @media (prefers-color-scheme: dark) { a { color: #4da3ff; } }
+</style>
+</head>
+<body>
+<h2>Deckosaurus 27.1.4</h2>
+<h3>Added</h3>
+<ul>
+<li><strong>Select several files in the File Explorer</strong>: ⌘-click, ⇧-click or ⇧ with the arrows. Drag them together to a folder (⌥ copies), or right-click to open, duplicate, move, copy or delete them all. ⌘⌫ moves the selection to the Trash, and asks first when there are several.</li>
+<li><strong>Quick Look in the File Explorer</strong> (Space), over the whole window: the arrows go on to the next file, Return opens it. A folder, or several selected files, shows a strip of thumbnails.</li>
+<li><strong>Hold ⌘ over an image in the File Explorer</strong> to see it, with its size. SVGs and PDFs too.</li>
+<li><strong>Find in Preview</strong> (⌘F, ⌘G, ⇧⌘G) for Markdown, HTML, CSV and TSV files: it searches the page as you read it.</li>
+<li><strong>Peek</strong> in a file's right-click menu.</li>
+<li><strong>Where pasted images go</strong>: a folder beside the document (the default), beside the document, the workspace's folder, or a folder in the workspace. Settings ▸ Appearance ▸ Markdown.</li>
+</ul>
+<h3>Changed</h3>
+<ul>
+<li><strong>Settings ▸ Appearance has tabs</strong>: Editor, Markdown, Mermaid, Deck Tiles, Deck Title Bar and Layout.</li>
+<li><strong>With the title bar on Icon Only, the Wide deck tiles show the decks' names</strong> under them.</li>
+<li><strong>The File Explorer's menu shows its shortcuts and icons.</strong></li>
+<li><strong>Go to File keeps an unfinished search</strong>: close the box without opening a file and the text is there next time, after a restart too.</li>
+<li><strong>The Markdown markers button is a #</strong>, no longer an eye like Preview's.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>A Markdown file moved while it was open saved new images beside its old place.</li>
+<li>The caret did not show after the editor's Find was closed.</li>
+</ul>
+</body>
+</html>
