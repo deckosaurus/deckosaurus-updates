@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Deckosaurus 27.1.8</title>
+<style>
+  /* Sparkle's update dialog shows this page in a web view over its own (dark-mode) background: declare both
+     schemes and colour from the system, never a fixed near-black, or the notes are unreadable in dark mode. */
+  :root { color-scheme: light dark; }
+  body { font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+          max-width: 640px; margin: 48px auto; padding: 0 24px; color: CanvasText; background: transparent; }
+  h1, h2, h3, h4, h5, h6 { line-height: 1.25; }
+  code { background: rgba(127, 127, 127, 0.16); padding: 0.1em 0.4em; border-radius: 4px; font-size: 0.9em; }
+  pre { background: rgba(127, 127, 127, 0.16); padding: 12px 16px; border-radius: 8px; overflow-x: auto; }
+  pre code { background: none; padding: 0; }
+  a { color: LinkText; }
+  @media (prefers-color-scheme: dark) { a { color: #4da3ff; } }
+</style>
+</head>
+<body>
+<h2>Deckosaurus 27.1.8</h2>
+<h3>Added</h3>
+<ul>
+<li>Tables in Live: with a row or column selected, a bar on each side of it adds rows or columns there. Click for one, drag for several.</li>
+<li>Drag a selected row or column by its dots to move it.</li>
+<li>Select several rows or columns, next to each other or apart, and add, move, duplicate, align or delete them together.</li>
+<li>Cut, copy and paste rows and columns, with the keyboard, the Edit menu or a right-click on the dots. Paste inserts and never overwrites. Spreadsheet cells and Markdown tables can be pasted too.</li>
+<li>Front matter properties can be cut, copied and pasted.</li>
+</ul>
+<h3>Changed</h3>
+<ul>
+<li>The bars that add rows and columns show only when the pointer is near an edge.</li>
+<li>While rows, columns or a property are selected, typing does nothing. Return, Escape or a click in the text goes back to typing.</li>
+</ul>
+</body>
+</html>

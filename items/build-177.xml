@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item xmlns:deck="https://updates.deckosaurus.com/ns" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <title>Deckosaurus 27.1.8</title>
+  <sparkle:version>177</sparkle:version>
+  <sparkle:shortVersionString>27.1.8</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+  <sparkle:channel>canary</sparkle:channel>
+  <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/27.1.8-177.html</sparkle:releaseNotesLink>
+  <deck:entered channel="canary" date="2027-01-02" />
+  <description>&lt;h2&gt;Deckosaurus 27.1.8&lt;/h2&gt;
+&lt;h3&gt;Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Tables in Live: with a row or column selected, a bar on each side of it adds rows or columns there. Click for one, drag for several.&lt;/li&gt;
+&lt;li&gt;Drag a selected row or column by its dots to move it.&lt;/li&gt;
+&lt;li&gt;Select several rows or columns, next to each other or apart, and add, move, duplicate, align or delete them together.&lt;/li&gt;
+&lt;li&gt;Cut, copy and paste rows and columns, with the keyboard, the Edit menu or a right-click on the dots. Paste inserts and never overwrites. Spreadsheet cells and Markdown tables can be pasted too.&lt;/li&gt;
+&lt;li&gt;Front matter properties can be cut, copied and pasted.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;The bars that add rows and columns show only when the pointer is near an edge.&lt;/li&gt;
+&lt;li&gt;While rows, columns or a property are selected, typing does nothing. Return, Escape or a click in the text goes back to typing.&lt;/li&gt;
+&lt;/ul&gt;</description>
+  <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-27.1.8-177.zip" length="36401260" type="application/octet-stream" sparkle:edSignature="LJ73H3kE9+zeadK/4sZdVoK6IRHkrDqkS2JWOpkzkQWPJGjZ9SSb+9aZJOFl4I93uVKcQpBkAT2gw5CNSNs6Dw==" />
+</item>
