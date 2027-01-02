@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item xmlns:deck="https://updates.deckosaurus.com/ns" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <title>Deckosaurus 27.1.7</title>
+  <sparkle:version>176</sparkle:version>
+  <sparkle:shortVersionString>27.1.7</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+  <sparkle:channel>canary</sparkle:channel>
+  <sparkle:releaseNotesLink>https://updates.deckosaurus.com/notes/27.1.7-176.html</sparkle:releaseNotesLink>
+  <deck:entered channel="canary" date="2027-01-02" />
+  <description>&lt;h2&gt;Deckosaurus 27.1.7&lt;/h2&gt;
+&lt;h3&gt;Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Tags have colours. Settings, Appearance, Markdown, Tags has one list for all projects and one for each project, which adds to it or stands instead of it. The colours show in Live, Preview and Quick Look, in the text and in front matter.&lt;/li&gt;
+&lt;li&gt;18 common tags (urgent, bug, todo, done and more) have a colour from the start; a switch turns them off.&lt;/li&gt;
+&lt;li&gt;Tag colours are chosen by name from a palette, and you can add your own. Right-click a tag in a document to change its colour there.&lt;/li&gt;
+&lt;li&gt;Typing # in Markdown offers your tags.&lt;/li&gt;
+&lt;li&gt;Tables in Live: a bar right of the last column and one below the last row add a column or a row; drag one to add several. Six dots above a column and beside a row select it, and a right-click on them sorts, adds, moves, aligns, duplicates or deletes.&lt;/li&gt;
+&lt;li&gt;Front matter in Live has a bar to add a property, and the same dots beside each line.&lt;/li&gt;
+&lt;li&gt;Settings, Appearance, Markdown: Tint tags, kept for each workspace theme.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;A #tag in Live is the same pill as in Preview.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;A Markdown preview could be cut off at its end after switching from Live.&lt;/li&gt;
+&lt;li&gt;The Diff and Open buttons in the git history were squeezed by a long file name.&lt;/li&gt;
+&lt;/ul&gt;</description>
+  <enclosure url="https://updates.deckosaurus.com/downloads/Deckosaurus-27.1.7-176.zip" length="36356577" type="application/octet-stream" sparkle:edSignature="y7b7V//MXu0/4OAtpFQaT1cJJ/+tJ9Kw1SG9fLQ5dr7Jo1t76RGuYF3I7S0Rygyafp/Wvcz8Q91pANGbV7knBA==" />
+</item>

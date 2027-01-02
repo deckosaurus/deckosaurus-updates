@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Deckosaurus 27.1.7</title>
+<style>
+  /* Sparkle's update dialog shows this page in a web view over its own (dark-mode) background: declare both
+     schemes and colour from the system, never a fixed near-black, or the notes are unreadable in dark mode. */
+  :root { color-scheme: light dark; }
+  body { font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+          max-width: 640px; margin: 48px auto; padding: 0 24px; color: CanvasText; background: transparent; }
+  h1, h2, h3, h4, h5, h6 { line-height: 1.25; }
+  code { background: rgba(127, 127, 127, 0.16); padding: 0.1em 0.4em; border-radius: 4px; font-size: 0.9em; }
+  pre { background: rgba(127, 127, 127, 0.16); padding: 12px 16px; border-radius: 8px; overflow-x: auto; }
+  pre code { background: none; padding: 0; }
+  a { color: LinkText; }
+  @media (prefers-color-scheme: dark) { a { color: #4da3ff; } }
+</style>
+</head>
+<body>
+<h2>Deckosaurus 27.1.7</h2>
+<h3>Added</h3>
+<ul>
+<li>Tags have colours. Settings, Appearance, Markdown, Tags has one list for all projects and one for each project, which adds to it or stands instead of it. The colours show in Live, Preview and Quick Look, in the text and in front matter.</li>
+<li>18 common tags (urgent, bug, todo, done and more) have a colour from the start; a switch turns them off.</li>
+<li>Tag colours are chosen by name from a palette, and you can add your own. Right-click a tag in a document to change its colour there.</li>
+<li>Typing # in Markdown offers your tags.</li>
+<li>Tables in Live: a bar right of the last column and one below the last row add a column or a row; drag one to add several. Six dots above a column and beside a row select it, and a right-click on them sorts, adds, moves, aligns, duplicates or deletes.</li>
+<li>Front matter in Live has a bar to add a property, and the same dots beside each line.</li>
+<li>Settings, Appearance, Markdown: Tint tags, kept for each workspace theme.</li>
+</ul>
+<h3>Changed</h3>
+<ul>
+<li>A #tag in Live is the same pill as in Preview.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>A Markdown preview could be cut off at its end after switching from Live.</li>
+<li>The Diff and Open buttons in the git history were squeezed by a long file name.</li>
+</ul>
+</body>
+</html>
